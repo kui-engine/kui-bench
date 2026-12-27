@@ -1,0 +1,209 @@
+{
+  "framework": {
+    "key": "tauri",
+    "name": "Tauri",
+    "version": "2.13.1",
+    "packages": []
+  },
+  "metric": "cpu",
+  "date": "2026-12-22",
+  "durationSeconds": 560.8,
+  "bench": {
+    "commit": "60fbfefc13e341800d6acaf70e02d932ab2d18fd",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T05:04:23+0800",
+    "cpuPercent": 12.8,
+    "availableMemoryMiB": 7092,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "就绪后等待（空闲 5 s、日志流 3 s），读进程树每个进程的 user+system CPU 时间，30 s 后再读，差值求和；percentOfOneCore = CPU 秒 / 墙钟秒 × 100（100 = 占满一个逻辑核）。",
+    "rounds": 5,
+    "windowSeconds": 30.0,
+    "cases": {
+      "idle (dashboard 10k)": {
+        "samples": [
+          {
+            "round": 0,
+            "cpuSeconds": 0.0156,
+            "wallSeconds": 30.009,
+            "percentOfOneCore": 0.052,
+            "processes": 7,
+            "privateBytesAtEnd": 536764416
+          },
+          {
+            "round": 1,
+            "cpuSeconds": 0.0781,
+            "wallSeconds": 30.009,
+            "percentOfOneCore": 0.26,
+            "processes": 7,
+            "privateBytesAtEnd": 578928640
+          },
+          {
+            "round": 2,
+            "cpuSeconds": 0.0625,
+            "wallSeconds": 30.009,
+            "percentOfOneCore": 0.208,
+            "processes": 7,
+            "privateBytesAtEnd": 542814208
+          },
+          {
+            "round": 3,
+            "cpuSeconds": 0.0312,
+            "wallSeconds": 30.011,
+            "percentOfOneCore": 0.104,
+            "processes": 7,
+            "privateBytesAtEnd": 538603520
+          },
+          {
+            "round": 4,
+            "cpuSeconds": 0.0156,
+            "wallSeconds": 30.01,
+            "percentOfOneCore": 0.052,
+            "processes": 7,
+            "privateBytesAtEnd": 543715328
+          }
+        ],
+        "median": {
+          "cpuSeconds": 0.0312,
+          "percentOfOneCore": 0.104,
+          "privateBytesAtEnd": 542814208
+        }
+      },
+      "log stream 50 ms": {
+        "samples": [
+          {
+            "round": 0,
+            "cpuSeconds": 7.5469,
+            "wallSeconds": 30.01,
+            "percentOfOneCore": 25.148,
+            "processes": 7,
+            "privateBytesAtEnd": 299941888
+          },
+          {
+            "round": 1,
+            "cpuSeconds": 8.2656,
+            "wallSeconds": 30.009,
+            "percentOfOneCore": 27.544,
+            "processes": 7,
+            "privateBytesAtEnd": 297242624
+          },
+          {
+            "round": 2,
+            "cpuSeconds": 7.125,
+            "wallSeconds": 30.011,
+            "percentOfOneCore": 23.741,
+            "processes": 7,
+            "privateBytesAtEnd": 292524032
+          },
+          {
+            "round": 3,
+            "cpuSeconds": 8.1562,
+            "wallSeconds": 30.011,
+            "percentOfOneCore": 27.178,
+            "processes": 7,
+            "privateBytesAtEnd": 299413504
+          },
+          {
+            "round": 4,
+            "cpuSeconds": 7.6719,
+            "wallSeconds": 30.01,
+            "percentOfOneCore": 25.564,
+            "processes": 7,
+            "privateBytesAtEnd": 299462656
+          }
+        ],
+        "median": {
+          "cpuSeconds": 7.6719,
+          "percentOfOneCore": 25.564,
+          "privateBytesAtEnd": 299413504
+        }
+      },
+      "log stream 50 ms at cap": {
+        "samples": [
+          {
+            "round": 0,
+            "cpuSeconds": 14.6875,
+            "wallSeconds": 30.01,
+            "percentOfOneCore": 48.942,
+            "processes": 7,
+            "privateBytesAtEnd": 402649088
+          },
+          {
+            "round": 1,
+            "cpuSeconds": 15.0312,
+            "wallSeconds": 30.013,
+            "percentOfOneCore": 50.082,
+            "processes": 7,
+            "privateBytesAtEnd": 406282240
+          },
+          {
+            "round": 2,
+            "cpuSeconds": 14.9062,
+            "wallSeconds": 30.011,
+            "percentOfOneCore": 49.67,
+            "processes": 7,
+            "privateBytesAtEnd": 395517952
+          },
+          {
+            "round": 3,
+            "cpuSeconds": 16.1406,
+            "wallSeconds": 30.011,
+            "percentOfOneCore": 53.783,
+            "processes": 7,
+            "privateBytesAtEnd": 405405696
+          },
+          {
+            "round": 4,
+            "cpuSeconds": 14.2188,
+            "wallSeconds": 30.011,
+            "percentOfOneCore": 47.379,
+            "processes": 7,
+            "privateBytesAtEnd": 398962688
+          }
+        ],
+        "median": {
+          "cpuSeconds": 14.9062,
+          "percentOfOneCore": 49.67,
+          "privateBytesAtEnd": 402649088
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T05:13:45+0800",
+    "cpuPercent": 13.3,
+    "availableMemoryMiB": 7151,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

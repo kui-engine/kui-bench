@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-24T11:48:27",
+  "extraEnv": {
+    "BENCH_EXTRA_ARGS": "--sciter-gfx skia-raster"
+  },
+  "markerSeen": true,
+  "clientMean": 229.0,
+  "clientMax": 255,
+  "clientMin": 0
+}

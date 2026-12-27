@@ -1,0 +1,84 @@
+{
+  "framework": {
+    "key": "avalonia",
+    "name": "Avalonia",
+    "version": "12.2.2",
+    "packages": []
+  },
+  "metric": "size",
+  "date": "2026-12-23",
+  "durationSeconds": 36.7,
+  "bench": {
+    "commit": "d56b79f38e73392be62d7418466bd66ab9cb555c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T08:03:39+0800",
+    "cpuPercent": 19.2,
+    "availableMemoryMiB": 6830,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 44.2
+  },
+  "result": {
+    "method": "程序目录逐个文件大小求和；精简目录只放应用必需的文件（required 列表）并实际启动三个屏确认能跑；安装包：框架有官方安装器 / 打包器的另列其产物（installers），都用 zip（deflate 9）压缩目录作为统一口径（KUI 没有官方安装器）。不含系统自带的 VC++ 运行库。",
+    "fullDir": {
+      "bytes": 214814740,
+      "files": 224,
+      "zipBytes": 73264725,
+      "note": "kui_c_copy_runtime_dlls() 默认部署的全部运行库（含 FFmpeg、PDF、3D、编辑器等可选插件）"
+    },
+    "minimalDir": {
+      "bytes": 109808704,
+      "files": 221,
+      "zipBytes": 47044558,
+      "contents": [
+        "整个目录，去掉 *.pdb（保留 无）"
+      ],
+      "runs": {
+        "dashboard-light": "ready",
+        "settings-light": "ready",
+        "log-light": "ready"
+      }
+    },
+    "installers": [],
+    "median": {
+      "fullDirMiB": 204.86,
+      "minimalDirMiB": 104.72,
+      "fullZipMiB": 69.87,
+      "minimalZipMiB": 44.87
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T08:04:16+0800",
+    "cpuPercent": 30.7,
+    "availableMemoryMiB": 6768,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "framework": {
+    "key": "ultralight",
+    "name": "Ultralight",
+    "version": "2.0.0-beta.3"
+  },
+  "metric": "scroll",
+  "date": "2026-12-23",
+  "environmentAfter": {
+    "time": "2026-12-23T14:02:47+0800",
+    "cpuPercent": 7.2,
+    "availableMemoryMiB": 6807,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  },
+  "result": {
+    "skipped": "桌面画面没有在合成（累计等了约 0 s 仍不稳定）或测量中途掉线，多次都不完整"
+  }
+}

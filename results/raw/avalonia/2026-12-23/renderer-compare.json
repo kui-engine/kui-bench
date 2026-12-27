@@ -1,0 +1,342 @@
+{
+ "method": "Avalonia 渲染 / 合成路径对照（附加，不进主测量）：同一个 bench.exe（主实现），启动参数 --render / --composition 选路径。\n默认配置（不传参数）对 软件渲染（--render software）、重定向表面合成（--composition redirection），各 5 轮：\n启动 → 窗口出现、启动 → BENCH ready、空闲（settings）与 dashboard 1 万行的内存（就绪后等 5 s），\n并用 --bench-probe 记下实际加载的图形模块（libEGL / av_libglesv2 / dcomp 等）。\n结果写 results/raw/avalonia/<日期>/renderer-compare.json。不依赖屏幕合成（窗口出现用 Win32 窗口枚举）。\n用法：python harness/avalonia_renderer_probe.py --date 2026-12-23",
+ "rounds": 5,
+ "cases": {
+  "default（Avalonia 默认配置）": {
+   "args": [],
+   "startup": [
+    {
+     "windowMsFromWait": 1168.7,
+     "readyMs": 1173.1
+    },
+    {
+     "windowMsFromWait": 1226.7,
+     "readyMs": 1229.5
+    },
+    {
+     "windowMsFromWait": 1160.9,
+     "readyMs": 1163.0
+    },
+    {
+     "windowMsFromWait": 1194.2,
+     "readyMs": 1199.1
+    },
+    {
+     "windowMsFromWait": 1214.7,
+     "readyMs": 1221.3
+    }
+   ],
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 106418176,
+       "workingSet": 125263872,
+       "privateWorkingSet": 45404160,
+       "processes": 1
+      },
+      {
+       "privateBytes": 106463232,
+       "workingSet": 125235200,
+       "privateWorkingSet": 45363200,
+       "processes": 1
+      },
+      {
+       "privateBytes": 107945984,
+       "workingSet": 124555264,
+       "privateWorkingSet": 45318144,
+       "processes": 1
+      },
+      {
+       "privateBytes": 107069440,
+       "workingSet": 125243392,
+       "privateWorkingSet": 45395968,
+       "processes": 1
+      },
+      {
+       "privateBytes": 108105728,
+       "workingSet": 125263872,
+       "privateWorkingSet": 45412352,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 102.1,
+      "workingSet": 119.4,
+      "privateWorkingSet": 43.3
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 110452736,
+       "workingSet": 131596288,
+       "privateWorkingSet": 53178368,
+       "processes": 1
+      },
+      {
+       "privateBytes": 110403584,
+       "workingSet": 131870720,
+       "privateWorkingSet": 53448704,
+       "processes": 1
+      },
+      {
+       "privateBytes": 109985792,
+       "workingSet": 130904064,
+       "privateWorkingSet": 53383168,
+       "processes": 1
+      },
+      {
+       "privateBytes": 109264896,
+       "workingSet": 130891776,
+       "privateWorkingSet": 53174272,
+       "processes": 1
+      },
+      {
+       "privateBytes": 109301760,
+       "workingSet": 131702784,
+       "privateWorkingSet": 53260288,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 104.9,
+      "workingSet": 125.5,
+      "privateWorkingSet": 50.8
+     }
+    }
+   },
+   "probe": "BENCH probe windowImpl=Avalonia.Win32.WindowImpl remoteSession=True modules=libskiasharp.dll,av_libglesv2.dll,dxgi.dll,d3d11.dll,dcomp.dll,windows.ui.dll,windows.ui.immersive.dll,libharfbuzzsharp.dll",
+   "median": {
+    "windowMsFromWait": 1194.2,
+    "readyMs": 1199.1
+   }
+  },
+  "--render software（CPU 软件渲染）": {
+   "args": [
+    "--render",
+    "software"
+   ],
+   "startup": [
+    {
+     "windowMsFromWait": 988.6,
+     "readyMs": 992.3
+    },
+    {
+     "windowMsFromWait": 998.7,
+     "readyMs": 1008.6
+    },
+    {
+     "windowMsFromWait": 963.5,
+     "readyMs": 973.4
+    },
+    {
+     "windowMsFromWait": 966.1,
+     "readyMs": 969.4
+    },
+    {
+     "windowMsFromWait": 948.4,
+     "readyMs": 956.4
+    }
+   ],
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 43458560,
+       "workingSet": 95973376,
+       "privateWorkingSet": 39137280,
+       "processes": 1
+      },
+      {
+       "privateBytes": 43560960,
+       "workingSet": 95928320,
+       "privateWorkingSet": 39079936,
+       "processes": 1
+      },
+      {
+       "privateBytes": 43454464,
+       "workingSet": 95973376,
+       "privateWorkingSet": 39157760,
+       "processes": 1
+      },
+      {
+       "privateBytes": 43360256,
+       "workingSet": 95907840,
+       "privateWorkingSet": 39071744,
+       "processes": 1
+      },
+      {
+       "privateBytes": 43302912,
+       "workingSet": 95870976,
+       "privateWorkingSet": 39043072,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 41.4,
+      "workingSet": 91.5,
+      "privateWorkingSet": 37.3
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 50806784,
+       "workingSet": 103186432,
+       "privateWorkingSet": 47435776,
+       "processes": 1
+      },
+      {
+       "privateBytes": 50835456,
+       "workingSet": 103223296,
+       "privateWorkingSet": 47464448,
+       "processes": 1
+      },
+      {
+       "privateBytes": 50782208,
+       "workingSet": 103149568,
+       "privateWorkingSet": 47403008,
+       "processes": 1
+      },
+      {
+       "privateBytes": 50958336,
+       "workingSet": 103227392,
+       "privateWorkingSet": 47505408,
+       "processes": 1
+      },
+      {
+       "privateBytes": 50720768,
+       "workingSet": 102948864,
+       "privateWorkingSet": 47226880,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 48.5,
+      "workingSet": 98.4,
+      "privateWorkingSet": 45.2
+     }
+    }
+   },
+   "probe": "BENCH probe windowImpl=Avalonia.Win32.WindowImpl remoteSession=True modules=libskiasharp.dll,windows.ui.dll,windows.ui.immersive.dll,dcomp.dll,d3d11.dll,dxgi.dll,libharfbuzzsharp.dll",
+   "median": {
+    "windowMsFromWait": 966.1,
+    "readyMs": 973.4
+   }
+  },
+  "--composition redirection（重定向表面）": {
+   "args": [
+    "--composition",
+    "redirection"
+   ],
+   "startup": [
+    {
+     "windowMsFromWait": 1172.5,
+     "readyMs": 1181.1
+    },
+    {
+     "windowMsFromWait": 1163.0,
+     "readyMs": 1177.2
+    },
+    {
+     "windowMsFromWait": 1177.6,
+     "readyMs": 1180.2
+    },
+    {
+     "windowMsFromWait": 1163.2,
+     "readyMs": 1169.2
+    },
+    {
+     "windowMsFromWait": 1177.4,
+     "readyMs": 1184.6
+    }
+   ],
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 115273728,
+       "workingSet": 122425344,
+       "privateWorkingSet": 44650496,
+       "processes": 1
+      },
+      {
+       "privateBytes": 116944896,
+       "workingSet": 122916864,
+       "privateWorkingSet": 45178880,
+       "processes": 1
+      },
+      {
+       "privateBytes": 116961280,
+       "workingSet": 121462784,
+       "privateWorkingSet": 44634112,
+       "processes": 1
+      },
+      {
+       "privateBytes": 116793344,
+       "workingSet": 122515456,
+       "privateWorkingSet": 44838912,
+       "processes": 1
+      },
+      {
+       "privateBytes": 117673984,
+       "workingSet": 123285504,
+       "privateWorkingSet": 45494272,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 111.5,
+      "workingSet": 116.8,
+      "privateWorkingSet": 42.8
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 119644160,
+       "workingSet": 129372160,
+       "privateWorkingSet": 53043200,
+       "processes": 1
+      },
+      {
+       "privateBytes": 119271424,
+       "workingSet": 129323008,
+       "privateWorkingSet": 53002240,
+       "processes": 1
+      },
+      {
+       "privateBytes": 117702656,
+       "workingSet": 129089536,
+       "privateWorkingSet": 52789248,
+       "processes": 1
+      },
+      {
+       "privateBytes": 119660544,
+       "workingSet": 129298432,
+       "privateWorkingSet": 53006336,
+       "processes": 1
+      },
+      {
+       "privateBytes": 119640064,
+       "workingSet": 129359872,
+       "privateWorkingSet": 53035008,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 114.1,
+      "workingSet": 123.3,
+      "privateWorkingSet": 50.6
+     }
+    }
+   },
+   "probe": "BENCH probe windowImpl=Avalonia.Win32.WindowImpl remoteSession=True modules=libskiasharp.dll,av_libglesv2.dll,dxgi.dll,d3d11.dll,windows.ui.dll,windows.ui.immersive.dll,dcomp.dll,libharfbuzzsharp.dll",
+   "median": {
+    "windowMsFromWait": 1172.5,
+    "readyMs": 1180.2
+   }
+  }
+ }
+}

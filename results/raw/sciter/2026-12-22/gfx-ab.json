@@ -1,0 +1,36 @@
+{
+  "note": "同一时段 A/B：默认后端与软件光栅各 5 轮中位数；不进主表（任务要求不为刷分换后端）",
+  "rounds": 5,
+  "machine": [
+    {
+      "name": "11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz",
+      "cores": 8,
+      "logical": 16,
+      "maxMHz": 3600
+    }
+  ],
+  "groups": {
+    "默认（AUTO = windows-dx11-angle-skia）": {
+      "memory": {
+        "idle (settings)": 82.2,
+        "dashboard 10k rows": 94.2
+      },
+      "cpu": {
+        "log stream 50 ms at cap": 18.22,
+        "idle (dashboard 10k)": 0.0
+      },
+      "startup": 352.3
+    },
+    "skia-raster（软件光栅，--sciter-gfx skia-raster）": {
+      "memory": {
+        "idle (settings)": 15.1,
+        "dashboard 10k rows": 33.9
+      },
+      "cpu": {
+        "log stream 50 ms at cap": 40.04,
+        "idle (dashboard 10k)": 0.0
+      },
+      "startup": 178.8
+    }
+  }
+}

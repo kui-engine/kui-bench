@@ -1,0 +1,150 @@
+{
+  "framework": {
+    "key": "kui",
+    "name": "KUI",
+    "version": "3.62.0",
+    "packages": [
+      {
+        "name": "kui-cpp-wrapper-sdk-3.62.0-windows-x64.zip",
+        "sha256": "dffa4ce595083c4e3566691c25f590ad23d49c1bd03e5cc76ded826b9d08f5f5"
+      }
+    ]
+  },
+  "metric": "memory",
+  "date": "2026-12-19",
+  "durationSeconds": 68.5,
+  "bench": {
+    "commit": "1fb2e133c47b3429e61e0d989001afccac6e24d5",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-19T09:24:58+0000",
+    "cpuPercent": 5.3,
+    "availableMemoryMiB": 13261,
+    "virtualBox": [],
+    "foreground": {
+      "title": "",
+      "process": "System Idle Process"
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "就绪（BENCH ready 且窗口出现）后再等 5 s，按进程树（psutil 递归子进程）求和：privateBytes = 私有提交（PROCESS_MEMORY_COUNTERS_EX.PrivateUsage），workingSet = 工作集，privateWorkingSet = 只属于本进程的工作集页（psutil uss）。",
+    "rounds": 5,
+    "cases": {
+      "idle (settings)": {
+        "samples": [
+          {
+            "privateBytes": 126021632,
+            "workingSet": 76705792,
+            "privateWorkingSet": 43790336,
+            "processes": 1,
+            "round": 0
+          },
+          {
+            "privateBytes": 127131648,
+            "workingSet": 76738560,
+            "privateWorkingSet": 43835392,
+            "processes": 1,
+            "round": 1
+          },
+          {
+            "privateBytes": 125915136,
+            "workingSet": 76795904,
+            "privateWorkingSet": 43888640,
+            "processes": 1,
+            "round": 2
+          },
+          {
+            "privateBytes": 126566400,
+            "workingSet": 76636160,
+            "privateWorkingSet": 43728896,
+            "processes": 1,
+            "round": 3
+          },
+          {
+            "privateBytes": 125677568,
+            "workingSet": 76759040,
+            "privateWorkingSet": 43843584,
+            "processes": 1,
+            "round": 4
+          }
+        ],
+        "median": {
+          "privateBytes": 126021632,
+          "workingSet": 76738560,
+          "privateWorkingSet": 43835392,
+          "processes": 1
+        }
+      },
+      "dashboard 10k rows": {
+        "samples": [
+          {
+            "privateBytes": 131883008,
+            "workingSet": 82501632,
+            "privateWorkingSet": 49586176,
+            "processes": 1,
+            "round": 0
+          },
+          {
+            "privateBytes": 131887104,
+            "workingSet": 82546688,
+            "privateWorkingSet": 49618944,
+            "processes": 1,
+            "round": 1
+          },
+          {
+            "privateBytes": 131858432,
+            "workingSet": 82575360,
+            "privateWorkingSet": 49659904,
+            "processes": 1,
+            "round": 2
+          },
+          {
+            "privateBytes": 132882432,
+            "workingSet": 82509824,
+            "privateWorkingSet": 49598464,
+            "processes": 1,
+            "round": 3
+          },
+          {
+            "privateBytes": 133099520,
+            "workingSet": 82452480,
+            "privateWorkingSet": 49549312,
+            "processes": 1,
+            "round": 4
+          }
+        ],
+        "median": {
+          "privateBytes": 131887104,
+          "workingSet": 82509824,
+          "privateWorkingSet": 49598464,
+          "processes": 1
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-19T09:26:08+0000",
+    "cpuPercent": 6.9,
+    "availableMemoryMiB": 13265,
+    "virtualBox": [],
+    "foreground": {
+      "title": "",
+      "process": "System Idle Process"
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

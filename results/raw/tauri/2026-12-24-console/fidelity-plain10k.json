@@ -1,0 +1,60 @@
+{
+  "framework": {
+    "key": "tauri",
+    "name": "Tauri",
+    "version": "2.13.1",
+    "packages": []
+  },
+  "metric": "fidelity-plain10k",
+  "date": "2026-12-24-console",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "e26101429c456039c45f474a2fe0b1707f87be8e",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-24T11:14:09+0800",
+    "cpuPercent": 8.0,
+    "virtualBoxCpuPercentOfOneCore": 104.1,
+    "availableMemoryMiB": 6172,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-24T11:14:10+0800",
+    "cpuPercent": 7.6,
+    "virtualBoxCpuPercentOfOneCore": 104.0,
+    "availableMemoryMiB": 6176,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:bench.ViewModels"
+             x:Class="bench.Views.DashboardView"
+             x:DataType="vm:DashboardViewModel">
+    <UserControl.Styles>
+        <Style Selector="Border.card">
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Padding" Value="16" />
+        </Style>
+        <Style Selector="Border.card TextBlock.label">
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="LineHeight" Value="20" />
+            <Setter Property="Foreground" Value="{DynamicResource BenchCardLabel}" />
+        </Style>
+        <Style Selector="Border.card TextBlock.value">
+            <Setter Property="Margin" Value="0,8,0,0" />
+            <Setter Property="FontSize" Value="26" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="LineHeight" Value="32" />
+            <Setter Property="Foreground" Value="{DynamicResource BenchCardValue}" />
+        </Style>
+        <Style Selector="TextBlock.head">
+            <Setter Property="Margin" Value="16,0" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Foreground" Value="{DynamicResource BenchTableHeadFg}" />
+        </Style>
+        <Style Selector="TextBlock.cell">
+            <Setter Property="Margin" Value="16,0" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Foreground" Value="{DynamicResource BenchRowFg}" />
+        </Style>
+        <Style Selector="Border.row">
+            <Setter Property="Height" Value="32" />
+            <Setter Property="BorderThickness" Value="0,0,0,1" />
+            <Setter Property="BorderBrush" Value="{DynamicResource BenchRowLine}" />
+        </Style>
+        <Style Selector="Border.row.selected">
+            <Setter Property="Background" Value="{DynamicResource BenchRowSelected}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource BenchRowSelected}" />
+        </Style>
+    </UserControl.Styles>
+
+    <UserControl.Resources>
+        <!-- 行模板：列宽 80 / 220 / 120 / 160 / 160 / 余下，每格左右内边距 16、不换行、溢出裁切；「数值」列右对齐 -->
+        <DataTemplate x:Key="RowTemplate" x:DataType="vm:RowItem">
+            <Border Classes="row" Classes.selected="{Binding Selected}">
+                <Grid ColumnDefinitions="80,220,120,160,160,*" ClipToBounds="True">
+                    <TextBlock Grid.Column="0" Classes="cell" Text="{Binding Id}" />
+                    <TextBlock Grid.Column="1" Classes="cell" Text="{Binding Name}" />
+                    <TextBlock Grid.Column="2" Classes="cell" Text="{Binding Status}" />
+                    <TextBlock Grid.Column="3" Classes="cell" Text="{Binding Region}" />
+                    <TextBlock Grid.Column="4" Classes="cell" Text="{Binding Value}" TextAlignment="Right" />
+                    <TextBlock Grid.Column="5" Classes="cell" Text="{Binding Time}" />
+                </Grid>
+            </Border>
+        </DataTemplate>
+    </UserControl.Resources>
+
+    <Grid RowDefinitions="96,24,576">
+        <!-- 统计卡 [244 + 257k, 80, 241, 96]：等分、间距 16 -->
+        <Grid Grid.Row="0" ColumnDefinitions="*,*,*,*" ColumnSpacing="16">
+            <Border Grid.Column="0" Classes="card" Background="{DynamicResource BenchCard1}">
+                <StackPanel><TextBlock Classes="label" Text="运行中节点" /><TextBlock Classes="value" Text="{Binding Running}" /></StackPanel>
+            </Border>
+            <Border Grid.Column="1" Classes="card" Background="{DynamicResource BenchCard2}">
+                <StackPanel><TextBlock Classes="label" Text="异常节点" /><TextBlock Classes="value" Text="{Binding Failed}" /></StackPanel>
+            </Border>
+            <Border Grid.Column="2" Classes="card" Background="{DynamicResource BenchCard3}">
+                <StackPanel><TextBlock Classes="label" Text="平均数值" /><TextBlock Classes="value" Text="{Binding Average}" /></StackPanel>
+            </Border>
+            <Border Grid.Column="3" Classes="card" Background="{DynamicResource BenchCard4}">
+                <StackPanel><TextBlock Classes="label" Text="最大数值" /><TextBlock Classes="value" Text="{Binding Maximum}" /></StackPanel>
+            </Border>
+        </Grid>
+
+        <!-- 表格 [244, 200, 1012, 576]：圆角 8、裁切 -->
+        <Border Grid.Row="2" CornerRadius="8" ClipToBounds="True" Background="{DynamicResource BenchTableBg}">
+            <Grid RowDefinitions="40,*">
+                <Border Grid.Row="0" Background="{DynamicResource BenchTableHeadBg}">
+                    <Grid ColumnDefinitions="80,220,120,160,160,*">
+                        <TextBlock Grid.Column="0" Classes="head" Text="#" />
+                        <TextBlock Grid.Column="1" Classes="head" Text="名称" />
+                        <TextBlock Grid.Column="2" Classes="head" Text="状态" />
+                        <TextBlock Grid.Column="3" Classes="head" Text="区域" />
+                        <TextBlock Grid.Column="4" Classes="head" Text="数值" TextAlignment="Right" />
+                        <TextBlock Grid.Column="5" Classes="head" Text="更新时间" />
+                    </Grid>
+                </Border>
+                <!-- 主实现：官方推荐的免费虚拟化写法 = ListBox（默认面板就是 VirtualizingStackPanel，只实例化可见行）。
+                     Grid 的 * 行给了确定高度，虚拟化才生效（官方文档 app-development/performance） -->
+                <ListBox Grid.Row="1" Classes="plain" IsVisible="{Binding Virtualized}"
+                         ItemsSource="{Binding Rows}" ItemTemplate="{StaticResource RowTemplate}" />
+                <!-- 对照组（table-mode full 对照组）：ItemsControl 的默认面板是普通 StackPanel，放进 ScrollViewer 后每一行都实例化 -->
+                <ScrollViewer Grid.Row="1" IsVisible="{Binding FullTable}">
+                    <ItemsControl ItemsSource="{Binding Rows}" ItemTemplate="{StaticResource RowTemplate}" />
+                </ScrollViewer>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

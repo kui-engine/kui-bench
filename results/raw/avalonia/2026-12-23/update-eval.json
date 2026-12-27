@@ -1,0 +1,58 @@
+{
+  "framework": {
+    "key": "avalonia",
+    "name": "Avalonia",
+    "version": "12.2.2",
+    "packages": []
+  },
+  "metric": "update-eval",
+  "date": "2026-12-23",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "d56b79f38e73392be62d7418466bd66ab9cb555c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T09:05:17+0800",
+    "cpuPercent": 13.7,
+    "availableMemoryMiB": 7063,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "没有更新路径对照组",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T09:05:18+0800",
+    "cpuPercent": 14.9,
+    "availableMemoryMiB": 7065,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+ "method": "Slint 渲染器对照（附加，不进主测量）：同一个 bench.exe，环境变量 SLINT_BACKEND 选渲染器。\n默认（femtovg / OpenGL）对 winit-software（CPU 软件渲染），各 5 轮：启动 → 窗口出现、启动 → BENCH ready、\n空闲（settings）与 dashboard 1 万行的内存（就绪后等 5 s）。结果写 results/raw/slint/<日期>/renderer-compare.json。\n不依赖屏幕合成（窗口出现用 Win32 窗口枚举）。用法：python harness/slint_renderer_probe.py --date 2026-12-23",
+ "rounds": 5,
+ "cases": {
+  "default (femtovg/OpenGL)": {
+   "startup": [
+    {
+     "windowMsFromWait": 794.0,
+     "readyMs": 258.5
+    },
+    {
+     "windowMsFromWait": 814.3,
+     "readyMs": 245.3
+    },
+    {
+     "windowMsFromWait": 747.9,
+     "readyMs": 246.7
+    },
+    {
+     "windowMsFromWait": 758.0,
+     "readyMs": 239.8
+    },
+    {
+     "windowMsFromWait": 754.0,
+     "readyMs": 245.0
+    }
+   ],
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 94199808,
+       "workingSet": 59256832,
+       "privateWorkingSet": 29908992,
+       "processes": 1
+      },
+      {
+       "privateBytes": 95117312,
+       "workingSet": 59269120,
+       "privateWorkingSet": 29908992,
+       "processes": 1
+      },
+      {
+       "privateBytes": 95375360,
+       "workingSet": 59265024,
+       "privateWorkingSet": 29917184,
+       "processes": 1
+      },
+      {
+       "privateBytes": 94027776,
+       "workingSet": 59297792,
+       "privateWorkingSet": 29945856,
+       "processes": 1
+      },
+      {
+       "privateBytes": 95563776,
+       "workingSet": 59199488,
+       "privateWorkingSet": 29839360,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 90.7,
+      "workingSet": 56.5,
+      "privateWorkingSet": 28.5
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 118005760,
+       "workingSet": 69791744,
+       "privateWorkingSet": 40808448,
+       "processes": 1
+      },
+      {
+       "privateBytes": 119054336,
+       "workingSet": 69861376,
+       "privateWorkingSet": 40890368,
+       "processes": 1
+      },
+      {
+       "privateBytes": 116408320,
+       "workingSet": 69828608,
+       "privateWorkingSet": 40845312,
+       "processes": 1
+      },
+      {
+       "privateBytes": 119050240,
+       "workingSet": 69771264,
+       "privateWorkingSet": 40800256,
+       "processes": 1
+      },
+      {
+       "privateBytes": 117895168,
+       "workingSet": 69730304,
+       "privateWorkingSet": 40755200,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 112.5,
+      "workingSet": 66.6,
+      "privateWorkingSet": 38.9
+     }
+    }
+   },
+   "median": {
+    "windowMsFromWait": 758.0,
+    "readyMs": 245.3
+   }
+  },
+  "SLINT_BACKEND=winit-software": {
+   "startup": [
+    {
+     "windowMsFromWait": 63.3,
+     "readyMs": 75.4
+    },
+    {
+     "windowMsFromWait": 102.5,
+     "readyMs": 79.3
+    },
+    {
+     "windowMsFromWait": 64.5,
+     "readyMs": 77.1
+    },
+    {
+     "windowMsFromWait": 51.2,
+     "readyMs": 78.5
+    },
+    {
+     "windowMsFromWait": 65.7,
+     "readyMs": 75.4
+    }
+   ],
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 8413184,
+       "workingSet": 25518080,
+       "privateWorkingSet": 7487488,
+       "processes": 1
+      },
+      {
+       "privateBytes": 8462336,
+       "workingSet": 25530368,
+       "privateWorkingSet": 7487488,
+       "processes": 1
+      },
+      {
+       "privateBytes": 8388608,
+       "workingSet": 25493504,
+       "privateWorkingSet": 7450624,
+       "processes": 1
+      },
+      {
+       "privateBytes": 8404992,
+       "workingSet": 25493504,
+       "privateWorkingSet": 7467008,
+       "processes": 1
+      },
+      {
+       "privateBytes": 8404992,
+       "workingSet": 25513984,
+       "privateWorkingSet": 7475200,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 8.0,
+      "workingSet": 24.3,
+      "privateWorkingSet": 7.1
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 12713984,
+       "workingSet": 29122560,
+       "privateWorkingSet": 11595776,
+       "processes": 1
+      },
+      {
+       "privateBytes": 12804096,
+       "workingSet": 29208576,
+       "privateWorkingSet": 11673600,
+       "processes": 1
+      },
+      {
+       "privateBytes": 12726272,
+       "workingSet": 29122560,
+       "privateWorkingSet": 11599872,
+       "processes": 1
+      },
+      {
+       "privateBytes": 12738560,
+       "workingSet": 29167616,
+       "privateWorkingSet": 11640832,
+       "processes": 1
+      },
+      {
+       "privateBytes": 12713984,
+       "workingSet": 29147136,
+       "privateWorkingSet": 11608064,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 12.1,
+      "workingSet": 27.8,
+      "privateWorkingSet": 11.1
+     }
+    }
+   },
+   "median": {
+    "windowMsFromWait": 64.5,
+    "readyMs": 77.1
+   }
+  }
+ }
+}

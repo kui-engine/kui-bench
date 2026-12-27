@@ -1,0 +1,187 @@
+{
+  "framework": {
+    "key": "kui",
+    "name": "KUI",
+    "version": "3.62.1",
+    "packages": [
+      {
+        "name": "kui-cpp-wrapper-sdk-3.62.1-windows-x64.zip",
+        "sha256": "0082232e776e3fe7289c39196a66c30b7012565436c49d69c0914469b2a2e11f"
+      }
+    ]
+  },
+  "metric": "update-cost",
+  "date": "2026-12-22",
+  "durationSeconds": 241.6,
+  "bench": {
+    "commit": "3e3db85a0a9ab214124b0358f68ab580d4820fa5",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-22T22:01:25+0800",
+    "cpuPercent": 8.6,
+    "availableMemoryMiB": 7750,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 2.0
+  },
+  "result": {
+    "method": "就绪后等 6 s（让首帧与空闲稳定），记进程树 CPU 时间；发一次 update（改前 1000 行的数值格），等程序打出 done 行再等 8 s（让随后的样式 / 排版 / 绘制帧跑完），再记 CPU 时间，差值 = 这次更新的整帧 CPU 代价（秒，含改 DOM 与之后的帧；多线程时可能大于墙钟时间）。",
+    "rounds": 5,
+    "cases": {
+      "VirtualList 池模式 1 万行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "frameCpuSeconds": 0.0156,
+            "updateWorkMs": 0.0826
+          },
+          {
+            "round": 1,
+            "frameCpuSeconds": 0.0,
+            "updateWorkMs": 0.0903
+          },
+          {
+            "round": 2,
+            "frameCpuSeconds": 0.0,
+            "updateWorkMs": 0.0814
+          },
+          {
+            "round": 3,
+            "frameCpuSeconds": 0.0156,
+            "updateWorkMs": 0.1188
+          },
+          {
+            "round": 4,
+            "frameCpuSeconds": 0.0,
+            "updateWorkMs": 0.1539
+          }
+        ],
+        "median": {
+          "frameCpuSeconds": 0.0,
+          "updateWorkMs": 0.0903
+        }
+      },
+      "普通 DOM 1000 行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "1000",
+          "--table-mode",
+          "full"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "frameCpuSeconds": 0.2188,
+            "updateWorkMs": 1.0668
+          },
+          {
+            "round": 1,
+            "frameCpuSeconds": 0.2188,
+            "updateWorkMs": 1.091
+          },
+          {
+            "round": 2,
+            "frameCpuSeconds": 0.2031,
+            "updateWorkMs": 1.0678
+          },
+          {
+            "round": 3,
+            "frameCpuSeconds": 0.2031,
+            "updateWorkMs": 1.6986
+          },
+          {
+            "round": 4,
+            "frameCpuSeconds": 0.2031,
+            "updateWorkMs": 1.0718
+          }
+        ],
+        "median": {
+          "frameCpuSeconds": 0.2031,
+          "updateWorkMs": 1.0718
+        }
+      },
+      "普通 DOM 1 万行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000",
+          "--table-mode",
+          "full"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "frameCpuSeconds": 1.4375,
+            "updateWorkMs": 9.2185
+          },
+          {
+            "round": 1,
+            "frameCpuSeconds": 1.3594,
+            "updateWorkMs": 10.4119
+          },
+          {
+            "round": 2,
+            "frameCpuSeconds": 1.4844,
+            "updateWorkMs": 10.7193
+          },
+          {
+            "round": 3,
+            "frameCpuSeconds": 1.3438,
+            "updateWorkMs": 11.0823
+          },
+          {
+            "round": 4,
+            "frameCpuSeconds": 1.3906,
+            "updateWorkMs": 10.8103
+          }
+        ],
+        "median": {
+          "frameCpuSeconds": 1.3906,
+          "updateWorkMs": 10.7193
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-22T22:05:28+0800",
+    "cpuPercent": 6.7,
+    "availableMemoryMiB": 7946,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "framework": {
+    "key": "wails",
+    "name": "Wails",
+    "version": "3.1.0",
+    "packages": []
+  },
+  "metric": "fidelity-skin",
+  "date": "2026-12-23",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "06dddd32af2c4ac270f232990ed2002ddc64a69c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T13:12:30+0800",
+    "cpuPercent": 9.2,
+    "availableMemoryMiB": 6860,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "没有设置屏皮肤对照组",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T13:12:31+0800",
+    "cpuPercent": 8.8,
+    "availableMemoryMiB": 6861,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

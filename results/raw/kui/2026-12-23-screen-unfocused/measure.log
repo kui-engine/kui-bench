@@ -1,0 +1,4 @@
+
+===== 2026-12-23T12:53:31 measure kui --rounds 5 --desktop-wait 120 --date 2026-12-23-screen-unfocused --metrics memory,memory-virtual --ime-mode unfocused
+[kui] memory: null
+[kui] memory-virtual: "没有手写窗口化对照组"

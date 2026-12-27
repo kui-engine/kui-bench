@@ -1,0 +1,3 @@
+
+===== 2026-12-24T03:13:16 measure avalonia-aot --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup --ime-mode natural
+[avalonia-aot] startup: {"windowMs": 260.2171, "firstFrameMs": 503.2934, "readyLineMs": 259.2151, "appMainToReadyMs": 234.586, "launchToMainMs": 20.2375, "appInitMs": 186.4371, "appWindowCreateMs": 13.2607, "appLoadPageMs": 0.0, "appBuildContentMs": 2.6244, "appReadyIpcMs": null}

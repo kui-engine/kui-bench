@@ -1,0 +1,17 @@
+
+===== 2026-12-24T08:32:06 measure wails --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup,update,scroll,fidelity --ime-mode natural
+[wails] startup: {"windowMs": 1284.8949, "firstFrameMs": 1517.1147, "readyLineMs": 532.491, "appMainToReadyMs": 487.3604, "launchToMainMs": 38.2437, "appInitMs": 20.6464, "appWindowCreateMs": 0.0304, "appLoadPageMs": 394.8946, "appBuildContentMs": 70.5606, "appReadyIpcMs": 2.0876}
+[wails] update: {"sendToVisibleMs": 199.92579999999998, "sendToRecvMs": 0.05595, "recvToStartMs": 0.76525, "updateWorkMs": 1.0, "doneToVisibleMs": 198.04895, "sendToDoneMs": 1.8227}
+[wails] scroll: {"changedFrames": 44, "samplePeriodMs": 16.66, "p50": 16.64515, "p95": 17.91759, "p99": 33.385729999999995, "max": 33.9456, "over25ms": 2, "over50ms": 0, "activeMs": 749.6404}
+[wails] fidelity: null
+
+===== 2026-12-24T08:35:43 measure wails --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[wails] update-full: "这个框架的实现本身就是整表真实控件，主指标 update 已覆盖"
+[wails] table10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[wails] update-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[wails] scroll-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[wails] fidelity-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[wails] fidelity-skin: "没有设置屏皮肤对照组"
+[wails] update-virtual: {"sendToVisibleMs": 16.460749999999997, "sendToRecvMs": 0.0574, "recvToStartMs": 0.726, "updateWorkMs": 0.4, "doneToVisibleMs": 15.2399, "sendToDoneMs": 1.2351999999999999}
+[wails] scroll-virtual: {"changedFrames": 43, "samplePeriodMs": 16.663, "p50": 16.613, "p95": 31.925894999999937, "p99": 33.596405, "max": 33.6499, "over25ms": 3, "over50ms": 0, "activeMs": 749.9195}
+[wails] update-eval: {"sendToVisibleMs": 199.8795, "sendToRecvMs": 0.06459999999999999, "recvToStartMs": 0.66235, "updateWorkMs": 1.0, "doneToVisibleMs": 197.85405, "sendToDoneMs": 1.8062}

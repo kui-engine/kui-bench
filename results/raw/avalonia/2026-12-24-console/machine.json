@@ -1,0 +1,45 @@
+{
+  "cpu": [
+    {
+      "name": "11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz",
+      "cores": 8,
+      "logical": 16,
+      "maxMHz": 3600
+    }
+  ],
+  "gpu": [
+    {
+      "name": "OrayIddDriver Device",
+      "driver": "17.50.19.949"
+    },
+    {
+      "name": "USB Mobile Monitor Virtual Display",
+      "driver": "2.0.0.1"
+    },
+    {
+      "name": "NVIDIA GeForce GTX 1650",
+      "driver": "32.0.15.6094"
+    }
+  ],
+  "ramGiB": 31.8,
+  "os": {
+    "caption": "Microsoft Windows 10 专业版",
+    "version": "10.0.19045",
+    "build": "19045",
+    "arch": "64 位"
+  },
+  "displays": [
+    {
+      "adapter": "NVIDIA GeForce GTX 1650",
+      "primary": true,
+      "width": 2560,
+      "height": 1440,
+      "refreshHz": 75,
+      "bitsPerPixel": 32,
+      "systemDpi": 96,
+      "scalePercent": 100
+    }
+  ],
+  "remoteSession": false,
+  "python": "3.13.3"
+}

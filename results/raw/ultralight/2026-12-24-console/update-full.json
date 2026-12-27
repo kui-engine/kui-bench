@@ -1,0 +1,60 @@
+{
+  "framework": {
+    "key": "ultralight",
+    "name": "Ultralight",
+    "version": "2.0.0-beta.3",
+    "packages": []
+  },
+  "metric": "update-full",
+  "date": "2026-12-24-console",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "e26101429c456039c45f474a2fe0b1707f87be8e",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-24T08:43:30+0800",
+    "cpuPercent": 9.3,
+    "virtualBoxCpuPercentOfOneCore": 99.4,
+    "availableMemoryMiB": 6653,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "waitedSeconds": 1.9
+  },
+  "result": {
+    "skipped": "这个框架的实现本身就是整表真实控件，主指标 update 已覆盖",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-24T08:43:31+0800",
+    "cpuPercent": 7.0,
+    "virtualBoxCpuPercentOfOneCore": 102.5,
+    "availableMemoryMiB": 6657,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ]
+  }
+}

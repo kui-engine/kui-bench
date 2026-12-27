@@ -1,0 +1,89 @@
+{
+  "framework": {
+    "key": "ultralight",
+    "name": "Ultralight",
+    "version": "2.0.0-beta.3",
+    "packages": []
+  },
+  "metric": "size",
+  "date": "2026-12-23",
+  "durationSeconds": 13.6,
+  "bench": {
+    "commit": "c22b2f0de4bce04c069b04047705376f8e4ff9cd",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T13:44:46+0800",
+    "cpuPercent": 21.1,
+    "availableMemoryMiB": 6549,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 32.3
+  },
+  "result": {
+    "method": "程序目录逐个文件大小求和；精简目录只放应用必需的文件（required 列表）并实际启动三个屏确认能跑；安装包：框架有官方安装器 / 打包器的另列其产物（installers），都用 zip（deflate 9）压缩目录作为统一口径（KUI 没有官方安装器）。不含系统自带的 VC++ 运行库。",
+    "fullDir": {
+      "bytes": 63962594,
+      "files": 16,
+      "zipBytes": 25012381,
+      "note": "kui_c_copy_runtime_dlls() 默认部署的全部运行库（含 FFmpeg、PDF、3D、编辑器等可选插件）"
+    },
+    "minimalDir": {
+      "bytes": 63962594,
+      "files": 16,
+      "zipBytes": 25012381,
+      "contents": [
+        "bench.exe",
+        "AppCore.dll",
+        "Ultralight.dll",
+        "UltralightCore.dll",
+        "WebCore.dll",
+        "assets"
+      ],
+      "runs": {
+        "dashboard-light": "ready",
+        "settings-light": "ready",
+        "log-light": "ready"
+      }
+    },
+    "installers": [],
+    "median": {
+      "fullDirMiB": 61.0,
+      "minimalDirMiB": 61.0,
+      "fullZipMiB": 23.85,
+      "minimalZipMiB": 23.85
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T13:45:01+0800",
+    "cpuPercent": 24.6,
+    "availableMemoryMiB": 6499,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

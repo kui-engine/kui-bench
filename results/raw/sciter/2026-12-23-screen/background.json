@@ -1,0 +1,90 @@
+[
+  {
+    "time": "2026-12-23T13:52:46+0000",
+    "cpuPercent": 8.1,
+    "virtualBoxCpuPercentOfOneCore": 104.2,
+    "availableMemoryMiB": 7136,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "note": "sciter natural startup,update,scroll,fidelity 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T14:40:03+0000",
+    "cpuPercent": 9.2,
+    "virtualBoxCpuPercentOfOneCore": 103.3,
+    "availableMemoryMiB": 5586,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      1208,
+      33
+    ],
+    "note": "sciter natural startup 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T15:06:02+0000",
+    "cpuPercent": 16.1,
+    "virtualBoxCpuPercentOfOneCore": 105.8,
+    "availableMemoryMiB": 6053,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      80,
+      1330
+    ],
+    "note": "sciter natural startup 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T15:15:06+0000",
+    "cpuPercent": 17.8,
+    "virtualBoxCpuPercentOfOneCore": 103.9,
+    "availableMemoryMiB": 5955,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "chrome.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      9,
+      1048
+    ],
+    "note": "sciter natural startup 开测前",
+    "strayBenchProcesses": []
+  }
+]

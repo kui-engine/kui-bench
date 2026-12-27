@@ -1,0 +1,8 @@
+
+===== 2026-12-24T02:29:35 measure slint --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup,update,scroll,fidelity --ime-mode natural
+[slint] startup: {"windowMs": 794.5228, "firstFrameMs": null, "readyLineMs": 245.698, "appMainToReadyMs": 181.415, "launchToMainMs": 58.1883, "appInitMs": 175.2079, "appWindowCreateMs": 0.0289, "appLoadPageMs": 0.0, "appBuildContentMs": 6.0172, "appReadyIpcMs": null}
+[slint] startup: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] startup: {"windowMs": 792.3547, "firstFrameMs": null, "readyLineMs": 257.788, "appMainToReadyMs": 194.5057, "launchToMainMs": 56.3146, "appInitMs": 188.0192, "appWindowCreateMs": 0.0292, "appLoadPageMs": 0.0, "appBuildContentMs": 6.0829, "appReadyIpcMs": null}
+[slint] startup: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] startup: {"windowMs": 809.1008, "firstFrameMs": null, "readyLineMs": 243.9204, "appMainToReadyMs": 187.6529, "launchToMainMs": 56.2292, "appInitMs": 181.5963, "appWindowCreateMs": 0.0305, "appLoadPageMs": 0.0, "appBuildContentMs": 6.0159, "appReadyIpcMs": null}
+[slint] startup: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测

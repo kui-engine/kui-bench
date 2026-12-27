@@ -1,0 +1,178 @@
+[
+  {
+    "time": "2026-12-24T08:39:34+0800",
+    "cpuPercent": 8.6,
+    "virtualBoxCpuPercentOfOneCore": 103.6,
+    "availableMemoryMiB": 6690,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "ultralight startup,update,scroll,fidelity 开测前（2 六个没测到的框架：主指标）",
+    "idleSeconds": 24876.8,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.39,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 24866.8,
+    "task": 11,
+    "extraEnv": {}
+  },
+  {
+    "time": "2026-12-24T08:42:57+0800",
+    "cpuPercent": 8.4,
+    "virtualBoxCpuPercentOfOneCore": 103.8,
+    "availableMemoryMiB": 6678,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "ultralight 测完",
+    "idleSeconds": 25080.0,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.39,
+      "nonBlack": true
+    },
+    "taskSeconds": 198.1,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 24866.8,
+    "exitCode": 0,
+    "task": 11
+  },
+  {
+    "time": "2026-12-24T08:43:25+0800",
+    "cpuPercent": 7.2,
+    "virtualBoxCpuPercentOfOneCore": 104.2,
+    "availableMemoryMiB": 6701,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "ultralight update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval 开测前（2 六个没测到的框架：对照组）",
+    "idleSeconds": 25108.5,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.39,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 25103.4,
+    "task": 12,
+    "extraEnv": {}
+  },
+  {
+    "time": "2026-12-24T08:46:36+0800",
+    "cpuPercent": 7.4,
+    "virtualBoxCpuPercentOfOneCore": 103.0,
+    "availableMemoryMiB": 6669,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "ultralight 测完",
+    "idleSeconds": 25299.7,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.39,
+      "nonBlack": true
+    },
+    "taskSeconds": 186.1,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 25103.4,
+    "exitCode": 0,
+    "task": 12
+  }
+]

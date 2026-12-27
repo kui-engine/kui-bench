@@ -1,0 +1,63 @@
+{
+  "framework": {
+    "key": "electron",
+    "name": "Electron",
+    "version": "45.8.2",
+    "packages": [
+      {
+        "name": "electron-v45.8.2-win32-x64.zip",
+        "sha256": "995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3"
+      }
+    ]
+  },
+  "metric": "update-full",
+  "date": "2026-12-22",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "8fa35bd0ba4670919eb5edaa74b31d0fb4bd5fe0",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T00:00:49+0800",
+    "cpuPercent": 11.3,
+    "availableMemoryMiB": 6766,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "这个框架的实现本身就是整表真实控件，主指标 update 已覆盖",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T00:00:50+0800",
+    "cpuPercent": 8.6,
+    "availableMemoryMiB": 6771,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

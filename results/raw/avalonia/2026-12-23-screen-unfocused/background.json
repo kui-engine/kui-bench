@@ -1,0 +1,24 @@
+[
+  {
+    "time": "2026-12-23T14:36:45+0000",
+    "cpuPercent": 9.8,
+    "virtualBoxCpuPercentOfOneCore": 105.8,
+    "availableMemoryMiB": 5635,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      539,
+      1430
+    ],
+    "note": "avalonia unfocused memory,memory-virtual 开测前",
+    "strayBenchProcesses": []
+  }
+]

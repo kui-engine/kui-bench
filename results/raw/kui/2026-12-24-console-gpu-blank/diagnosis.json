@@ -1,0 +1,36 @@
+{
+  "说明": "只读诊断（W20，控制台条件，2026-12-24 约 02:25，不编译、不改代码）：KUI 默认(GPU)窗口在本机显卡的控制台会话里屏幕上全白，KUI_FORCE_CPU=1 正常",
+  "会话": "主会话用 tscon 把会话切到控制台，显示适配器 NVIDIA GeForce GTX 1650，2560x1440，系统报告 75 Hz（主会话测约 74 Hz），DPI 100%",
+  "程序": "kui_bench.exe（dashboard / light，1280x800）；另试了 SDK 自带 kui_dashboard.exe，同样屏幕上白",
+  "屏幕取图": {
+    "GDI(mss)": "KUI 默认(GPU)窗口客户区平均像素 255.0、就绪标记点 #FFFFFF；KUI_FORCE_CPU=1 时平均 228.7、标记点 #00E676；Qt 228.3、Electron 228.8 均正常",
+    "PrintWindow(PW_RENDERFULLCONTENT)": "GPU 窗口纯白",
+    "Windows Graphics Capture(窗口)": "GPU 窗口纯白（见 screen-wgc-gpu-window-white.png）",
+    "DXGI Desktop Duplication(dxcam)": "整个测试过程没有取到帧，无结论"
+  },
+  "KUI自己的DevTools截图": "GPU 版有内容（devtools-screenshot-gpu-has-content.png，1280x800）",
+  "渲染统计": {
+    "GPU": {
+      "backend": "Skia (GPU/OpenGL)",
+      "framesPainted": 3,
+      "framesReused": 0,
+      "autoDamage.fullFrames": 3,
+      "presentFps": 0,
+      "performance.frameCount": 7,
+      "fps": 193.67,
+      "compositeMs": 2.12,
+      "presentEndpoints.submitted": "available（native-present-call-return），displayed: pending（需要 KUI_PRESENTMON_PATH，没配）"
+    },
+    "CPU(KUI_FORCE_CPU=1)": {
+      "backend": "Skia (CPU)",
+      "framesPainted": 3,
+      "framesReused": 0,
+      "autoDamage.fullFrames": 3,
+      "presentFps": 0
+    }
+  },
+  "stderr": "两种模式下 stderr 都是空的（没有渲染后端 / 呈现方式的日志输出）",
+  "没排除的可能": "这是 tscon 切出来的会话，不是在本机直接登录的会话；需要在真实本机登录下复现，并有人在屏幕上看一眼 KUI 窗口是否真的白（GDI / PrintWindow / WGC 读到的都是 DWM 合成面，不能区分「KUI 没上屏」与「合成面里没有 KUI 内容」）",
+  "其它框架的渲染后端": "Slint = femtovg(WGL OpenGL，nvoglv64)；Avalonia / Flutter = ANGLE(GLES→D3D11)；Qt / Ultralight = D3D11；Sciter = ANGLE D3D11 + Skia；Electron / Tauri / Wails = Chromium / WebView2",
+  "Slint 对照（02:45）": "Slint 默认(femtovg / WGL OpenGL)窗口在同一会话里屏幕上同样纯白（客户区平均 255.0、标记点 #FFFFFF，startup 5/5 样本没有首帧观测，见 results/raw/slint/2026-12-24-console/startup.json）；SLINT_BACKEND=winit-software 正常（平均 228.7、#00E676）。结论倾向：这个会话里 WGL OpenGL 窗口都上不了屏，KUI 不是唯一受影响的；ANGLE(D3D11) 与 D3D11 的 Avalonia / Qt / Electron 正常"
+}

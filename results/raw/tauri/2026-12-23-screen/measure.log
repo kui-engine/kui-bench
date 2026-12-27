@@ -1,0 +1,24 @@
+
+===== 2026-12-23T15:16:03 measure tauri --rounds 5 --desktop-wait 40 --date 2026-12-23-screen --metrics startup,update,scroll,fidelity --ime-mode natural
+
+===== 2026-12-23T15:58:19 measure tauri --rounds 5 --desktop-wait 40 --date 2026-12-23-screen --metrics update,scroll,fidelity --ime-mode natural
+[tauri] update: {"sendToVisibleMs": 205.2004, "sendToRecvMs": 0.06155, "recvToStartMs": 0.5727, "updateWorkMs": 1.0, "doneToVisibleMs": 203.47570000000002, "sendToDoneMs": 1.6583}
+[tauri] update: 第 1 次不完整（20/50 个样本缺屏幕上的观测），重测
+[tauri] update: {"sendToVisibleMs": 204.7765, "sendToRecvMs": 0.05465, "recvToStartMs": 0.5844499999999999, "updateWorkMs": 1.0, "doneToVisibleMs": 202.85320000000002, "sendToDoneMs": 1.6488}
+[tauri] update: 第 2 次不完整（30/50 个样本缺屏幕上的观测），重测
+[tauri] update: 第 3 次不完整（ScreenShotError: Windows graphics function failed (no error provided): BitBlt），重测
+[tauri] update: 第 4 次：桌面不在合成，等待超时
+[tauri] scroll: {"changedFrames": 0, "samplePeriodMs": 15.329, "p50": 22.931199999999997, "p95": 38.5081, "p99": 55.36911799999996, "max": 60.65885, "over25ms": 13.0, "over50ms": 1.0, "activeMs": 620.8914500000001}
+[tauri] scroll: 第 1 次不完整（3/5 个样本缺屏幕上的观测），重测
+[tauri] scroll: {"changedFrames": 0, "samplePeriodMs": 15.161, "p50": 30.722949999999997, "p95": 30.722949999999997, "p99": 30.722949999999997, "max": 30.722949999999997, "over25ms": 1.0, "over50ms": 0.0, "activeMs": 30.722949999999997}
+[tauri] scroll: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[tauri] scroll: 第 3 次不完整（ScreenShotError: Windows graphics function failed (no error provided): BitBlt），重测
+[tauri] scroll: 第 4 次：桌面不在合成，等待超时
+[tauri] fidelity: 第 1 次不完整（ScreenShotError: Windows graphics function failed: BitBlt: 拒绝访问。），重测
+[tauri] fidelity: 第 2 次：桌面不在合成，等待超时
+[tauri] update: 第 1 次：桌面不在合成，等待超时
+[tauri] update: 跳过——桌面画面没有在合成（累计等了约 266 s 仍不稳定）或测量中途掉线，多次都不完整
+[tauri] scroll: 第 1 次：桌面不在合成，等待超时
+[tauri] scroll: 跳过——桌面画面没有在合成（累计等了约 306 s 仍不稳定）或测量中途掉线，多次都不完整
+[tauri] fidelity: 第 1 次：桌面不在合成，等待超时
+[tauri] fidelity: null

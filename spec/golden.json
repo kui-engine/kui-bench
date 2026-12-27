@@ -1,0 +1,23 @@
+{
+  "rows": 10000,
+  "table_initial_sha256": "2f6fdaa9e9deb3c4096197b0ccc560ac6254c88fab91166c90afc9019fa225cc",
+  "table_after_update_1_sha256": "9bad5be00bb6cf5aec6af59895f0928b8e6cd71f63ce4c052c9a2c7020d9acd1",
+  "table_after_update_2_sha256": "44cac2175b67d19e89a41783575131424a7701a379e270d3a2983df3a779afe2",
+  "cards": [
+    "2452",
+    "2448",
+    "50376.85",
+    "99979.60"
+  ],
+  "first_rows": [
+    "1\tsenu-164\t运行中\teu-west-1\t89338.37\t05:11:57",
+    "2\tpavo-517\t运行中\tcn-north-1\t3360.32\t21:11:49",
+    "3\ttipa-586\t已暂停\tcn-east-2\t66510.28\t09:56:15"
+  ],
+  "log_first_1000_sha256": "7cfeeaa406c09a3923d06fef1c184efcd150a43de84e1ec0139b2d61088895ea",
+  "log_first_lines": [
+    "00:00:00.000\tINFO\tgateway 重试 请求 #305621 用时 951 ms",
+    "00:00:00.050\tERROR\tbilling 完成 请求 #243865 用时 768 ms",
+    "00:00:00.100\tWARN\tgateway 缓存 请求 #983324 用时 312 ms"
+  ]
+}

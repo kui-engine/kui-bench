@@ -1,0 +1,4 @@
+
+===== 2026-12-23T13:14:38 measure tauri --rounds 5 --desktop-wait 120 --date 2026-12-23-screen-unfocused --metrics memory,memory-virtual --ime-mode unfocused
+[tauri] memory: null
+[tauri] memory-virtual: null

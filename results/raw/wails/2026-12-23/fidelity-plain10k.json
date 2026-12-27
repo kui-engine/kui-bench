@@ -1,0 +1,58 @@
+{
+  "framework": {
+    "key": "wails",
+    "name": "Wails",
+    "version": "3.1.0",
+    "packages": []
+  },
+  "metric": "fidelity-plain10k",
+  "date": "2026-12-23",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "06dddd32af2c4ac270f232990ed2002ddc64a69c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T13:06:29+0800",
+    "cpuPercent": 8.4,
+    "availableMemoryMiB": 6823,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T13:06:30+0800",
+    "cpuPercent": 7.5,
+    "availableMemoryMiB": 6826,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

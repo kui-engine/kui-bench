@@ -1,0 +1,215 @@
+{
+  "framework": {
+    "key": "kui",
+    "name": "KUI",
+    "version": "3.62.1",
+    "packages": [
+      {
+        "name": "kui-cpp-wrapper-sdk-3.62.1-windows-x64.zip",
+        "sha256": "0082232e776e3fe7289c39196a66c30b7012565436c49d69c0914469b2a2e11f"
+      }
+    ]
+  },
+  "metric": "scroll-plain10k",
+  "date": "2026-12-23-screen",
+  "durationSeconds": 62.1,
+  "bench": {
+    "commit": "424d32ebf6628df615b11739303f8e66fe9fd294",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T12:35:19+0000",
+    "cpuPercent": 9.5,
+    "virtualBoxCpuPercentOfOneCore": 100.9,
+    "availableMemoryMiB": 7033,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "就绪后把窗口置顶，向表格中央下最深的子窗口 PostMessage 40 次 WM_MOUSEWHEEL（每次 -120，间隔 16 ms，不移动用户的光标）；同时用 GDI 截屏不停截取表格「#」列一竖条，画面变化的时刻记为一帧上屏，统计相邻两次变化的间隔。分辨率受截屏采样间隔（samplePeriodMs）与桌面合成频率限制。",
+    "variant": "1 万行普通 DOM",
+    "args": [
+      "--screen",
+      "dashboard",
+      "--rows",
+      "10000",
+      "--table-mode",
+      "full"
+    ],
+    "rounds": 5,
+    "samples": [
+      {
+        "round": 0,
+        "changedFrames": 9,
+        "grabs": 84,
+        "samplePeriodMs": 15.14,
+        "firstChangeMs": 151.8792,
+        "activeMs": 1014.7947,
+        "intervalsMs": [
+          120.812,
+          121.953,
+          120.215,
+          136.495,
+          136.429,
+          122.548,
+          118.54,
+          137.804
+        ],
+        "p50": 122.25045,
+        "p95": 137.345875,
+        "p99": 137.712535,
+        "max": 137.8042,
+        "over25ms": 8,
+        "over50ms": 8
+      },
+      {
+        "round": 1,
+        "changedFrames": 9,
+        "grabs": 84,
+        "samplePeriodMs": 15.172,
+        "firstChangeMs": 138.4891,
+        "activeMs": 1031.4413,
+        "intervalsMs": [
+          136.185,
+          121.49,
+          119.79,
+          138.216,
+          136.392,
+          120.518,
+          138.221,
+          120.63
+        ],
+        "p50": 128.83724999999998,
+        "p95": 138.21926,
+        "p99": 138.220492,
+        "max": 138.2208,
+        "over25ms": 8,
+        "over50ms": 8
+      },
+      {
+        "round": 2,
+        "changedFrames": 9,
+        "grabs": 84,
+        "samplePeriodMs": 15.149,
+        "firstChangeMs": 153.4034,
+        "activeMs": 1015.5645,
+        "intervalsMs": [
+          121.06,
+          135.766,
+          120.58,
+          121.968,
+          136.847,
+          121.195,
+          120.481,
+          137.667
+        ],
+        "p50": 121.58125,
+        "p95": 137.38011,
+        "p99": 137.609542,
+        "max": 137.6669,
+        "over25ms": 8,
+        "over50ms": 8
+      },
+      {
+        "round": 3,
+        "changedFrames": 9,
+        "grabs": 84,
+        "samplePeriodMs": 15.154,
+        "firstChangeMs": 138.1259,
+        "activeMs": 1046.3074,
+        "intervalsMs": [
+          135.823,
+          136.872,
+          136.782,
+          135.367,
+          122.094,
+          121.073,
+          136.173,
+          122.124
+        ],
+        "p50": 135.5951,
+        "p95": 136.84047,
+        "p99": 136.86561400000002,
+        "max": 136.8719,
+        "over25ms": 8,
+        "over50ms": 8
+      },
+      {
+        "round": 4,
+        "changedFrames": 10,
+        "grabs": 84,
+        "samplePeriodMs": 15.165,
+        "firstChangeMs": 137.9619,
+        "activeMs": 1135.7189,
+        "intervalsMs": [
+          136.412,
+          122.987,
+          119.786,
+          119.394,
+          137.981,
+          121.027,
+          121.241,
+          121.166,
+          135.726
+        ],
+        "p50": 121.2412,
+        "p95": 137.3532,
+        "p99": 137.85528,
+        "max": 137.9808,
+        "over25ms": 9,
+        "over50ms": 9
+      }
+    ],
+    "median": {
+      "changedFrames": 9,
+      "samplePeriodMs": 15.154,
+      "p50": 122.25045,
+      "p95": 137.3532,
+      "p99": 137.712535,
+      "max": 137.8042,
+      "over25ms": 8,
+      "over50ms": 8,
+      "activeMs": 1031.4413
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T12:36:22+0000",
+    "cpuPercent": 8.7,
+    "virtualBoxCpuPercentOfOneCore": 107.1,
+    "availableMemoryMiB": 7253,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

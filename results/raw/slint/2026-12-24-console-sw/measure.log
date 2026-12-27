@@ -1,0 +1,93 @@
+
+===== 2026-12-24T02:42:22 measure slint --rounds 5 --desktop-wait 40 --date 2026-12-24-console-sw --metrics startup,update,scroll,fidelity --ime-mode natural
+[slint] startup: {"windowMs": 107.6178, "firstFrameMs": 346.59, "readyLineMs": 72.3007, "appMainToReadyMs": 11.0531, "launchToMainMs": 57.904, "appInitMs": 4.5441, "appWindowCreateMs": 0.0265, "appLoadPageMs": 0.0, "appBuildContentMs": 6.395, "appReadyIpcMs": null}
+[slint] update: {"sendToVisibleMs": 16.71685, "sendToRecvMs": 0.0441, "recvToStartMs": 0.07645, "updateWorkMs": 0.25105, "doneToVisibleMs": 16.3527, "sendToDoneMs": 0.37265}
+[slint] scroll: {"changedFrames": 49, "samplePeriodMs": 16.659, "p50": 16.6855, "p95": 17.92008, "p99": 25.255671000000014, "max": 31.2579, "over25ms": 1, "over50ms": 0, "activeMs": 799.2516}
+[slint] fidelity: null
+
+===== 2026-12-24T02:45:32 measure slint --rounds 5 --desktop-wait 40 --date 2026-12-24-console-sw --metrics update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[slint] update-full: {"sendToVisibleMs": 33.37125, "sendToRecvMs": 0.0446, "recvToStartMs": 0.0775, "updateWorkMs": 1.16595, "doneToVisibleMs": 32.00965, "sendToDoneMs": 1.2856}
+[slint] table10k: 第 1 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 2 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 3 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 4 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 5 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 6 次不完整（KeyError: 'done'），重测
+[slint] update-plain10k: {"sendToVisibleMs": 58.2775, "sendToRecvMs": 0.045, "recvToStartMs": 0.07869999999999999, "updateWorkMs": 1.1595499999999999, "doneToVisibleMs": 56.38315, "sendToDoneMs": 1.28295}
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.669, "p50": 333.6131, "p95": 573.36653, "p99": 594.677946, "max": 600.0058, "over25ms": 2, "over50ms": 2, "activeMs": 950.1605}
+[slint] scroll-plain10k: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.665, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.67, "p50": 283.5972, "p95": 476.90036999999995, "p99": 494.08287399999995, "max": 498.3785, "over25ms": 2, "over50ms": 2, "activeMs": 799.0833}
+[slint] scroll-plain10k: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.666, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.665, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.655, "p50": 416.5969, "p95": 491.54026, "p99": 498.201892, "max": 499.8673, "over25ms": 2, "over50ms": 2, "activeMs": 833.1938}
+[slint] scroll-plain10k: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] fidelity-plain10k: null
+[slint] fidelity-skin: null
+[slint] update-virtual: "没有手写窗口化对照组"
+[slint] scroll-virtual: "没有手写窗口化对照组"
+[slint] update-eval: "没有更新路径对照组"
+[slint] table10k: 第 1 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 2 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 3 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 4 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 5 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 6 次不完整（KeyError: 'done'），重测
+[slint] table10k: 跳过——桌面画面没有在合成（累计等了约 333 s 仍不稳定）或测量中途掉线，多次都不完整
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.662, "p50": 350.9522, "p95": 424.25045, "p99": 430.76585, "max": 432.3947, "over25ms": 2, "over50ms": 2, "activeMs": 800.8453}
+[slint] scroll-plain10k: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.656, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.664, "p50": 733.1857, "p95": 733.1857, "p99": 733.1857, "max": 733.1857, "over25ms": 1, "over50ms": 1, "activeMs": 733.1857}
+[slint] scroll-plain10k: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.665, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.659, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.667, "p50": 266.1381, "p95": 551.4117299999999, "p99": 576.7693859999999, "max": 583.1088, "over25ms": 2, "over50ms": 2, "activeMs": 866.2793}
+[slint] scroll-plain10k: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: 跳过——桌面画面没有在合成（累计等了约 424 s 仍不稳定）或测量中途掉线，多次都不完整
+
+===== 2026-12-24T03:35:08 measure slint --rounds 5 --desktop-wait 40 --date 2026-12-24-console-sw --metrics table10k,scroll-plain10k --ime-mode natural
+[slint] table10k: 第 1 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 2 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 3 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 4 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 5 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 6 次不完整（KeyError: 'done'），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.658, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.664, "p50": 316.8122, "p95": 436.39943, "p99": 447.029406, "max": 449.6869, "over25ms": 2, "over50ms": 2, "activeMs": 783.3958}
+[slint] scroll-plain10k: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.668, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.656, "p50": 425.19935, "p95": 492.80073500000003, "p99": 498.809747, "max": 500.312, "over25ms": 2, "over50ms": 2, "activeMs": 850.3987}
+[slint] scroll-plain10k: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.66, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.655, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] table10k: 第 1 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 2 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 3 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 4 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 5 次不完整（KeyError: 'done'），重测
+[slint] table10k: 第 6 次不完整（KeyError: 'done'），重测
+[slint] table10k: 跳过——桌面画面没有在合成（累计等了约 272 s 仍不稳定）或测量中途掉线，多次都不完整
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.675, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.67, "p50": 408.34385, "p95": 430.472105, "p99": 432.439061, "max": 432.9308, "over25ms": 2, "over50ms": 2, "activeMs": 816.6877}
+[slint] scroll-plain10k: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.668, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.666, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.667, "p50": 399.95515, "p95": 445.967425, "p99": 450.057405, "max": 451.0799, "over25ms": 2, "over50ms": 2, "activeMs": 799.9103}
+[slint] scroll-plain10k: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.668, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[slint] scroll-plain10k: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测
+[slint] scroll-plain10k: 跳过——桌面画面没有在合成（累计等了约 363 s 仍不稳定）或测量中途掉线，多次都不完整

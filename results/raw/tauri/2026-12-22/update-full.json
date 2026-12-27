@@ -1,0 +1,58 @@
+{
+  "framework": {
+    "key": "tauri",
+    "name": "Tauri",
+    "version": "2.13.1",
+    "packages": []
+  },
+  "metric": "update-full",
+  "date": "2026-12-22",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "60fbfefc13e341800d6acaf70e02d932ab2d18fd",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T05:14:48+0800",
+    "cpuPercent": 14.9,
+    "availableMemoryMiB": 7239,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "这个框架的实现本身就是整表真实控件，主指标 update 已覆盖",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T05:14:49+0800",
+    "cpuPercent": 13.9,
+    "availableMemoryMiB": 7243,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

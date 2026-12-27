@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-24T11:06:55",
+  "extraEnv": {
+    "QT_QUICK_BACKEND": "software"
+  },
+  "markerSeen": true,
+  "clientMean": 228.7,
+  "clientMax": 255,
+  "clientMin": 0
+}

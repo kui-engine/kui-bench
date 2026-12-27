@@ -1,0 +1,37 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:bench.ViewModels"
+             x:Class="bench.Views.LogView"
+             x:DataType="vm:LogViewModel">
+    <UserControl.Styles>
+        <Style Selector="TextBlock.lc">
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+    </UserControl.Styles>
+
+    <!-- 日志面板 [244, 80, 1012, 696]：圆角 8、裁切 -->
+    <Border CornerRadius="8" ClipToBounds="True" Background="{DynamicResource BenchLogBg}">
+        <Grid RowDefinitions="36,*">
+            <!-- 标题条 [244, 80, 1012, 36] -->
+            <Border Grid.Row="0" Background="{DynamicResource BenchLogHeadBg}" Padding="12,0">
+                <Grid ColumnDefinitions="*,Auto">
+                    <TextBlock Grid.Column="0" Classes="lc" Text="实时日志" FontWeight="SemiBold" Foreground="{DynamicResource BenchLogHeadFg}" />
+                    <TextBlock Grid.Column="1" Classes="lc" Text="{Binding CountText}" Foreground="{DynamicResource BenchLogCountFg}" />
+                </Grid>
+            </Border>
+            <!-- 日志区 [244, 116, 1012, 660]：上下内边距 6；每行高 20 -->
+            <ListBox Name="LogList" Grid.Row="1" Classes="plain" Padding="0,6" ItemsSource="{Binding Rows}">
+                <ListBox.ItemTemplate>
+                    <DataTemplate x:DataType="vm:LogRow">
+                        <Grid Height="20" Margin="12,0" ColumnDefinitions="104,56,*">
+                            <TextBlock Grid.Column="0" Classes="lc" Text="{Binding Time}" Foreground="{DynamicResource BenchLogTime}" />
+                            <TextBlock Grid.Column="1" Classes="lc" Text="{Binding Level}" FontWeight="SemiBold" Foreground="{Binding LevelBrush}" />
+                            <TextBlock Grid.Column="2" Classes="lc" Text="{Binding Message}" Foreground="{DynamicResource BenchLogMsg}" />
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </Grid>
+    </Border>
+</UserControl>

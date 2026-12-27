@@ -1,0 +1,58 @@
+{
+  "framework": {
+    "key": "ultralight",
+    "name": "Ultralight",
+    "version": "2.0.0-beta.3",
+    "packages": []
+  },
+  "metric": "scroll-plain10k",
+  "date": "2026-12-23",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "c22b2f0de4bce04c069b04047705376f8e4ff9cd",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T13:56:35+0800",
+    "cpuPercent": 8.4,
+    "availableMemoryMiB": 6611,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T13:56:37+0800",
+    "cpuPercent": 8.1,
+    "availableMemoryMiB": 6614,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,475 @@
+{
+ "method": "Ultralight 渲染器对照与首帧探针（附加，不进主测量）：同一个 bench.exe，默认的 D3D11 GPU 渲染器（主测量用的）对\n`--cpu-renderer 1`（Settings::force_cpu_renderer = true，官方 CPU 渲染器），各 5 轮：\n\n- 启动：启动 → BENCH ready（readyMs）、窗口出现（windowMs，Win32 窗口枚举）；\n- 首帧探针：`--probe-firstframe 1`，宿主在就绪后每约 5 ms 读回一次窗口像素（Window::TakeScreenshot），就绪标记（#00E676）第一次出现的时刻 =\n  首帧真正画出来的时刻（桌面不在合成时的后备口径；读回本身有开销，只在这一组里开，主测量不开）。仪表盘 1 万行与设置屏各测；\n- 内存：设置屏 / 仪表盘 1 万行，就绪后等 5 s，进程树私有提交 / 工作集 / 私有工作集；\n- 一次「更新 1000 格」的整帧 CPU 代价（仪表盘 1 万行，C++ DOM 路径）与 UI 线程改 DOM 的时间；\n- 日志流（已到上限，每 50 ms 一行）30 s 的 CPU。\n\n不依赖桌面在合成。结果写 results/raw/ultralight/<日期>/renderer-compare.json。用法：python harness/ultralight_renderer_probe.py --date 2026-12-23",
+ "rounds": 5,
+ "cases": {
+  "GPU（默认，D3D11）": {
+   "extraArgs": [],
+   "startup": {},
+   "firstFrame": {
+    "dashboard 10k": {
+     "samples": [
+      {
+       "windowMsAtPoll": 942.0,
+       "readyMs": 748.0,
+       "firstFrameMs": 2006.5,
+       "readyToFirstFrameMs": 1266.7,
+       "polls": 2,
+       "backend": "BENCH backend gpu"
+      },
+      {
+       "windowMsAtPoll": 936.3,
+       "readyMs": 744.8,
+       "firstFrameMs": 2657.4,
+       "readyToFirstFrameMs": 1917.4,
+       "polls": 2,
+       "backend": "BENCH backend gpu"
+      },
+      {
+       "windowMsAtPoll": 955.6,
+       "readyMs": 761.8,
+       "firstFrameMs": 2650.7,
+       "readyToFirstFrameMs": 1893.0,
+       "polls": 2,
+       "backend": "BENCH backend gpu"
+      },
+      {
+       "windowMsAtPoll": 1864.2,
+       "readyMs": 783.4,
+       "firstFrameMs": 1893.8,
+       "readyToFirstFrameMs": 1120.5,
+       "polls": 1,
+       "backend": "BENCH backend gpu"
+      },
+      {
+       "windowMsAtPoll": 1862.8,
+       "readyMs": 817.2,
+       "firstFrameMs": 1888.9,
+       "readyToFirstFrameMs": 1076.6,
+       "polls": 1,
+       "backend": "BENCH backend gpu"
+      }
+     ],
+     "median": {
+      "readyMs": 761.8,
+      "firstFrameMs": 2006.5,
+      "readyToFirstFrameMs": 1266.7
+     }
+    },
+    "settings": {
+     "samples": [
+      {
+       "windowMsAtPoll": 556.6,
+       "readyMs": 207.7,
+       "firstFrameMs": 565.0,
+       "readyToFirstFrameMs": 357.4,
+       "polls": 17,
+       "backend": "BENCH backend gpu"
+      },
+      {
+       "windowMsAtPoll": 527.4,
+       "readyMs": 206.5,
+       "firstFrameMs": 548.5,
+       "readyToFirstFrameMs": 350.0,
+       "polls": 17,
+       "backend": "BENCH backend gpu"
+      },
+      {
+       "windowMsAtPoll": 534.1,
+       "readyMs": 200.1,
+       "firstFrameMs": 548.0,
+       "readyToFirstFrameMs": 349.6,
+       "polls": 17,
+       "backend": "BENCH backend gpu"
+      },
+      {
+       "windowMsAtPoll": 549.3,
+       "readyMs": 201.7,
+       "firstFrameMs": 582.3,
+       "readyToFirstFrameMs": 380.7,
+       "polls": 17,
+       "backend": "BENCH backend gpu"
+      },
+      {
+       "windowMsAtPoll": 552.9,
+       "readyMs": 206.7,
+       "firstFrameMs": 563.7,
+       "readyToFirstFrameMs": 357.1,
+       "polls": 16,
+       "backend": "BENCH backend gpu"
+      }
+     ],
+     "median": {
+      "readyMs": 206.5,
+      "firstFrameMs": 563.7,
+      "readyToFirstFrameMs": 357.1
+     }
+    }
+   },
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 163377152,
+       "workingSet": 117014528,
+       "privateWorkingSet": 72220672,
+       "processes": 1
+      },
+      {
+       "privateBytes": 164311040,
+       "workingSet": 117440512,
+       "privateWorkingSet": 72642560,
+       "processes": 1
+      },
+      {
+       "privateBytes": 164171776,
+       "workingSet": 117403648,
+       "privateWorkingSet": 72613888,
+       "processes": 1
+      },
+      {
+       "privateBytes": 163139584,
+       "workingSet": 116707328,
+       "privateWorkingSet": 71913472,
+       "processes": 1
+      },
+      {
+       "privateBytes": 163700736,
+       "workingSet": 116674560,
+       "privateWorkingSet": 71872512,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 156.1,
+      "workingSet": 111.6,
+      "privateWorkingSet": 68.9
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 455573504,
+       "workingSet": 412475392,
+       "privateWorkingSet": 368791552,
+       "processes": 1
+      },
+      {
+       "privateBytes": 419614720,
+       "workingSet": 374784000,
+       "privateWorkingSet": 331313152,
+       "processes": 1
+      },
+      {
+       "privateBytes": 408522752,
+       "workingSet": 365740032,
+       "privateWorkingSet": 322269184,
+       "processes": 1
+      },
+      {
+       "privateBytes": 409604096,
+       "workingSet": 365670400,
+       "privateWorkingSet": 322203648,
+       "processes": 1
+      },
+      {
+       "privateBytes": 457023488,
+       "workingSet": 412721152,
+       "privateWorkingSet": 369037312,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 400.2,
+      "workingSet": 357.4,
+      "privateWorkingSet": 316.0
+     }
+    }
+   },
+   "updateCost": [
+    {
+     "frameCpuSeconds": 0.0469,
+     "updateWorkMs": 6.09
+    },
+    {
+     "frameCpuSeconds": 0.0625,
+     "updateWorkMs": 5.28
+    },
+    {
+     "frameCpuSeconds": 0.0469,
+     "updateWorkMs": 5.33
+    },
+    {
+     "frameCpuSeconds": 0.0781,
+     "updateWorkMs": 5.31
+    },
+    {
+     "frameCpuSeconds": 0.0469,
+     "updateWorkMs": 5.24
+    }
+   ],
+   "logCpuAtCap": [
+    {
+     "cpuSeconds": 1.625,
+     "percentOfOneCore": 5.41
+    },
+    {
+     "cpuSeconds": 1.828,
+     "percentOfOneCore": 6.09
+    },
+    {
+     "cpuSeconds": 1.766,
+     "percentOfOneCore": 5.88
+    },
+    {
+     "cpuSeconds": 1.625,
+     "percentOfOneCore": 5.41
+    },
+    {
+     "cpuSeconds": 1.828,
+     "percentOfOneCore": 6.09
+    }
+   ],
+   "median": {
+    "updateFrameCpuSeconds": 0.0469,
+    "updateWorkMs": 5.31,
+    "logCpuAtCapPercent": 5.88
+   }
+  },
+  "CPU（--cpu-renderer 1）": {
+   "extraArgs": [
+    "--cpu-renderer",
+    "1"
+   ],
+   "startup": {},
+   "firstFrame": {
+    "dashboard 10k": {
+     "samples": [
+      {
+       "windowMsAtPoll": 1715.3,
+       "readyMs": 584.2,
+       "firstFrameMs": 1730.3,
+       "readyToFirstFrameMs": 1146.2,
+       "polls": 1,
+       "backend": "BENCH backend cpu"
+      },
+      {
+       "windowMsAtPoll": 1691.0,
+       "readyMs": 585.7,
+       "firstFrameMs": 1696.1,
+       "readyToFirstFrameMs": 1110.4,
+       "polls": 1,
+       "backend": "BENCH backend cpu"
+      },
+      {
+       "windowMsAtPoll": 1887.3,
+       "readyMs": 593.8,
+       "firstFrameMs": 1901.4,
+       "readyToFirstFrameMs": 1318.4,
+       "polls": 1,
+       "backend": "BENCH backend cpu"
+      },
+      {
+       "windowMsAtPoll": 884.7,
+       "readyMs": 600.3,
+       "firstFrameMs": 1970.9,
+       "readyToFirstFrameMs": 1377.9,
+       "polls": 2,
+       "backend": "BENCH backend cpu"
+      },
+      {
+       "windowMsAtPoll": 879.1,
+       "readyMs": 629.7,
+       "firstFrameMs": 2924.3,
+       "readyToFirstFrameMs": 2295.2,
+       "polls": 2,
+       "backend": "BENCH backend cpu"
+      }
+     ],
+     "median": {
+      "readyMs": 593.8,
+      "firstFrameMs": 1901.4,
+      "readyToFirstFrameMs": 1318.4
+     }
+    },
+    "settings": {
+     "samples": [
+      {
+       "windowMsAtPoll": 266.9,
+       "readyMs": 49.9,
+       "firstFrameMs": 279.5,
+       "readyToFirstFrameMs": 238.1,
+       "polls": 19,
+       "backend": "BENCH backend cpu"
+      },
+      {
+       "windowMsAtPoll": 260.6,
+       "readyMs": 37.1,
+       "firstFrameMs": 267.1,
+       "readyToFirstFrameMs": 230.1,
+       "polls": 19,
+       "backend": "BENCH backend cpu"
+      },
+      {
+       "windowMsAtPoll": 260.7,
+       "readyMs": 48.0,
+       "firstFrameMs": 266.7,
+       "readyToFirstFrameMs": 224.8,
+       "polls": 19,
+       "backend": "BENCH backend cpu"
+      },
+      {
+       "windowMsAtPoll": 268.0,
+       "readyMs": 45.0,
+       "firstFrameMs": 278.5,
+       "readyToFirstFrameMs": 240.0,
+       "polls": 19,
+       "backend": "BENCH backend cpu"
+      },
+      {
+       "windowMsAtPoll": 268.4,
+       "readyMs": 44.7,
+       "firstFrameMs": 278.1,
+       "readyToFirstFrameMs": 239.8,
+       "polls": 19,
+       "backend": "BENCH backend cpu"
+      }
+     ],
+     "median": {
+      "readyMs": 45.0,
+      "firstFrameMs": 278.1,
+      "readyToFirstFrameMs": 238.1
+     }
+    }
+   },
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 65376256,
+       "workingSet": 71688192,
+       "privateWorkingSet": 41127936,
+       "processes": 1
+      },
+      {
+       "privateBytes": 64565248,
+       "workingSet": 71352320,
+       "privateWorkingSet": 40763392,
+       "processes": 1
+      },
+      {
+       "privateBytes": 64585728,
+       "workingSet": 71385088,
+       "privateWorkingSet": 40796160,
+       "processes": 1
+      },
+      {
+       "privateBytes": 64540672,
+       "workingSet": 71335936,
+       "privateWorkingSet": 40751104,
+       "processes": 1
+      },
+      {
+       "privateBytes": 64684032,
+       "workingSet": 71462912,
+       "privateWorkingSet": 40873984,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 61.6,
+      "workingSet": 68.1,
+      "privateWorkingSet": 38.9
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 329928704,
+       "workingSet": 334385152,
+       "privateWorkingSet": 303988736,
+       "processes": 1
+      },
+      {
+       "privateBytes": 330493952,
+       "workingSet": 334819328,
+       "privateWorkingSet": 304427008,
+       "processes": 1
+      },
+      {
+       "privateBytes": 328257536,
+       "workingSet": 333086720,
+       "privateWorkingSet": 302690304,
+       "processes": 1
+      },
+      {
+       "privateBytes": 368164864,
+       "workingSet": 372658176,
+       "privateWorkingSet": 342065152,
+       "processes": 1
+      },
+      {
+       "privateBytes": 369528832,
+       "workingSet": 374099968,
+       "privateWorkingSet": 343502848,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 315.2,
+      "workingSet": 319.3,
+      "privateWorkingSet": 290.3
+     }
+    }
+   },
+   "updateCost": [
+    {
+     "frameCpuSeconds": 0.0625,
+     "updateWorkMs": 5.99
+    },
+    {
+     "frameCpuSeconds": 0.0469,
+     "updateWorkMs": 5.76
+    },
+    {
+     "frameCpuSeconds": 0.0625,
+     "updateWorkMs": 5.64
+    },
+    {
+     "frameCpuSeconds": 0.0625,
+     "updateWorkMs": 5.26
+    },
+    {
+     "frameCpuSeconds": 0.0781,
+     "updateWorkMs": 5.5
+    }
+   ],
+   "logCpuAtCap": [
+    {
+     "cpuSeconds": 3.5,
+     "percentOfOneCore": 11.66
+    },
+    {
+     "cpuSeconds": 3.328,
+     "percentOfOneCore": 11.09
+    },
+    {
+     "cpuSeconds": 3.531,
+     "percentOfOneCore": 11.77
+    },
+    {
+     "cpuSeconds": 3.281,
+     "percentOfOneCore": 10.93
+    },
+    {
+     "cpuSeconds": 3.531,
+     "percentOfOneCore": 11.77
+    }
+   ],
+   "median": {
+    "updateFrameCpuSeconds": 0.0625,
+    "updateWorkMs": 5.64,
+    "logCpuAtCapPercent": 11.66
+   }
+  }
+ }
+}

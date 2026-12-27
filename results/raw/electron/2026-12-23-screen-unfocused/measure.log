@@ -1,0 +1,4 @@
+
+===== 2026-12-23T12:54:57 measure electron --rounds 5 --desktop-wait 120 --date 2026-12-23-screen-unfocused --metrics memory,memory-virtual --ime-mode unfocused
+[electron] memory: null
+[electron] memory-virtual: null

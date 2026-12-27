@@ -1,0 +1,12 @@
+
+===== 2026-12-23T13:38:02 measure electron --rounds 5 --desktop-wait 120 --date 2026-12-23-screen --metrics startup,update,scroll,fidelity --ime-mode natural
+[electron] startup: {"windowMs": 318.1378, "firstFrameMs": 1122.2449, "readyLineMs": 458.0702, "appMainToReadyMs": 366.0841, "launchToMainMs": 88.5597, "appInitMs": 172.8832, "appWindowCreateMs": 61.0458, "appLoadPageMs": 100.7439, "appBuildContentMs": 41.8155, "appReadyIpcMs": null}
+[electron] update: {"sendToVisibleMs": 212.1969, "sendToRecvMs": 0.09415, "recvToStartMs": 0.4389, "updateWorkMs": 0.9, "doneToVisibleMs": 210.2747, "sendToDoneMs": 1.4415}
+[electron] scroll: {"changedFrames": 29, "samplePeriodMs": 15.904, "p50": 16.417099999999998, "p95": 32.53371, "p99": 41.96001199999998, "max": 45.6554, "over25ms": 13, "over50ms": 0, "activeMs": 635.5178}
+[electron] fidelity: null
+
+===== 2026-12-23T13:46:08 measure electron --rounds 5 --desktop-wait 120 --date 2026-12-23-screen --metrics memory,memory-virtual --ime-mode focused
+[electron] memory: null
+[electron] memory: 第 1 次条件不成立（10/10 个样本的前台状态与 focused 不符），重测
+[electron] memory-virtual: null
+[electron] memory-virtual: 第 1 次条件不成立（5/5 个样本的前台状态与 focused 不符），重测

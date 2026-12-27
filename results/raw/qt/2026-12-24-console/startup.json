@@ -1,0 +1,253 @@
+{
+  "framework": {
+    "key": "qt",
+    "name": "Qt",
+    "version": "6.12.1",
+    "packages": []
+  },
+  "metric": "startup",
+  "date": "2026-12-24-console",
+  "durationSeconds": 8.2,
+  "bench": {
+    "commit": "e26101429c456039c45f474a2fe0b1707f87be8e",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-24T03:49:32+0800",
+    "cpuPercent": 6.7,
+    "virtualBoxCpuPercentOfOneCore": 105.7,
+    "availableMemoryMiB": 5826,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "waitedSeconds": 1.9
+  },
+  "result": {
+    "method": "每轮新起进程（文件缓存是热的：没有管理员权限，清不掉系统缓存；第 1 轮单独看）。启动前记 QPC；外部每轮询一次找进程树里标题为 Bench 的可见窗口（windowMs），再截客户区里首帧标记的中心 4×4 像素，变成就绪色 #00E676 的时刻是 firstFrameMs。readyLineMs 是收到程序 stdout「BENCH ready」的时刻（只作参考，不代表上屏）。",
+    "desktopDisplayed": true,
+    "primary": "firstFrameMs",
+    "rounds": 5,
+    "samples": [
+      {
+        "round": 0,
+        "windowMs": 206.0275,
+        "firstFrameMs": 482.635,
+        "readyLineMs": 480.5935,
+        "appMainToReadyMs": 456.0299,
+        "launchToMainMs": 24.516,
+        "appInitMs": 24.171,
+        "appWindowCreateMs": 4.635,
+        "appLoadPageMs": 67.0207,
+        "appBuildContentMs": 343.9632,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": false,
+          "totalModules": 133,
+          "processes": [
+            {
+              "pid": 1948,
+              "name": "bench.exe",
+              "modules": 133,
+              "sogouModules": 2,
+              "sogouMappedFiles": 10,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "bench.exe",
+            "isBench": true
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 1,
+        "windowMs": 200.9589,
+        "firstFrameMs": 478.484,
+        "readyLineMs": 475.0661,
+        "appMainToReadyMs": 449.1354,
+        "launchToMainMs": 25.8822,
+        "appInitMs": 23.0685,
+        "appWindowCreateMs": 4.3268,
+        "appLoadPageMs": 67.8478,
+        "appBuildContentMs": 338.6562,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": false,
+          "totalModules": 133,
+          "processes": [
+            {
+              "pid": 30312,
+              "name": "bench.exe",
+              "modules": 133,
+              "sogouModules": 2,
+              "sogouMappedFiles": 10,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "bench.exe",
+            "isBench": true
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 2,
+        "windowMs": 199.2555,
+        "firstFrameMs": 476.8994,
+        "readyLineMs": 467.7187,
+        "appMainToReadyMs": 441.1304,
+        "launchToMainMs": 26.5253,
+        "appInitMs": 26.4353,
+        "appWindowCreateMs": 4.1435,
+        "appLoadPageMs": 68.5028,
+        "appBuildContentMs": 326.2587,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": false,
+          "totalModules": 133,
+          "processes": [
+            {
+              "pid": 52300,
+              "name": "bench.exe",
+              "modules": 133,
+              "sogouModules": 2,
+              "sogouMappedFiles": 10,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "bench.exe",
+            "isBench": true
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 3,
+        "windowMs": 204.3235,
+        "firstFrameMs": 479.4013,
+        "readyLineMs": 470.4697,
+        "appMainToReadyMs": 444.7606,
+        "launchToMainMs": 25.6584,
+        "appInitMs": 22.7042,
+        "appWindowCreateMs": 4.3432,
+        "appLoadPageMs": 66.7496,
+        "appBuildContentMs": 335.2532,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": false,
+          "totalModules": 133,
+          "processes": [
+            {
+              "pid": 824,
+              "name": "bench.exe",
+              "modules": 133,
+              "sogouModules": 2,
+              "sogouMappedFiles": 10,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "bench.exe",
+            "isBench": true
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 4,
+        "windowMs": 204.7598,
+        "firstFrameMs": 467.6726,
+        "readyLineMs": 462.457,
+        "appMainToReadyMs": 437.01,
+        "launchToMainMs": 25.3879,
+        "appInitMs": 27.0277,
+        "appWindowCreateMs": 4.1603,
+        "appLoadPageMs": 67.2553,
+        "appBuildContentMs": 323.1341,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": false,
+          "totalModules": 133,
+          "processes": [
+            {
+              "pid": 17332,
+              "name": "bench.exe",
+              "modules": 133,
+              "sogouModules": 2,
+              "sogouMappedFiles": 10,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "bench.exe",
+            "isBench": true
+          }
+        },
+        "exitCode": 0
+      }
+    ],
+    "median": {
+      "windowMs": 204.3235,
+      "firstFrameMs": 478.484,
+      "readyLineMs": 470.4697,
+      "appMainToReadyMs": 444.7606,
+      "launchToMainMs": 25.6584,
+      "appInitMs": 24.171,
+      "appWindowCreateMs": 4.3268,
+      "appLoadPageMs": 67.2553,
+      "appBuildContentMs": 335.2532,
+      "appReadyIpcMs": null
+    },
+    "medianExcludingFirst": {
+      "windowMs": 202.6412,
+      "firstFrameMs": 477.69169999999997,
+      "readyLineMs": 469.0942
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-24T03:49:41+0800",
+    "cpuPercent": 7.2,
+    "virtualBoxCpuPercentOfOneCore": 102.4,
+    "availableMemoryMiB": 5830,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

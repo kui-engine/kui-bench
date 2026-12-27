@@ -1,0 +1,117 @@
+// ① 仪表盘（spec/SPEC.md §3.2）：4 张统计卡 + 表格。表格是官方 std-widgets 的 ListView（只实例化可见行）。
+import { ListView, ScrollView } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+
+export struct RowData {
+    id: string,
+    name: string,
+    status: string,
+    region: string,
+    value: string,
+    time: string,
+}
+
+component Card inherits Rectangle {
+    in property <string> label;
+    in property <string> value;
+    in property <color> fill;
+    width: 241px; height: 96px;
+    border-radius: 12px;
+    background: root.fill;
+    Text {
+        x: 16px; y: 16px; width: parent.width - 32px; height: 20px;
+        text: root.label;
+        font-family: Theme.font; font-size: 13px; color: Theme.card-label;
+        vertical-alignment: center;
+    }
+    Text {
+        x: 16px; y: 44px; width: parent.width - 32px; height: 32px;
+        text: root.value;
+        font-family: Theme.font; font-size: 26px; font-weight: 600; color: Theme.card-value;
+        vertical-alignment: center;
+    }
+}
+
+component Cell inherits Text {
+    in property <color> fg: Theme.row-fg;
+    height: 31px;
+    font-family: Theme.font; font-size: 13px;
+    color: root.fg;
+    vertical-alignment: center;
+}
+
+component TableRow inherits Rectangle {
+    in property <RowData> data;
+    in property <bool> selected: false;
+    height: 32px;
+    background: root.selected ? Theme.row-selected : transparent;
+    // 下边框 1px（选中行的下边框与底色同为 --row-selected）
+    Rectangle { x: 0px; y: 31px; width: parent.width; height: 1px;
+        background: root.selected ? Theme.row-selected : Theme.row-line; }
+    Cell { x: 16px;  width: 48px;  text: root.data.id; }
+    Cell { x: 96px;  width: 188px; text: root.data.name; }
+    Cell { x: 316px; width: 88px;  text: root.data.status; }
+    Cell { x: 436px; width: 128px; text: root.data.region; }
+    Cell { x: 596px; width: 128px; text: root.data.value; horizontal-alignment: right; }
+    Cell { x: 756px; width: max(parent.width - 756px - 16px, 0px); text: root.data.time; }
+}
+
+export component Dashboard inherits Rectangle {
+    in property <[RowData]> rows;        // 主实现：ListView 的模型（只实例化可见行）
+    in property <[RowData]> full-rows;   // 对照组（--table-mode full）：ScrollView + for 把全部行都实例化
+    in property <[string]> cards;
+    // 表体内容的总高度（--probe-layout 用：ListView 由「行数 × 行高」得出；整表由 for 铺出来的 content-height 得出）
+    out property <length> body-content-height: root.full-rows.length > 0 ? full.content-height : list.content-height;
+
+    // 统计卡 [244 + 257k, 80, 241, 96]
+    for label[k] in ["运行中节点", "异常节点", "平均数值", "最大数值"] : Card {
+        x: 244px + 257px * k; y: 80px;
+        label: label;
+        value: root.cards.length > k ? root.cards[k] : "-";
+        fill: k == 0 ? Theme.card-1 : (k == 1 ? Theme.card-2 : (k == 2 ? Theme.card-3 : Theme.card-4));
+    }
+
+    // 表格 [244, 200, 1012, 576]：圆角 8、裁切
+    Rectangle {
+        x: 244px; y: 200px; width: 1012px; height: 576px;
+        border-radius: 8px; clip: true;
+        background: Theme.table-bg;
+        // 表头 [244, 200, 1012, 40]
+        Rectangle {
+            x: 0px; y: 0px; width: parent.width; height: 40px;
+            background: Theme.table-head-bg;
+            for h[k] in ["#", "名称", "状态", "区域", "数值", "更新时间"] : Text {
+                x: k == 0 ? 16px : (k == 1 ? 96px : (k == 2 ? 316px : (k == 3 ? 436px : (k == 4 ? 596px : 756px))));
+                y: 0px; height: 40px;
+                width: k == 0 ? 48px : (k == 1 ? 188px : (k == 2 ? 88px : (k == 3 ? 128px : (k == 4 ? 128px : 240px))));
+                text: h;
+                font-family: Theme.font; font-size: 13px; font-weight: 600; color: Theme.table-head-fg;
+                horizontal-alignment: k == 4 ? right : left;
+                vertical-alignment: center;
+            }
+        }
+        // 表体 [244, 240, 1012, 536]
+        list := ListView {
+            x: 0px; y: 40px; width: parent.width; height: 536px;
+            visible: root.full-rows.length == 0;
+            for row[i] in root.rows : TableRow {
+                width: parent.width;
+                data: row;
+                selected: i == 2;
+            }
+        }
+        // 对照组：整表真实控件。ScrollView 的子元素全部实例化，行的位置自己给（y = 行号 × 32）
+        full := ScrollView {
+            x: 0px; y: 40px; width: parent.width; height: 536px;
+            visible: root.full-rows.length > 0;
+            content-width: self.width;
+            content-height: root.full-rows.length * 32px;
+            for row[i] in root.full-rows : TableRow {
+                y: i * 32px;
+                width: 1012px;
+                data: row;
+                selected: i == 2;
+            }
+        }
+    }
+}

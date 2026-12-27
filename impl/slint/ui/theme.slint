@@ -1,0 +1,75 @@
+// 设计稿的颜色（reference/bench.css 的 :root 与 :root[data-theme="dark"]；spec/SPEC.md §3.5）。
+// 深浅两套由 Rust 侧在启动时设 Theme.dark（--theme dark），其余全部从这里取。
+import { Palette } from "std-widgets.slint";
+
+export global Theme {
+    in-out property <bool> dark: false;
+
+    // 与 std-widgets 的配色同步（std-widgets 只能整体切浅 / 深色，不能逐项改色）
+    out property <ColorScheme> scheme: root.dark ? ColorScheme.dark : ColorScheme.light;
+
+    out property <color> main-bg: dark ? #0B1220 : #F5F7FA;
+    out property <color> topbar-bg: dark ? #020617 : #1E293B;
+    out property <color> topbar-fg: dark ? #E2E8F0 : #F8FAFC;
+    out property <color> sidebar-bg: dark ? #111827 : #E9EDF3;
+    out property <color> nav-fg: dark ? #CBD5E1 : #334155;
+    out property <color> nav-active-bg: dark ? #1E3A8A : #C7D7FE;
+    out property <color> nav-active-fg: dark ? #DBEAFE : #1E3A8A;
+    out property <color> card-1: #DBEAFE;
+    out property <color> card-2: #DCFCE7;
+    out property <color> card-3: #FEF3C7;
+    out property <color> card-4: #FCE7F3;
+    out property <color> card-label: #475569;
+    out property <color> card-value: #0F172A;
+    out property <color> table-bg: #FFFFFF;
+    out property <color> table-head-bg: #DDE3EC;
+    out property <color> table-head-fg: #334155;
+    out property <color> row-fg: #1E293B;
+    out property <color> row-line: #EEF1F5;
+    out property <color> row-selected: #FDE68A;
+    out property <color> panel-bg: dark ? #1E293B : #FFFFFF;
+    out property <color> title-fg: dark ? #F1F5F9 : #0F172A;
+    out property <color> label-fg: dark ? #CBD5E1 : #334155;
+    out property <color> input-bg: dark ? #0F172A : #F1F5F9;
+    out property <color> input-border: dark ? #334155 : #CBD5E1;
+    out property <color> input-fg: dark ? #E2E8F0 : #0F172A;
+    out property <color> invalid-bg: dark ? #2A1215 : #FEF2F2;
+    out property <color> invalid-border: dark ? #F87171 : #DC2626;
+    out property <color> hint-bg: dark ? #450A0A : #FEE2E2;
+    out property <color> hint-fg: dark ? #FCA5A5 : #B91C1C;
+    out property <color> select-bg: dark ? #1E1B4B : #EEF2FF;
+    out property <color> select-border: dark ? #3730A3 : #C7D2FE;
+    out property <color> select-fg: dark ? #E0E7FF : #1E1B4B;
+    out property <color> switch-on: dark ? #22C55E : #16A34A;
+    out property <color> switch-off: dark ? #475569 : #94A3B8;
+    out property <color> knob: dark ? #F8FAFC : #FAFAF9;
+    out property <color> slider-track: dark ? #334155 : #E2E8F0;
+    out property <color> slider-fill: dark ? #A78BFA : #7C3AED;
+    out property <color> slider-thumb: dark ? #8B5CF6 : #5B21B6;
+    out property <color> muted-fg: dark ? #94A3B8 : #475569;
+    out property <color> primary-bg: dark ? #3B82F6 : #2563EB;
+    out property <color> primary-fg: #FFFFFF;
+    out property <color> secondary-bg: dark ? #374151 : #E5E7EB;
+    out property <color> secondary-fg: dark ? #F3F4F6 : #1F2937;
+    out property <color> log-bg: #0F172A;
+    out property <color> log-head-bg: #172033;
+    out property <color> log-head-fg: #E2E8F0;
+    out property <color> log-count-fg: #94A3B8;
+    out property <color> log-time: #64748B;
+    out property <color> log-msg: #CBD5E1;
+    out property <color> lv-info: #38BDF8;
+    out property <color> lv-debug: #94A3B8;
+    out property <color> lv-warn: #FBBF24;
+    out property <color> lv-error: #F87171;
+    out property <color> marker-ready: #00E676;
+    out property <color> marker-even: #2979FF;
+    out property <color> marker-odd: #FF9100;
+
+    // 字体：同一份 assets/fonts（Bench Sans 400 / 600），在 app-window.slint 里 import
+    out property <string> font: "Bench Sans";
+}
+
+export global Metrics {
+    out property <length> row-h: 32px;
+    out property <length> log-row-h: 20px;
+}

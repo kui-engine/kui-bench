@@ -1,0 +1,58 @@
+{
+  "framework": {
+    "key": "wails",
+    "name": "Wails",
+    "version": "3.1.0",
+    "packages": []
+  },
+  "metric": "update-full",
+  "date": "2026-12-23",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "06dddd32af2c4ac270f232990ed2002ddc64a69c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T13:06:17+0800",
+    "cpuPercent": 8.4,
+    "availableMemoryMiB": 6804,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "这个框架的实现本身就是整表真实控件，主指标 update 已覆盖",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T13:06:18+0800",
+    "cpuPercent": 7.0,
+    "availableMemoryMiB": 6808,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

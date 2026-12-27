@@ -1,0 +1,807 @@
+{
+  "framework": {
+    "key": "sciter",
+    "name": "Sciter.JS",
+    "version": "6.0.5.9",
+    "packages": []
+  },
+  "metric": "update-full",
+  "date": "2026-12-24-console-raster",
+  "durationSeconds": 60.1,
+  "bench": {
+    "commit": "e26101429c456039c45f474a2fe0b1707f87be8e",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-24T11:53:01+0800",
+    "cpuPercent": 9.0,
+    "virtualBoxCpuPercentOfOneCore": 103.9,
+    "availableMemoryMiB": 6003,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "waitedSeconds": 1.9
+  },
+  "result": {
+    "method": "就绪后 2 s 开始，每轮 10 次：harness 记 QPC 后往 stdin 写一行 update；程序在后台线程收到（recv）、交回 UI 线程（start）、改完 1000 行数据与对应界面（done），三个 QPC 写到 stdout；外部轮询截取更新标记的中心像素，变成这次的奇偶色的时刻是 visible，同时比较第 1 行数值格的像素确认单元格与标记一起上屏。sendToVisibleMs 是主指标；截屏轮询的分辨率见 scroll 测量的采样间隔。",
+    "desktopDisplayed": true,
+    "variant": "1000 行整表真实 DOM",
+    "args": [
+      "--screen",
+      "dashboard",
+      "--rows",
+      "1000",
+      "--table-mode",
+      "full"
+    ],
+    "rounds": 5,
+    "perRound": 10,
+    "samples": [
+      {
+        "round": 0,
+        "seq": 1,
+        "sendToVisibleMs": 399.3679,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0641,
+        "recvToStartMs": 2.0225,
+        "updateWorkMs": 19.9846,
+        "doneToVisibleMs": 377.2967,
+        "sendToDoneMs": 22.0712
+      },
+      {
+        "round": 0,
+        "seq": 2,
+        "sendToVisibleMs": 399.6909,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0197,
+        "recvToStartMs": 0.3811,
+        "updateWorkMs": 19.6841,
+        "doneToVisibleMs": 379.606,
+        "sendToDoneMs": 20.0849
+      },
+      {
+        "round": 0,
+        "seq": 3,
+        "sendToVisibleMs": 366.58,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.051,
+        "recvToStartMs": 2.1385,
+        "updateWorkMs": 17.8163,
+        "doneToVisibleMs": 346.5742,
+        "sendToDoneMs": 20.0058
+      },
+      {
+        "round": 0,
+        "seq": 4,
+        "sendToVisibleMs": 382.8124,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0493,
+        "recvToStartMs": 4.5063,
+        "updateWorkMs": 19.571,
+        "doneToVisibleMs": 358.6858,
+        "sendToDoneMs": 24.1266
+      },
+      {
+        "round": 0,
+        "seq": 5,
+        "sendToVisibleMs": 384.0609,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0444,
+        "recvToStartMs": 2.4524,
+        "updateWorkMs": 23.7026,
+        "doneToVisibleMs": 357.8615,
+        "sendToDoneMs": 26.1994
+      },
+      {
+        "round": 0,
+        "seq": 6,
+        "sendToVisibleMs": 366.8226,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0178,
+        "recvToStartMs": 1.9835,
+        "updateWorkMs": 19.3346,
+        "doneToVisibleMs": 345.4867,
+        "sendToDoneMs": 21.3359
+      },
+      {
+        "round": 0,
+        "seq": 7,
+        "sendToVisibleMs": 383.3057,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0669,
+        "recvToStartMs": 1.3606,
+        "updateWorkMs": 20.8981,
+        "doneToVisibleMs": 360.9801,
+        "sendToDoneMs": 22.3256
+      },
+      {
+        "round": 0,
+        "seq": 8,
+        "sendToVisibleMs": 366.6257,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0421,
+        "recvToStartMs": 2.0385,
+        "updateWorkMs": 19.7541,
+        "doneToVisibleMs": 344.791,
+        "sendToDoneMs": 21.8347
+      },
+      {
+        "round": 0,
+        "seq": 9,
+        "sendToVisibleMs": 368.3482,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0338,
+        "recvToStartMs": 0.8939,
+        "updateWorkMs": 17.3849,
+        "doneToVisibleMs": 350.0356,
+        "sendToDoneMs": 18.3126
+      },
+      {
+        "round": 0,
+        "seq": 10,
+        "sendToVisibleMs": 383.5878,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0559,
+        "recvToStartMs": 7.1126,
+        "updateWorkMs": 21.7713,
+        "doneToVisibleMs": 354.648,
+        "sendToDoneMs": 28.9398
+      },
+      {
+        "round": 1,
+        "seq": 1,
+        "sendToVisibleMs": 433.2869,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0966,
+        "recvToStartMs": 2.5613,
+        "updateWorkMs": 25.5522,
+        "doneToVisibleMs": 405.0768,
+        "sendToDoneMs": 28.2101
+      },
+      {
+        "round": 1,
+        "seq": 2,
+        "sendToVisibleMs": 401.1307,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0265,
+        "recvToStartMs": 1.2133,
+        "updateWorkMs": 22.8037,
+        "doneToVisibleMs": 377.0872,
+        "sendToDoneMs": 24.0435
+      },
+      {
+        "round": 1,
+        "seq": 3,
+        "sendToVisibleMs": 382.8776,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0432,
+        "recvToStartMs": 2.8341,
+        "updateWorkMs": 19.446,
+        "doneToVisibleMs": 360.5543,
+        "sendToDoneMs": 22.3233
+      },
+      {
+        "round": 1,
+        "seq": 4,
+        "sendToVisibleMs": 399.008,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.045,
+        "recvToStartMs": 0.9116,
+        "updateWorkMs": 21.7291,
+        "doneToVisibleMs": 376.3223,
+        "sendToDoneMs": 22.6857
+      },
+      {
+        "round": 1,
+        "seq": 5,
+        "sendToVisibleMs": 383.0437,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.018,
+        "recvToStartMs": 1.3095,
+        "updateWorkMs": 17.2082,
+        "doneToVisibleMs": 364.508,
+        "sendToDoneMs": 18.5357
+      },
+      {
+        "round": 1,
+        "seq": 6,
+        "sendToVisibleMs": 383.6905,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.041,
+        "recvToStartMs": 3.0921,
+        "updateWorkMs": 23.0577,
+        "doneToVisibleMs": 357.4997,
+        "sendToDoneMs": 26.1908
+      },
+      {
+        "round": 1,
+        "seq": 7,
+        "sendToVisibleMs": 381.9428,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.017,
+        "recvToStartMs": 4.3875,
+        "updateWorkMs": 17.5615,
+        "doneToVisibleMs": 359.9768,
+        "sendToDoneMs": 21.966
+      },
+      {
+        "round": 1,
+        "seq": 8,
+        "sendToVisibleMs": 366.3497,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0208,
+        "recvToStartMs": 4.3562,
+        "updateWorkMs": 17.5715,
+        "doneToVisibleMs": 344.4012,
+        "sendToDoneMs": 21.9485
+      },
+      {
+        "round": 1,
+        "seq": 9,
+        "sendToVisibleMs": 399.9349,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0186,
+        "recvToStartMs": 6.3353,
+        "updateWorkMs": 21.879,
+        "doneToVisibleMs": 371.702,
+        "sendToDoneMs": 28.2329
+      },
+      {
+        "round": 1,
+        "seq": 10,
+        "sendToVisibleMs": 382.6894,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0924,
+        "recvToStartMs": 2.8456,
+        "updateWorkMs": 18.9304,
+        "doneToVisibleMs": 360.821,
+        "sendToDoneMs": 21.8684
+      },
+      {
+        "round": 2,
+        "seq": 1,
+        "sendToVisibleMs": 383.1115,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0182,
+        "recvToStartMs": 6.2539,
+        "updateWorkMs": 22.5521,
+        "doneToVisibleMs": 354.2873,
+        "sendToDoneMs": 28.8242
+      },
+      {
+        "round": 2,
+        "seq": 2,
+        "sendToVisibleMs": 382.7283,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0416,
+        "recvToStartMs": 5.3181,
+        "updateWorkMs": 22.676,
+        "doneToVisibleMs": 354.6926,
+        "sendToDoneMs": 28.0357
+      },
+      {
+        "round": 2,
+        "seq": 3,
+        "sendToVisibleMs": 399.7971,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.019,
+        "recvToStartMs": 3.3539,
+        "updateWorkMs": 19.9463,
+        "doneToVisibleMs": 376.4779,
+        "sendToDoneMs": 23.3192
+      },
+      {
+        "round": 2,
+        "seq": 4,
+        "sendToVisibleMs": 382.1178,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0177,
+        "recvToStartMs": 3.4954,
+        "updateWorkMs": 19.9553,
+        "doneToVisibleMs": 358.6494,
+        "sendToDoneMs": 23.4684
+      },
+      {
+        "round": 2,
+        "seq": 5,
+        "sendToVisibleMs": 383.3806,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0429,
+        "recvToStartMs": 2.2858,
+        "updateWorkMs": 19.8282,
+        "doneToVisibleMs": 361.2237,
+        "sendToDoneMs": 22.1569
+      },
+      {
+        "round": 2,
+        "seq": 6,
+        "sendToVisibleMs": 399.1906,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0421,
+        "recvToStartMs": 6.2387,
+        "updateWorkMs": 20.2792,
+        "doneToVisibleMs": 372.6306,
+        "sendToDoneMs": 26.56
+      },
+      {
+        "round": 2,
+        "seq": 7,
+        "sendToVisibleMs": 367.721,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0483,
+        "recvToStartMs": 1.7367,
+        "updateWorkMs": 17.2764,
+        "doneToVisibleMs": 348.6596,
+        "sendToDoneMs": 19.0614
+      },
+      {
+        "round": 2,
+        "seq": 8,
+        "sendToVisibleMs": 384.3267,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0186,
+        "recvToStartMs": 4.8382,
+        "updateWorkMs": 22.2221,
+        "doneToVisibleMs": 357.2478,
+        "sendToDoneMs": 27.0789
+      },
+      {
+        "round": 2,
+        "seq": 9,
+        "sendToVisibleMs": 398.7578,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0585,
+        "recvToStartMs": 4.4269,
+        "updateWorkMs": 22.2284,
+        "doneToVisibleMs": 372.044,
+        "sendToDoneMs": 26.7138
+      },
+      {
+        "round": 2,
+        "seq": 10,
+        "sendToVisibleMs": 367.1272,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.066,
+        "recvToStartMs": 1.2082,
+        "updateWorkMs": 20.3591,
+        "doneToVisibleMs": 345.4939,
+        "sendToDoneMs": 21.6333
+      },
+      {
+        "round": 3,
+        "seq": 1,
+        "sendToVisibleMs": 399.0029,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.07,
+        "recvToStartMs": 4.2941,
+        "updateWorkMs": 17.9866,
+        "doneToVisibleMs": 376.6522,
+        "sendToDoneMs": 22.3507
+      },
+      {
+        "round": 3,
+        "seq": 2,
+        "sendToVisibleMs": 417.8601,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0502,
+        "recvToStartMs": 4.8346,
+        "updateWorkMs": 22.8901,
+        "doneToVisibleMs": 390.0852,
+        "sendToDoneMs": 27.7749
+      },
+      {
+        "round": 3,
+        "seq": 3,
+        "sendToVisibleMs": 399.5913,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0191,
+        "recvToStartMs": 6.2584,
+        "updateWorkMs": 22.5526,
+        "doneToVisibleMs": 370.7612,
+        "sendToDoneMs": 28.8301
+      },
+      {
+        "round": 3,
+        "seq": 4,
+        "sendToVisibleMs": 366.1966,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.061,
+        "recvToStartMs": 5.2227,
+        "updateWorkMs": 20.2388,
+        "doneToVisibleMs": 340.6741,
+        "sendToDoneMs": 25.5225
+      },
+      {
+        "round": 3,
+        "seq": 5,
+        "sendToVisibleMs": 400.9845,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0517,
+        "recvToStartMs": 5.2589,
+        "updateWorkMs": 19.8021,
+        "doneToVisibleMs": 375.8718,
+        "sendToDoneMs": 25.1127
+      },
+      {
+        "round": 3,
+        "seq": 6,
+        "sendToVisibleMs": 366.4694,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0425,
+        "recvToStartMs": 3.3459,
+        "updateWorkMs": 19.9118,
+        "doneToVisibleMs": 343.1692,
+        "sendToDoneMs": 23.3002
+      },
+      {
+        "round": 3,
+        "seq": 7,
+        "sendToVisibleMs": 367.2108,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0762,
+        "recvToStartMs": 0.5845,
+        "updateWorkMs": 16.9156,
+        "doneToVisibleMs": 349.6345,
+        "sendToDoneMs": 17.5763
+      },
+      {
+        "round": 3,
+        "seq": 8,
+        "sendToVisibleMs": 383.9032,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0495,
+        "recvToStartMs": 4.7918,
+        "updateWorkMs": 22.5074,
+        "doneToVisibleMs": 356.5545,
+        "sendToDoneMs": 27.3487
+      },
+      {
+        "round": 3,
+        "seq": 9,
+        "sendToVisibleMs": 367.0494,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0429,
+        "recvToStartMs": 6.2714,
+        "updateWorkMs": 22.3129,
+        "doneToVisibleMs": 338.4222,
+        "sendToDoneMs": 28.6272
+      },
+      {
+        "round": 3,
+        "seq": 10,
+        "sendToVisibleMs": 381.3813,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0494,
+        "recvToStartMs": 0.5734,
+        "updateWorkMs": 19.5292,
+        "doneToVisibleMs": 361.2293,
+        "sendToDoneMs": 20.152
+      },
+      {
+        "round": 4,
+        "seq": 1,
+        "sendToVisibleMs": 382.7704,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0413,
+        "recvToStartMs": 2.4187,
+        "updateWorkMs": 18.6203,
+        "doneToVisibleMs": 361.6901,
+        "sendToDoneMs": 21.0803
+      },
+      {
+        "round": 4,
+        "seq": 2,
+        "sendToVisibleMs": 365.5463,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.018,
+        "recvToStartMs": 1.6826,
+        "updateWorkMs": 19.2696,
+        "doneToVisibleMs": 344.5761,
+        "sendToDoneMs": 20.9702
+      },
+      {
+        "round": 4,
+        "seq": 3,
+        "sendToVisibleMs": 415.2678,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0528,
+        "recvToStartMs": 1.2367,
+        "updateWorkMs": 22.0737,
+        "doneToVisibleMs": 391.9046,
+        "sendToDoneMs": 23.3632
+      },
+      {
+        "round": 4,
+        "seq": 4,
+        "sendToVisibleMs": 366.6664,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.043,
+        "recvToStartMs": 2.7205,
+        "updateWorkMs": 19.3818,
+        "doneToVisibleMs": 344.5211,
+        "sendToDoneMs": 22.1453
+      },
+      {
+        "round": 4,
+        "seq": 5,
+        "sendToVisibleMs": 384.0139,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0182,
+        "recvToStartMs": 5.2182,
+        "updateWorkMs": 19.3391,
+        "doneToVisibleMs": 359.4384,
+        "sendToDoneMs": 24.5755
+      },
+      {
+        "round": 4,
+        "seq": 6,
+        "sendToVisibleMs": 367.4865,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.041,
+        "recvToStartMs": 2.5797,
+        "updateWorkMs": 17.1225,
+        "doneToVisibleMs": 347.7433,
+        "sendToDoneMs": 19.7432
+      },
+      {
+        "round": 4,
+        "seq": 7,
+        "sendToVisibleMs": 383.2409,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0425,
+        "recvToStartMs": 3.3872,
+        "updateWorkMs": 21.7512,
+        "doneToVisibleMs": 358.06,
+        "sendToDoneMs": 25.1809
+      },
+      {
+        "round": 4,
+        "seq": 8,
+        "sendToVisibleMs": 382.4947,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0657,
+        "recvToStartMs": 5.2084,
+        "updateWorkMs": 21.4388,
+        "doneToVisibleMs": 355.7818,
+        "sendToDoneMs": 26.7129
+      },
+      {
+        "round": 4,
+        "seq": 9,
+        "sendToVisibleMs": 366.5156,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0248,
+        "recvToStartMs": 1.3538,
+        "updateWorkMs": 18.8314,
+        "doneToVisibleMs": 346.3056,
+        "sendToDoneMs": 20.21
+      },
+      {
+        "round": 4,
+        "seq": 10,
+        "sendToVisibleMs": 364.8686,
+        "cellChangedWithMarker": true,
+        "sendToRecvMs": 0.0274,
+        "recvToStartMs": 5.0203,
+        "updateWorkMs": 21.4056,
+        "doneToVisibleMs": 338.4153,
+        "sendToDoneMs": 26.4533
+      }
+    ],
+    "median": {
+      "sendToVisibleMs": 382.96065,
+      "sendToRecvMs": 0.0427,
+      "recvToStartMs": 2.9688499999999998,
+      "updateWorkMs": 19.9508,
+      "doneToVisibleMs": 358.3547,
+      "sendToDoneMs": 23.3097
+    },
+    "outliers": [
+      {
+        "round": 0,
+        "seq": 1,
+        "key": "sendToRecvMs",
+        "value": 0.0641,
+        "median": 0.0427
+      },
+      {
+        "round": 0,
+        "seq": 4,
+        "key": "recvToStartMs",
+        "value": 4.5063,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 0,
+        "seq": 7,
+        "key": "sendToRecvMs",
+        "value": 0.0669,
+        "median": 0.0427
+      },
+      {
+        "round": 0,
+        "seq": 10,
+        "key": "recvToStartMs",
+        "value": 7.1126,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 1,
+        "seq": 1,
+        "key": "sendToRecvMs",
+        "value": 0.0966,
+        "median": 0.0427
+      },
+      {
+        "round": 1,
+        "seq": 9,
+        "key": "recvToStartMs",
+        "value": 6.3353,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 1,
+        "seq": 10,
+        "key": "sendToRecvMs",
+        "value": 0.0924,
+        "median": 0.0427
+      },
+      {
+        "round": 2,
+        "seq": 1,
+        "key": "recvToStartMs",
+        "value": 6.2539,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 2,
+        "seq": 2,
+        "key": "recvToStartMs",
+        "value": 5.3181,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 2,
+        "seq": 6,
+        "key": "recvToStartMs",
+        "value": 6.2387,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 2,
+        "seq": 8,
+        "key": "recvToStartMs",
+        "value": 4.8382,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 2,
+        "seq": 10,
+        "key": "sendToRecvMs",
+        "value": 0.066,
+        "median": 0.0427
+      },
+      {
+        "round": 3,
+        "seq": 1,
+        "key": "sendToRecvMs",
+        "value": 0.07,
+        "median": 0.0427
+      },
+      {
+        "round": 3,
+        "seq": 2,
+        "key": "recvToStartMs",
+        "value": 4.8346,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 3,
+        "seq": 3,
+        "key": "recvToStartMs",
+        "value": 6.2584,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 3,
+        "seq": 4,
+        "key": "recvToStartMs",
+        "value": 5.2227,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 3,
+        "seq": 5,
+        "key": "recvToStartMs",
+        "value": 5.2589,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 3,
+        "seq": 7,
+        "key": "sendToRecvMs",
+        "value": 0.0762,
+        "median": 0.0427
+      },
+      {
+        "round": 3,
+        "seq": 8,
+        "key": "recvToStartMs",
+        "value": 4.7918,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 3,
+        "seq": 9,
+        "key": "recvToStartMs",
+        "value": 6.2714,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 4,
+        "seq": 5,
+        "key": "recvToStartMs",
+        "value": 5.2182,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 4,
+        "seq": 8,
+        "key": "sendToRecvMs",
+        "value": 0.0657,
+        "median": 0.0427
+      },
+      {
+        "round": 4,
+        "seq": 8,
+        "key": "recvToStartMs",
+        "value": 5.2084,
+        "median": 2.9688499999999998
+      },
+      {
+        "round": 4,
+        "seq": 10,
+        "key": "recvToStartMs",
+        "value": 5.0203,
+        "median": 2.9688499999999998
+      }
+    ]
+  },
+  "environmentAfter": {
+    "time": "2026-12-24T11:54:02+0800",
+    "cpuPercent": 7.1,
+    "virtualBoxCpuPercentOfOneCore": 102.5,
+    "availableMemoryMiB": 6006,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

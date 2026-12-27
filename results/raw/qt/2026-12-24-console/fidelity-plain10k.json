@@ -1,0 +1,351 @@
+{
+  "framework": {
+    "key": "qt",
+    "name": "Qt",
+    "version": "6.12.1",
+    "packages": []
+  },
+  "metric": "fidelity-plain10k",
+  "date": "2026-12-24-console",
+  "durationSeconds": 12.6,
+  "bench": {
+    "commit": "e26101429c456039c45f474a2fe0b1707f87be8e",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-24T06:15:56+0800",
+    "cpuPercent": 9.1,
+    "virtualBoxCpuPercentOfOneCore": 101.0,
+    "availableMemoryMiB": 6891,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "每个用例起一次程序，（屏幕截图口径下先等首帧标记上屏，）就绪后 1.5 s 截客户区 1280×800；按 spec/design.json 的颜色在 Chrome 参考色块外扩 32 px 的范围里分割色块，与 Chrome 截图同法分割的结果逐边比较（edgeError = 四条边的最大偏差，px）。pixelDiffRatio = 与 Chrome 截图任一通道差 > 32 的像素占比（含文字，文字差异另行描述，不进几何分）。",
+    "capture": "screen",
+    "reference": "results/reference/chrome-157.0.8103.80",
+    "chrome": "157.0.8103.80",
+    "variant": "1 万行普通 DOM",
+    "extraArgs": [
+      "--table-mode",
+      "full"
+    ],
+    "cases": {
+      "dashboard-light": {
+        "png": "fidelity-dashboard-light.png",
+        "size": [
+          1280,
+          800
+        ],
+        "elements": [
+          {
+            "key": "topbar",
+            "reference": [
+              0,
+              0,
+              1280,
+              56
+            ],
+            "measured": [
+              0,
+              0,
+              1280,
+              56
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "sidebar",
+            "reference": [
+              0,
+              56,
+              220,
+              744
+            ],
+            "measured": [
+              0,
+              56,
+              220,
+              744
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "nav-active",
+            "reference": [
+              12,
+              72,
+              196,
+              40
+            ],
+            "measured": [
+              12,
+              72,
+              196,
+              40
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "marker-ready",
+            "reference": [
+              1244,
+              20,
+              16,
+              16
+            ],
+            "measured": [
+              1244,
+              20,
+              16,
+              16
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "marker-update",
+            "reference": [
+              1220,
+              20,
+              16,
+              16
+            ],
+            "measured": [
+              1220,
+              20,
+              16,
+              16
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "main-bg",
+            "reference": [
+              220,
+              56,
+              1060,
+              744
+            ],
+            "measured": [
+              220,
+              56,
+              1060,
+              744
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "card-1",
+            "reference": [
+              244,
+              80,
+              241,
+              96
+            ],
+            "measured": [
+              244,
+              80,
+              241,
+              96
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "card-2",
+            "reference": [
+              501,
+              80,
+              241,
+              96
+            ],
+            "measured": [
+              501,
+              80,
+              241,
+              96
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "card-3",
+            "reference": [
+              758,
+              80,
+              241,
+              96
+            ],
+            "measured": [
+              758,
+              80,
+              241,
+              96
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "card-4",
+            "reference": [
+              1015,
+              80,
+              241,
+              96
+            ],
+            "measured": [
+              1015,
+              80,
+              241,
+              96
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "table-head",
+            "reference": [
+              244,
+              200,
+              1012,
+              40
+            ],
+            "measured": [
+              244,
+              200,
+              1012,
+              40
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "table-body",
+            "reference": [
+              244,
+              240,
+              997,
+              536
+            ],
+            "measured": [
+              244,
+              240,
+              996,
+              536
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": -1,
+            "dh": 0,
+            "edgeError": 1
+          },
+          {
+            "key": "row-selected",
+            "reference": [
+              244,
+              304,
+              997,
+              32
+            ],
+            "measured": [
+              244,
+              304,
+              995,
+              32
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": -2,
+            "dh": 0,
+            "edgeError": 2
+          }
+        ],
+        "found": 13,
+        "total": 13,
+        "maxEdgeError": 2,
+        "meanEdgeError": 0.231,
+        "within1px": 12,
+        "pixelDiffRatio": 0.01971
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-24T06:16:10+0800",
+    "cpuPercent": 7.0,
+    "virtualBoxCpuPercentOfOneCore": 105.6,
+    "availableMemoryMiB": 6809,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-24T03:35:00",
+  "extraEnv": {
+    "SLINT_BACKEND": "winit-software"
+  },
+  "markerSeen": true,
+  "clientMean": 228.7,
+  "clientMax": 255,
+  "clientMin": 0
+}

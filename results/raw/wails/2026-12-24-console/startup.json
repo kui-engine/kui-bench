@@ -1,0 +1,506 @@
+{
+  "framework": {
+    "key": "wails",
+    "name": "Wails",
+    "version": "3.1.0",
+    "packages": []
+  },
+  "metric": "startup",
+  "date": "2026-12-24-console",
+  "durationSeconds": 13.2,
+  "bench": {
+    "commit": "e26101429c456039c45f474a2fe0b1707f87be8e",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-24T08:32:26+0800",
+    "cpuPercent": 8.0,
+    "virtualBoxCpuPercentOfOneCore": 100.8,
+    "availableMemoryMiB": 6724,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "waitedSeconds": 1.8
+  },
+  "result": {
+    "method": "每轮新起进程（文件缓存是热的：没有管理员权限，清不掉系统缓存；第 1 轮单独看）。启动前记 QPC；外部每轮询一次找进程树里标题为 Bench 的可见窗口（windowMs），再截客户区里首帧标记的中心 4×4 像素，变成就绪色 #00E676 的时刻是 firstFrameMs。readyLineMs 是收到程序 stdout「BENCH ready」的时刻（只作参考，不代表上屏）。",
+    "desktopDisplayed": true,
+    "primary": "firstFrameMs",
+    "rounds": 5,
+    "samples": [
+      {
+        "round": 0,
+        "windowMs": 1299.3262,
+        "firstFrameMs": 1549.3399,
+        "readyLineMs": 532.491,
+        "appMainToReadyMs": 490.4736,
+        "launchToMainMs": 37.8749,
+        "appReadyIpcMs": 1.7492,
+        "appInitMs": 20.7503,
+        "appWindowCreateMs": 0.0304,
+        "appLoadPageMs": 399.933,
+        "appBuildContentMs": 69.7599,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": true,
+          "totalModules": 328,
+          "processes": [
+            {
+              "pid": 6060,
+              "name": "msedgewebview2.exe",
+              "modules": 98,
+              "sogouModules": 2,
+              "sogouMappedFiles": 23,
+              "msImeModules": 0
+            },
+            {
+              "pid": 6364,
+              "name": "msedgewebview2.exe",
+              "modules": 21,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 11528,
+              "name": "msedgewebview2.exe",
+              "modules": 27,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 32932,
+              "name": "msedgewebview2.exe",
+              "modules": 22,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 50284,
+              "name": "bench.exe",
+              "modules": 50,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 1
+            },
+            {
+              "pid": 56968,
+              "name": "msedgewebview2.exe",
+              "modules": 64,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 57308,
+              "name": "msedgewebview2.exe",
+              "modules": 46,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "explorer.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 1,
+        "windowMs": 1300.3387,
+        "firstFrameMs": 1500.3849,
+        "readyLineMs": 537.2823,
+        "appMainToReadyMs": 487.7171,
+        "launchToMainMs": 38.2437,
+        "appReadyIpcMs": 2.1933,
+        "appInitMs": 20.4478,
+        "appWindowCreateMs": 0.0373,
+        "appLoadPageMs": 395.2452,
+        "appBuildContentMs": 71.9868,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": true,
+          "totalModules": 328,
+          "processes": [
+            {
+              "pid": 284,
+              "name": "msedgewebview2.exe",
+              "modules": 98,
+              "sogouModules": 2,
+              "sogouMappedFiles": 23,
+              "msImeModules": 0
+            },
+            {
+              "pid": 13364,
+              "name": "msedgewebview2.exe",
+              "modules": 21,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 13404,
+              "name": "msedgewebview2.exe",
+              "modules": 46,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 28236,
+              "name": "msedgewebview2.exe",
+              "modules": 64,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 33888,
+              "name": "msedgewebview2.exe",
+              "modules": 27,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 59916,
+              "name": "msedgewebview2.exe",
+              "modules": 22,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 63316,
+              "name": "bench.exe",
+              "modules": 50,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 1
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "explorer.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 2,
+        "windowMs": 1284.8949,
+        "firstFrameMs": 1517.1147,
+        "readyLineMs": 526.7238,
+        "appMainToReadyMs": 483.4434,
+        "launchToMainMs": 41.5512,
+        "appReadyIpcMs": 1.6885,
+        "appInitMs": 22.7967,
+        "appWindowCreateMs": 0.0292,
+        "appLoadPageMs": 390.0569,
+        "appBuildContentMs": 70.5606,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": true,
+          "totalModules": 328,
+          "processes": [
+            {
+              "pid": 27840,
+              "name": "msedgewebview2.exe",
+              "modules": 98,
+              "sogouModules": 2,
+              "sogouMappedFiles": 23,
+              "msImeModules": 0
+            },
+            {
+              "pid": 39700,
+              "name": "msedgewebview2.exe",
+              "modules": 27,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 45168,
+              "name": "msedgewebview2.exe",
+              "modules": 64,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 46648,
+              "name": "bench.exe",
+              "modules": 50,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 1
+            },
+            {
+              "pid": 59328,
+              "name": "msedgewebview2.exe",
+              "modules": 46,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 61644,
+              "name": "msedgewebview2.exe",
+              "modules": 22,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 61924,
+              "name": "msedgewebview2.exe",
+              "modules": 21,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "explorer.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 3,
+        "windowMs": 1284.3878,
+        "firstFrameMs": 1537.5495,
+        "readyLineMs": 532.7609,
+        "appMainToReadyMs": 483.4976,
+        "launchToMainMs": 38.6245,
+        "appReadyIpcMs": 3.0066,
+        "appInitMs": 20.6464,
+        "appWindowCreateMs": 0.0666,
+        "appLoadPageMs": 392.8987,
+        "appBuildContentMs": 69.8859,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": true,
+          "totalModules": 328,
+          "processes": [
+            {
+              "pid": 29892,
+              "name": "msedgewebview2.exe",
+              "modules": 21,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 37616,
+              "name": "msedgewebview2.exe",
+              "modules": 64,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 43536,
+              "name": "bench.exe",
+              "modules": 50,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 1
+            },
+            {
+              "pid": 50748,
+              "name": "msedgewebview2.exe",
+              "modules": 27,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 52008,
+              "name": "msedgewebview2.exe",
+              "modules": 22,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 62492,
+              "name": "msedgewebview2.exe",
+              "modules": 98,
+              "sogouModules": 2,
+              "sogouMappedFiles": 23,
+              "msImeModules": 0
+            },
+            {
+              "pid": 63124,
+              "name": "msedgewebview2.exe",
+              "modules": 46,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "explorer.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 4,
+        "windowMs": 1252.9026,
+        "firstFrameMs": 1512.966,
+        "readyLineMs": 527.327,
+        "appMainToReadyMs": 487.3604,
+        "launchToMainMs": 37.8434,
+        "appReadyIpcMs": 2.0876,
+        "appInitMs": 20.0623,
+        "appWindowCreateMs": 0.0271,
+        "appLoadPageMs": 394.8946,
+        "appBuildContentMs": 72.3764,
+        "ime": {
+          "sogouLoaded": true,
+          "msImeLoaded": true,
+          "totalModules": 328,
+          "processes": [
+            {
+              "pid": 13096,
+              "name": "bench.exe",
+              "modules": 50,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 1
+            },
+            {
+              "pid": 33520,
+              "name": "msedgewebview2.exe",
+              "modules": 22,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 34920,
+              "name": "msedgewebview2.exe",
+              "modules": 21,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 35964,
+              "name": "msedgewebview2.exe",
+              "modules": 46,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 45884,
+              "name": "msedgewebview2.exe",
+              "modules": 98,
+              "sogouModules": 2,
+              "sogouMappedFiles": 23,
+              "msImeModules": 0
+            },
+            {
+              "pid": 48304,
+              "name": "msedgewebview2.exe",
+              "modules": 27,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            },
+            {
+              "pid": 55320,
+              "name": "msedgewebview2.exe",
+              "modules": 64,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "explorer.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      }
+    ],
+    "median": {
+      "windowMs": 1284.8949,
+      "firstFrameMs": 1517.1147,
+      "readyLineMs": 532.491,
+      "appMainToReadyMs": 487.3604,
+      "launchToMainMs": 38.2437,
+      "appInitMs": 20.6464,
+      "appWindowCreateMs": 0.0304,
+      "appLoadPageMs": 394.8946,
+      "appBuildContentMs": 70.5606,
+      "appReadyIpcMs": 2.0876
+    },
+    "medianExcludingFirst": {
+      "windowMs": 1284.6413499999999,
+      "firstFrameMs": 1515.04035,
+      "readyLineMs": 530.04395
+    },
+    "outliers": [
+      {
+        "round": 3,
+        "seq": null,
+        "key": "appWindowCreateMs",
+        "value": 0.0666,
+        "median": 0.0304
+      }
+    ]
+  },
+  "environmentAfter": {
+    "time": "2026-12-24T08:32:41+0800",
+    "cpuPercent": 9.3,
+    "virtualBoxCpuPercentOfOneCore": 102.5,
+    "availableMemoryMiB": 6698,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "framework": {
+    "key": "tauri",
+    "name": "Tauri",
+    "version": "2.13.1"
+  },
+  "metric": "scroll",
+  "date": "2026-12-23-screen",
+  "environmentAfter": {
+    "time": "2026-12-23T16:24:41+0000",
+    "cpuPercent": 8.7,
+    "virtualBoxCpuPercentOfOneCore": 105.6,
+    "availableMemoryMiB": 5640,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  },
+  "result": {
+    "skipped": "桌面画面没有在合成（累计等了约 306 s 仍不稳定）或测量中途掉线，多次都不完整"
+  }
+}

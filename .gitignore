@@ -1,0 +1,54 @@
+# 下载、SDK、构建、临时测量文件都在这里（harness/bench.py 把各工具的缓存也指到这里）
+.cache/
+__pycache__/
+*.pyc
+
+# 二进制一律不进仓库：第三方 SDK 与运行库只登记下载地址与 SHA-256（harness/frameworks.py）
+*.dll
+*.exe
+*.lib
+*.pdb
+*.obj
+*.so
+*.dylib
+*.zip
+*.7z
+*.msi
+*.nupkg
+build/
+node_modules/
+target/
+
+# 保真度取图时被测程序的 stderr（带调试端口的临时标识），不进仓库
+results/raw/electron/**/fidelity*/*.stderr.txt
+results/raw/sciter/**/fidelity*/*.stderr.txt
+# Sciter 的 shot 命令取图的原文件（与同目录的 fidelity-*.png 内容相同）
+results/raw/sciter/**/fidelity*/shot-*.png
+
+# Tauri 保真度取图时被测程序的 stderr（可能带调试端口标识），不进仓库
+results/raw/tauri/**/fidelity*/*.stderr.txt
+
+# Slint 保真度取图时被测程序的 stderr 与 shot 命令取图的原文件（与同目录 fidelity-*.png 相同），不进仓库
+results/raw/slint/**/fidelity*/*.stderr.txt
+results/raw/slint/**/fidelity*/shot-*.png
+
+# Avalonia 保真度取图时被测程序的 stderr 与 shot 命令取图的原文件（与同目录 fidelity-*.png 相同），不进仓库
+results/raw/avalonia/**/fidelity*/*.stderr.txt
+results/raw/avalonia/**/fidelity*/shot-*.png
+# 本工程不在源码目录里构建（复制到 .cache/build/avalonia 后构建），万一手工 dotnet build 留下的目录
+impl/avalonia/bin/
+impl/avalonia/obj/
+
+# Avalonia 官方模板自带的标志图标（二进制不进仓库）：构建时由 harness/dotnet_toolchain.py 的 template_icon() 从 Avalonia.Templates 12.2.2 包取同一份（SHA-256 核对）
+impl/avalonia/Assets/avalonia-logo.ico
+
+# Flutter 官方模板自带的图标（二进制不入库）：构建时 harness/flutter_toolchain.py 的 template_icon() 从 pub 包 flutter_template_images 5.0.0 取同一份（SHA-256 核对）
+impl/flutter/windows/runner/resources/app_icon.ico
+# Flutter 保真度取图时被测程序的 stderr 与 shot 命令取图的原文件
+results/raw/flutter/**/fidelity*/*.stderr.txt
+results/raw/flutter/**/fidelity*/shot-*.png
+
+# Qt 保真度取图时被测程序的 stderr，不进仓库
+results/raw/qt/**/fidelity*/*.stderr.txt
+# Qt 的 shot 命令取图的原文件（与同目录的 fidelity-*.png 内容相同时不重复收）
+results/raw/qt/**/fidelity*/shot-*.png

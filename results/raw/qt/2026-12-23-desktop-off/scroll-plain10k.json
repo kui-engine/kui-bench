@@ -1,0 +1,31 @@
+{
+  "framework": {
+    "key": "qt",
+    "name": "Qt",
+    "version": "6.12.1"
+  },
+  "metric": "scroll-plain10k",
+  "date": "2026-12-23",
+  "environmentAfter": {
+    "time": "2026-12-23T07:39:14+0000",
+    "cpuPercent": 7.0,
+    "availableMemoryMiB": 6599,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      936,
+      1328
+    ]
+  },
+  "result": {
+    "skipped": "桌面画面没有在合成（累计等了约 0 s 仍不稳定）或测量中途掉线，多次都不完整"
+  }
+}

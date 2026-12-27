@@ -1,0 +1,66 @@
+{
+  "framework": {
+    "key": "sciter",
+    "name": "Sciter.JS",
+    "version": "6.0.5.9",
+    "packages": []
+  },
+  "metric": "memory-virtual",
+  "date": "2026-12-23-screen-unfocused",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "424d32ebf6628df615b11739303f8e66fe9fd294",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T13:01:51+0000",
+    "cpuPercent": 9.5,
+    "virtualBoxCpuPercentOfOneCore": 99.3,
+    "availableMemoryMiB": 7169,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "没有手写窗口化对照组",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T13:01:52+0000",
+    "cpuPercent": 12.5,
+    "virtualBoxCpuPercentOfOneCore": 105.6,
+    "availableMemoryMiB": 7173,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

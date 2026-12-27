@@ -1,0 +1,58 @@
+{
+  "framework": {
+    "key": "slint",
+    "name": "Slint",
+    "version": "1.19.1",
+    "packages": []
+  },
+  "metric": "memory-virtual",
+  "date": "2026-12-23",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "2e09eee4037dfd0ae5529a7ebb27c76c00e849bc",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T06:58:47+0800",
+    "cpuPercent": 13.1,
+    "availableMemoryMiB": 7282,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "没有手写窗口化对照组",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T06:58:48+0800",
+    "cpuPercent": 14.8,
+    "availableMemoryMiB": 7284,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

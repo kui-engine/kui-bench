@@ -1,0 +1,106 @@
+{
+  "framework": {
+    "key": "tauri",
+    "name": "Tauri",
+    "version": "2.13.1",
+    "packages": []
+  },
+  "metric": "memory-virtual",
+  "date": "2026-12-22",
+  "durationSeconds": 32.6,
+  "bench": {
+    "commit": "60fbfefc13e341800d6acaf70e02d932ab2d18fd",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T05:19:42+0800",
+    "cpuPercent": 16.2,
+    "availableMemoryMiB": 7234,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "就绪（BENCH ready 且窗口出现）后再等 5 s，按进程树（psutil 递归子进程）求和：privateBytes = 私有提交（PROCESS_MEMORY_COUNTERS_EX.PrivateUsage），workingSet = 工作集，privateWorkingSet = 只属于本进程的工作集页（psutil uss）。",
+    "rounds": 5,
+    "cases": {
+      "dashboard 10k rows (virtual window)": {
+        "samples": [
+          {
+            "privateBytes": 208728064,
+            "workingSet": 389582848,
+            "privateWorkingSet": 103165952,
+            "processes": 7,
+            "round": 0
+          },
+          {
+            "privateBytes": 201175040,
+            "workingSet": 385056768,
+            "privateWorkingSet": 102506496,
+            "processes": 7,
+            "round": 1
+          },
+          {
+            "privateBytes": 203210752,
+            "workingSet": 385073152,
+            "privateWorkingSet": 102445056,
+            "processes": 7,
+            "round": 2
+          },
+          {
+            "privateBytes": 202248192,
+            "workingSet": 385822720,
+            "privateWorkingSet": 103337984,
+            "processes": 7,
+            "round": 3
+          },
+          {
+            "privateBytes": 202342400,
+            "workingSet": 385847296,
+            "privateWorkingSet": 103231488,
+            "processes": 7,
+            "round": 4
+          }
+        ],
+        "median": {
+          "privateBytes": 202342400,
+          "workingSet": 385822720,
+          "privateWorkingSet": 103165952,
+          "processes": 7
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T05:20:16+0800",
+    "cpuPercent": 20.4,
+    "availableMemoryMiB": 7241,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "chrome": "157.0.8103.80",
+  "method": "Chrome 一侧的日志追加开销对照（与 KUI 的同一写法比）。",
+  "rounds": [
+    {
+      "preloadMs": 5032.5,
+      "lines": 1000,
+      "perAppendMedianMs": 10.2,
+      "perAppendP95Ms": 14.5
+    },
+    {
+      "preloadMs": 5104.5,
+      "lines": 1000,
+      "perAppendMedianMs": 10.0,
+      "perAppendP95Ms": 12.4
+    },
+    {
+      "preloadMs": 4948.6,
+      "lines": 1000,
+      "perAppendMedianMs": 10.45,
+      "perAppendP95Ms": 14.3
+    },
+    {
+      "preloadMs": 5237.9,
+      "lines": 1000,
+      "perAppendMedianMs": 10.1,
+      "perAppendP95Ms": 13.1
+    },
+    {
+      "preloadMs": 4987.9,
+      "lines": 1000,
+      "perAppendMedianMs": 10.2,
+      "perAppendP95Ms": 14.5
+    }
+  ],
+  "median": {
+    "preloadMs": 5032.5,
+    "perAppendMedianMs": 10.2,
+    "perAppendP95Ms": 14.3
+  }
+}

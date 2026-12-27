@@ -1,0 +1,6 @@
+
+===== 2026-12-23T14:34:06 measure slint --rounds 5 --desktop-wait 120 --date 2026-12-23-screen-unfocused --metrics memory,memory-virtual --ime-mode unfocused
+
+===== 2026-12-23T14:35:13 measure slint --rounds 5 --desktop-wait 120 --date 2026-12-23-screen-unfocused --metrics memory,memory-virtual --ime-mode unfocused
+[slint] memory: null
+[slint] memory-virtual: "没有手写窗口化对照组"

@@ -1,0 +1,159 @@
+{
+  "framework": {
+    "key": "qt",
+    "name": "Qt",
+    "version": "6.12.1",
+    "packages": []
+  },
+  "metric": "startup",
+  "date": "2026-12-23",
+  "durationSeconds": 7.6,
+  "bench": {
+    "commit": "5dc6492c2609e17825865d669b134996b7a57df0",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T07:50:49+0000",
+    "cpuPercent": 14.8,
+    "availableMemoryMiB": 6348,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      936,
+      1328
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "每轮新起进程（文件缓存是热的：没有管理员权限，清不掉系统缓存；第 1 轮单独看）。启动前记 QPC；外部每轮询一次找进程树里标题为 Bench 的可见窗口（windowMs），再截客户区里首帧标记的中心 4×4 像素，变成就绪色 #00E676 的时刻是 firstFrameMs。readyLineMs 是收到程序 stdout「BENCH ready」的时刻（只作参考，不代表上屏）。",
+    "desktopDisplayed": true,
+    "primary": "firstFrameMs",
+    "rounds": 5,
+    "samples": [
+      {
+        "round": 0,
+        "windowMs": 277.775,
+        "firstFrameMs": 498.791,
+        "readyLineMs": 483.9077,
+        "appMainToReadyMs": 441.0053,
+        "launchToMainMs": 42.8534,
+        "appInitMs": 24.8865,
+        "appWindowCreateMs": 4.4568,
+        "appLoadPageMs": 74.5389,
+        "appBuildContentMs": 320.3014,
+        "exitCode": 0
+      },
+      {
+        "round": 1,
+        "windowMs": 268.5369,
+        "firstFrameMs": 447.6199,
+        "readyLineMs": 440.1242,
+        "appMainToReadyMs": 413.406,
+        "launchToMainMs": 26.6502,
+        "appInitMs": 28.1441,
+        "appWindowCreateMs": 4.2505,
+        "appLoadPageMs": 80.3858,
+        "appBuildContentMs": 284.7517,
+        "exitCode": 0
+      },
+      {
+        "round": 2,
+        "windowMs": 252.5844,
+        "firstFrameMs": 446.6682,
+        "readyLineMs": 443.5288,
+        "appMainToReadyMs": 418.0954,
+        "launchToMainMs": 25.3849,
+        "appInitMs": 29.0271,
+        "appWindowCreateMs": 4.2701,
+        "appLoadPageMs": 76.012,
+        "appBuildContentMs": 293.0408,
+        "exitCode": 0
+      },
+      {
+        "round": 3,
+        "windowMs": 264.5747,
+        "firstFrameMs": 445.8601,
+        "readyLineMs": 434.2561,
+        "appMainToReadyMs": 406.7778,
+        "launchToMainMs": 27.4259,
+        "appInitMs": 24.6226,
+        "appWindowCreateMs": 4.3851,
+        "appLoadPageMs": 77.6144,
+        "appBuildContentMs": 283.9332,
+        "exitCode": 0
+      },
+      {
+        "round": 4,
+        "windowMs": 262.7519,
+        "firstFrameMs": 433.918,
+        "readyLineMs": 422.5111,
+        "appMainToReadyMs": 394.1261,
+        "launchToMainMs": 28.3324,
+        "appInitMs": 26.1187,
+        "appWindowCreateMs": 4.4836,
+        "appLoadPageMs": 74.9404,
+        "appBuildContentMs": 271.3474,
+        "exitCode": 0
+      }
+    ],
+    "median": {
+      "windowMs": 264.5747,
+      "firstFrameMs": 446.6682,
+      "readyLineMs": 440.1242,
+      "appMainToReadyMs": 413.406,
+      "launchToMainMs": 27.4259,
+      "appInitMs": 26.1187,
+      "appWindowCreateMs": 4.3851,
+      "appLoadPageMs": 76.012,
+      "appBuildContentMs": 284.7517,
+      "appReadyIpcMs": null
+    },
+    "medianExcludingFirst": {
+      "windowMs": 263.6633,
+      "firstFrameMs": 446.26415,
+      "readyLineMs": 437.19015
+    },
+    "outliers": [
+      {
+        "round": 0,
+        "seq": null,
+        "key": "launchToMainMs",
+        "value": 42.8534,
+        "median": 27.4259
+      }
+    ]
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T07:50:58+0000",
+    "cpuPercent": 13.2,
+    "availableMemoryMiB": 6350,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      936,
+      1328
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

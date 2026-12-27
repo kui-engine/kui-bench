@@ -1,0 +1,4 @@
+
+===== 2026-12-23T14:38:16 measure flutter --rounds 5 --desktop-wait 120 --date 2026-12-23-screen-unfocused --metrics memory,memory-virtual --ime-mode unfocused
+[flutter] memory: null
+[flutter] memory-virtual: "没有手写窗口化对照组"

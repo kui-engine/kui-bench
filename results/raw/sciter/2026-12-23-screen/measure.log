@@ -1,0 +1,44 @@
+
+===== 2026-12-23T13:52:46 measure sciter --rounds 5 --desktop-wait 120 --date 2026-12-23-screen --metrics startup,update,scroll,fidelity --ime-mode natural
+[sciter] startup: {"windowMs": 335.2266, "firstFrameMs": null, "readyLineMs": 374.6491, "appMainToReadyMs": 366.6978, "launchToMainMs": 7.5333, "appInitMs": 29.505, "appWindowCreateMs": 187.4132, "appLoadPageMs": 92.4635, "appBuildContentMs": 54.6429, "appReadyIpcMs": null}
+[sciter] startup: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] startup: {"windowMs": 326.0709, "firstFrameMs": null, "readyLineMs": 369.7238, "appMainToReadyMs": 362.6465, "launchToMainMs": 7.5134, "appInitMs": 28.3844, "appWindowCreateMs": 183.1941, "appLoadPageMs": 93.9128, "appBuildContentMs": 53.4934, "appReadyIpcMs": null}
+[sciter] startup: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] startup: {"windowMs": 327.7055, "firstFrameMs": null, "readyLineMs": 370.3194, "appMainToReadyMs": 362.9752, "launchToMainMs": 7.1625, "appInitMs": 28.6034, "appWindowCreateMs": 185.4511, "appLoadPageMs": 92.3489, "appBuildContentMs": 52.444, "appReadyIpcMs": null}
+[sciter] startup: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] startup: {"windowMs": 329.9529, "firstFrameMs": null, "readyLineMs": 371.5766, "appMainToReadyMs": 364.8015, "launchToMainMs": 7.5528, "appInitMs": 28.0843, "appWindowCreateMs": 184.0963, "appLoadPageMs": 94.5354, "appBuildContentMs": 52.4042, "appReadyIpcMs": null}
+[sciter] startup: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] startup: {"windowMs": 318.806, "firstFrameMs": null, "readyLineMs": 365.1387, "appMainToReadyMs": 358.317, "launchToMainMs": 7.4853, "appInitMs": 28.3438, "appWindowCreateMs": 184.3458, "appLoadPageMs": 93.2338, "appBuildContentMs": 50.8587, "appReadyIpcMs": null}
+[sciter] startup: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] startup: {"windowMs": 322.1135, "firstFrameMs": null, "readyLineMs": 366.6812, "appMainToReadyMs": 358.4258, "launchToMainMs": 7.4378, "appInitMs": 28.5157, "appWindowCreateMs": 185.3675, "appLoadPageMs": 92.7517, "appBuildContentMs": 52.6642, "appReadyIpcMs": null}
+[sciter] startup: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] update: {"sendToVisibleMs": 92.1686, "sendToRecvMs": 0.0508, "recvToStartMs": 3.886, "updateWorkMs": 14.3613, "doneToVisibleMs": 73.45955000000001, "sendToDoneMs": 17.994100000000003}
+[sciter] scroll: {"changedFrames": 0, "samplePeriodMs": 15.146, "p50": 15.3926, "p95": 31.04489, "p99": 39.46267599999999, "max": 46.0795, "over25ms": 12, "over50ms": 0, "activeMs": 909.8075}
+[sciter] scroll: 第 1 次不完整（4/5 个样本缺屏幕上的观测），重测
+[sciter] scroll: {"changedFrames": 0, "samplePeriodMs": 15.911, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[sciter] scroll: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] scroll: {"changedFrames": 0, "samplePeriodMs": 15.153, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[sciter] scroll: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] scroll: {"changedFrames": 0, "samplePeriodMs": 15.327, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[sciter] scroll: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] scroll: {"changedFrames": 70, "samplePeriodMs": 17.204, "p50": 15.22365, "p95": 30.774559999999997, "p99": 36.27214799999997, "max": 45.9909, "over25ms": 12, "over50ms": 0, "activeMs": 1226.6154}
+[sciter] fidelity: null
+[sciter] startup: {"windowMs": 339.9762, "firstFrameMs": 18032.429, "readyLineMs": 378.7999, "appMainToReadyMs": 369.7465, "launchToMainMs": 7.0361, "appInitMs": 30.0339, "appWindowCreateMs": 182.314, "appLoadPageMs": 96.7767, "appBuildContentMs": 57.045, "appReadyIpcMs": null}
+[sciter] startup: 第 1 次不完整（3/5 个样本缺屏幕上的观测），重测
+[sciter] startup: {"windowMs": 344.4523, "firstFrameMs": null, "readyLineMs": 381.3969, "appMainToReadyMs": 368.3093, "launchToMainMs": 12.4583, "appInitMs": 31.6329, "appWindowCreateMs": 194.2386, "appLoadPageMs": 93.3865, "appBuildContentMs": 56.0088, "appReadyIpcMs": null}
+[sciter] startup: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] startup: {"windowMs": 331.5856, "firstFrameMs": null, "readyLineMs": 376.3424, "appMainToReadyMs": 364.5139, "launchToMainMs": 7.7239, "appInitMs": 30.6295, "appWindowCreateMs": 189.8819, "appLoadPageMs": 91.4791, "appBuildContentMs": 53.2886, "appReadyIpcMs": null}
+[sciter] startup: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] startup: {"windowMs": 323.6364, "firstFrameMs": 3165.2803, "readyLineMs": 368.1914, "appMainToReadyMs": 358.7969, "launchToMainMs": 8.844, "appInitMs": 29.0261, "appWindowCreateMs": 187.2053, "appLoadPageMs": 88.4216, "appBuildContentMs": 53.5117, "appReadyIpcMs": null}
+[sciter] startup: 第 4 次不完整（4/5 个样本缺屏幕上的观测），重测
+[sciter] startup: {"windowMs": 324.2557, "firstFrameMs": null, "readyLineMs": 368.6846, "appMainToReadyMs": 360.8361, "launchToMainMs": 7.4434, "appInitMs": 29.1542, "appWindowCreateMs": 182.9655, "appLoadPageMs": 97.4789, "appBuildContentMs": 52.022, "appReadyIpcMs": null}
+[sciter] startup: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[sciter] startup: 第 6 次：桌面不在合成，等待超时
+[sciter] startup: 跳过——桌面画面没有在合成（累计等了约 392 s 仍不稳定）或测量中途掉线，多次都不完整
+
+===== 2026-12-23T14:40:03 measure sciter --rounds 5 --desktop-wait 120 --date 2026-12-23-screen --metrics startup --ime-mode natural
+
+===== 2026-12-23T15:06:02 measure sciter --rounds 5 --desktop-wait 40 --date 2026-12-23-screen --metrics startup --ime-mode natural
+
+===== 2026-12-23T15:15:06 measure sciter --rounds 5 --desktop-wait 40 --date 2026-12-23-screen --metrics startup --ime-mode natural
+[sciter] startup: {"windowMs": 317.5655, "firstFrameMs": 516.8208, "readyLineMs": 366.8958, "appMainToReadyMs": 359.2893, "launchToMainMs": 9.1299, "appInitMs": 31.0214, "appWindowCreateMs": 166.3822, "appLoadPageMs": 89.2941, "appBuildContentMs": 54.3255, "appReadyIpcMs": null}

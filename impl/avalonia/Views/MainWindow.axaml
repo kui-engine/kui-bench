@@ -1,0 +1,62 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:bench.ViewModels"
+        xmlns:views="using:bench.Views"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1280" d:DesignHeight="800"
+        x:Class="bench.Views.MainWindow"
+        x:DataType="vm:MainViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Bench"
+        Width="1280" Height="800" CanResize="False"
+        FontSize="14"
+        Background="{DynamicResource BenchMainBg}">
+
+    <Design.DataContext>
+        <!-- 只给 IDE 预览器用；运行时的 DataContext 在 App.axaml.cs 里设置 -->
+        <vm:MainViewModel />
+    </Design.DataContext>
+
+    <Window.DataTemplates>
+        <!-- 三个屏：由 ViewModel 的类型选视图，只实例化当前屏 -->
+        <DataTemplate DataType="vm:DashboardViewModel"><views:DashboardView /></DataTemplate>
+        <DataTemplate DataType="vm:SettingsViewModel"><views:SettingsView /></DataTemplate>
+        <DataTemplate DataType="vm:LogViewModel"><views:LogView /></DataTemplate>
+    </Window.DataTemplates>
+
+    <Grid RowDefinitions="56,*">
+        <!-- 顶栏 [0, 0, 1280, 56] -->
+        <Border Grid.Row="0" Background="{DynamicResource BenchTopbarBg}">
+            <Grid>
+                <TextBlock Text="Bench 控制台" Margin="20,0,0,0" VerticalAlignment="Center"
+                           FontSize="18" FontWeight="SemiBold" LineHeight="24"
+                           Foreground="{DynamicResource BenchTopbarFg}" />
+                <!-- 测量标记（SPEC 3.1）：更新标记 [1220, 20, 16, 16]、首帧标记 [1244, 20, 16, 16]；就绪前不显示（与顶栏同色） -->
+                <Canvas>
+                    <Border Canvas.Left="1220" Canvas.Top="20" Width="16" Height="16"
+                            IsVisible="{Binding Ready}" Background="{Binding UpdateBrush}" />
+                    <Border Canvas.Left="1244" Canvas.Top="20" Width="16" Height="16"
+                            IsVisible="{Binding Ready}" Background="#00E676" />
+                </Canvas>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1" ColumnDefinitions="220,*">
+            <!-- 侧栏 [0, 56, 220, 744]：5 个导航项 -->
+            <Border Grid.Column="0" Background="{DynamicResource BenchSidebarBg}">
+                <ItemsControl Margin="12,16,12,0" ItemsSource="{Binding Nav}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="vm:NavItem">
+                            <Border Classes="nav" Classes.active="{Binding Active}">
+                                <TextBlock Text="{Binding Text}" />
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </Border>
+            <!-- 主区 [220, 56, 1060, 744]：内边距 24，内容区 [244, 80, 1012, 696] -->
+            <ContentControl Grid.Column="1" Content="{Binding Current}" Margin="24" />
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,106 @@
+{
+  "framework": {
+    "key": "wails",
+    "name": "Wails",
+    "version": "3.1.0",
+    "packages": []
+  },
+  "metric": "memory-virtual",
+  "date": "2026-12-23",
+  "durationSeconds": 32.9,
+  "bench": {
+    "commit": "06dddd32af2c4ac270f232990ed2002ddc64a69c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T13:10:33+0800",
+    "cpuPercent": 7.4,
+    "availableMemoryMiB": 6899,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "就绪（BENCH ready 且窗口出现）后再等 5 s，按进程树（psutil 递归子进程）求和：privateBytes = 私有提交（PROCESS_MEMORY_COUNTERS_EX.PrivateUsage），workingSet = 工作集，privateWorkingSet = 只属于本进程的工作集页（psutil uss）。",
+    "rounds": 5,
+    "cases": {
+      "dashboard 10k rows (virtual window)": {
+        "samples": [
+          {
+            "privateBytes": 252932096,
+            "workingSet": 391630848,
+            "privateWorkingSet": 106962944,
+            "processes": 7,
+            "round": 0
+          },
+          {
+            "privateBytes": 255119360,
+            "workingSet": 393441280,
+            "privateWorkingSet": 107245568,
+            "processes": 7,
+            "round": 1
+          },
+          {
+            "privateBytes": 257826816,
+            "workingSet": 394944512,
+            "privateWorkingSet": 106917888,
+            "processes": 7,
+            "round": 2
+          },
+          {
+            "privateBytes": 253517824,
+            "workingSet": 392511488,
+            "privateWorkingSet": 107233280,
+            "processes": 7,
+            "round": 3
+          },
+          {
+            "privateBytes": 252846080,
+            "workingSet": 391794688,
+            "privateWorkingSet": 106967040,
+            "processes": 7,
+            "round": 4
+          }
+        ],
+        "median": {
+          "privateBytes": 253517824,
+          "workingSet": 392511488,
+          "privateWorkingSet": 106967040,
+          "processes": 7
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T13:11:07+0800",
+    "cpuPercent": 7.1,
+    "availableMemoryMiB": 6888,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

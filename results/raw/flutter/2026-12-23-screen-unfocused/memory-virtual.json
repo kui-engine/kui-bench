@@ -1,0 +1,66 @@
+{
+  "framework": {
+    "key": "flutter",
+    "name": "Flutter",
+    "version": "3.50.4",
+    "packages": []
+  },
+  "metric": "memory-virtual",
+  "date": "2026-12-23-screen-unfocused",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "424d32ebf6628df615b11739303f8e66fe9fd294",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T14:39:35+0000",
+    "cpuPercent": 8.6,
+    "virtualBoxCpuPercentOfOneCore": 102.3,
+    "availableMemoryMiB": 5547,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      1208,
+      33
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "没有手写窗口化对照组",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T14:39:36+0000",
+    "cpuPercent": 10.2,
+    "virtualBoxCpuPercentOfOneCore": 103.9,
+    "availableMemoryMiB": 5546,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      1208,
+      33
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

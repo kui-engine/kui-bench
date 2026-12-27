@@ -1,0 +1,39 @@
+
+===== 2026-12-23T11:25:04 measure kui --rounds 5 --desktop-wait 600.0 --date 2026-12-23-screen --metrics startup,update,update-full,table10k,update-plain10k,scroll,scroll-plain10k,fidelity,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[kui] startup: {"windowMs": 661.6662, "firstFrameMs": 925.0273, "readyLineMs": 878.7087, "appMainToReadyMs": 865.2249, "launchToMainMs": 13.3909, "appInitMs": 1.4276, "appWindowCreateMs": 769.0342, "appLoadPageMs": 88.3445, "appBuildContentMs": 6.4246, "appReadyIpcMs": null}
+[kui] update: 第 1 次不完整（ScreenShotError: Windows graphics function failed (no error provided): BitBlt），重测
+[kui] update: 第 2 次：桌面不在合成，等待超时
+[kui] update-full: {"sendToVisibleMs": 213.69240000000002, "sendToRecvMs": 0.0586, "recvToStartMs": 0.0655, "updateWorkMs": 1.15245, "doneToVisibleMs": 212.46125, "sendToDoneMs": 1.2670499999999998}
+[kui] table10k: null
+[kui] update-plain10k: 第 1 次：桌面不在合成，等待超时
+[kui] scroll: 第 1 次：桌面不在合成，等待超时
+[kui] scroll-plain10k: 第 1 次：桌面不在合成，等待超时
+[kui] fidelity: 第 1 次：桌面不在合成，等待超时
+[kui] fidelity-plain10k: null
+[kui] fidelity-skin: "没有设置屏皮肤对照组"
+[kui] update-virtual: "没有手写窗口化对照组"
+[kui] scroll-virtual: "没有手写窗口化对照组"
+[kui] update-eval: "没有更新路径对照组"
+[kui] update: {"sendToVisibleMs": 16.7666, "sendToRecvMs": 0.0568, "recvToStartMs": 0.06085, "updateWorkMs": 0.10825000000000001, "doneToVisibleMs": 16.48285, "sendToDoneMs": 0.22125}
+[kui] update-plain10k: {"sendToVisibleMs": 1380.0381499999999, "sendToRecvMs": 0.05065, "recvToStartMs": 0.0644, "updateWorkMs": 10.16825, "doneToVisibleMs": 1369.25095, "sendToDoneMs": 10.30025}
+[kui] scroll: {"changedFrames": 34, "samplePeriodMs": 16.532, "p50": 15.3052, "p95": 31.37076, "p99": 32.909104, "max": 33.5588, "over25ms": 9, "over50ms": 0, "activeMs": 637.4985}
+[kui] scroll-plain10k: {"changedFrames": 9, "samplePeriodMs": 15.154, "p50": 122.25045, "p95": 137.3532, "p99": 137.712535, "max": 137.8042, "over25ms": 8, "over50ms": 8, "activeMs": 1031.4413}
+[kui] fidelity: 第 1 次不完整（ScreenShotError: Windows graphics function failed: BitBlt: 拒绝访问。），重测
+[kui] fidelity: null
+
+===== 2026-12-23T12:37:33 measure kui --rounds 5 --desktop-wait 600.0 --date 2026-12-23-screen --metrics memory,memory-virtual --ime-mode focused
+
+===== 2026-12-23T13:02:19 measure kui --rounds 5 --desktop-wait 120 --date 2026-12-23-screen --metrics memory,memory-virtual --ime-mode focused
+
+===== 2026-12-23T13:16:58 measure kui --rounds 5 --desktop-wait 120 --date 2026-12-23-screen --metrics memory,memory-virtual --ime-mode focused
+[kui] memory: null
+[kui] memory: 第 1 次条件不成立（10/10 个样本的前台状态与 focused 不符），重测
+[kui] memory: null
+[kui] memory: 第 4 次条件不成立（10/10 个样本的前台状态与 focused 不符），重测
+[kui] memory-virtual: "没有手写窗口化对照组"
+
+===== 2026-12-23T13:30:05 measure kui --rounds 5 --desktop-wait 120 --date 2026-12-23-screen --metrics memory --ime-mode focused
+
+===== 2026-12-23T13:36:00 measure kui --rounds 5 --desktop-wait 120 --date 2026-12-23-screen --metrics memory --ime-mode focused
+[kui] memory: null
+[kui] memory: 第 1 次条件不成立（10/10 个样本的前台状态与 focused 不符），重测

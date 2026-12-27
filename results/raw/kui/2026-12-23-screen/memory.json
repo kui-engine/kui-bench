@@ -1,0 +1,365 @@
+{
+  "framework": {
+    "key": "kui",
+    "name": "KUI",
+    "version": "3.62.1",
+    "packages": [
+      {
+        "name": "kui-cpp-wrapper-sdk-3.62.1-windows-x64.zip",
+        "sha256": "0082232e776e3fe7289c39196a66c30b7012565436c49d69c0914469b2a2e11f"
+      }
+    ]
+  },
+  "metric": "memory",
+  "date": "2026-12-23-screen",
+  "durationSeconds": 73.6,
+  "bench": {
+    "commit": "424d32ebf6628df615b11739303f8e66fe9fd294",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T13:36:20+0000",
+    "cpuPercent": 7.6,
+    "virtualBoxCpuPercentOfOneCore": 102.4,
+    "availableMemoryMiB": 7193,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "waitedSeconds": 1.9
+  },
+  "result": {
+    "imeMode": "focused",
+    "method": "就绪（BENCH ready 且窗口出现）后再等 5 s，按进程树（psutil 递归子进程）求和：privateBytes = 私有提交（PROCESS_MEMORY_COUNTERS_EX.PrivateUsage），workingSet = 工作集，privateWorkingSet = 只属于本进程的工作集页（psutil uss）。",
+    "rounds": 5,
+    "cases": {
+      "idle (settings)": {
+        "samples": [
+          {
+            "privateBytes": 125128704,
+            "workingSet": 76324864,
+            "privateWorkingSet": 43409408,
+            "processes": 1,
+            "round": 0,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 61212,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 125046784,
+            "workingSet": 76300288,
+            "privateWorkingSet": 43388928,
+            "processes": 1,
+            "round": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 12832,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 124751872,
+            "workingSet": 76357632,
+            "privateWorkingSet": 43442176,
+            "processes": 1,
+            "round": 2,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 1600,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 126451712,
+            "workingSet": 76234752,
+            "privateWorkingSet": 43319296,
+            "processes": 1,
+            "round": 3,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 62668,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 125206528,
+            "workingSet": 76296192,
+            "privateWorkingSet": 43380736,
+            "processes": 1,
+            "round": 4,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 2188,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          }
+        ],
+        "median": {
+          "privateBytes": 125128704,
+          "workingSet": 76300288,
+          "privateWorkingSet": 43388928,
+          "processes": 1
+        }
+      },
+      "dashboard 10k rows": {
+        "samples": [
+          {
+            "privateBytes": 131661824,
+            "workingSet": 82440192,
+            "privateWorkingSet": 49541120,
+            "processes": 1,
+            "round": 0,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 62892,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 132513792,
+            "workingSet": 82575360,
+            "privateWorkingSet": 49684480,
+            "processes": 1,
+            "round": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 25612,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 132616192,
+            "workingSet": 82653184,
+            "privateWorkingSet": 49750016,
+            "processes": 1,
+            "round": 2,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 12172,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 132718592,
+            "workingSet": 82690048,
+            "privateWorkingSet": 49790976,
+            "processes": 1,
+            "round": 3,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 63316,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 132997120,
+            "workingSet": 82427904,
+            "privateWorkingSet": 49516544,
+            "processes": 1,
+            "round": 4,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 78,
+              "processes": [
+                {
+                  "pid": 31708,
+                  "name": "kui_bench.exe",
+                  "modules": 78,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "focused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          }
+        ],
+        "median": {
+          "privateBytes": 132616192,
+          "workingSet": 82575360,
+          "privateWorkingSet": 49684480,
+          "processes": 1
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T13:37:35+0000",
+    "cpuPercent": 7.4,
+    "virtualBoxCpuPercentOfOneCore": 104.0,
+    "availableMemoryMiB": 7206,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": "10/10 个样本的前台状态与 focused 不符"
+    }
+  ]
+}

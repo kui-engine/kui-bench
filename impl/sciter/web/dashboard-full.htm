@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" window-frame="standard" window-resizable="false">
+<head>
+<meta charset="utf-8">
+<title>Bench</title>
+<link rel="stylesheet" href="bench.css">
+</head>
+<body class="screen-dashboard">
+<header class="topbar" id="topbar">
+  <div class="app-title" id="app-title">Bench 控制台</div>
+  <div class="marker marker-update" id="marker-update"></div>
+  <div class="marker marker-ready" id="marker-ready"></div>
+</header>
+<div class="app">
+  <nav class="sidebar" id="sidebar">
+    <div class="nav-item active" id="nav-dashboard">仪表盘</div>
+    <div class="nav-item" id="nav-settings">设置</div>
+    <div class="nav-item" id="nav-log">日志</div>
+    <div class="nav-item" id="nav-report">报表</div>
+    <div class="nav-item" id="nav-help">帮助</div>
+  </nav>
+  <main class="main" id="main">
+    <section class="cards" id="cards">
+      <div class="card card-1" id="card-1"><div class="card-label">运行中节点</div><div class="card-value" id="card-1-value">-</div></div>
+      <div class="card card-2" id="card-2"><div class="card-label">异常节点</div><div class="card-value" id="card-2-value">-</div></div>
+      <div class="card card-3" id="card-3"><div class="card-label">平均数值</div><div class="card-value" id="card-3-value">-</div></div>
+      <div class="card card-4" id="card-4"><div class="card-label">最大数值</div><div class="card-value" id="card-4-value">-</div></div>
+    </section>
+    <section class="table" id="table">
+      <div class="table-head" id="table-head">
+        <div class="c c-id">#</div><div class="c c-name">名称</div><div class="c c-status">状态</div><div class="c c-region">区域</div><div class="c c-value">数值</div><div class="c c-time">更新时间</div>
+      </div>
+      <div class="table-body" id="table-body"></div>
+    </section>
+  </main>
+</div>
+<div class="about" id="about" hidden>
+  <div class="about-title">关于</div>
+  <div class="about-text">This Application (or Component) uses Sciter Engine (<a href="http://sciter.com/">http://sciter.com/</a>), copyright Terra Informatica Software, Inc.</div>
+</div>
+<script src="bench.js"></script>
+</body>
+</html>

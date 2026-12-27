@@ -1,0 +1,360 @@
+{
+  "framework": {
+    "key": "ultralight",
+    "name": "Ultralight",
+    "version": "2.0.0-beta.3",
+    "packages": []
+  },
+  "metric": "memory",
+  "date": "2026-12-23-screen-unfocused",
+  "durationSeconds": 72.6,
+  "bench": {
+    "commit": "424d32ebf6628df615b11739303f8e66fe9fd294",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T15:41:49+0000",
+    "cpuPercent": 7.2,
+    "virtualBoxCpuPercentOfOneCore": 100.9,
+    "availableMemoryMiB": 5761,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 2.0
+  },
+  "result": {
+    "imeMode": "unfocused",
+    "method": "就绪（BENCH ready 且窗口出现）后再等 5 s，按进程树（psutil 递归子进程）求和：privateBytes = 私有提交（PROCESS_MEMORY_COUNTERS_EX.PrivateUsage），workingSet = 工作集，privateWorkingSet = 只属于本进程的工作集页（psutil uss）。",
+    "rounds": 5,
+    "cases": {
+      "idle (settings)": {
+        "samples": [
+          {
+            "privateBytes": 162676736,
+            "workingSet": 117985280,
+            "privateWorkingSet": 72450048,
+            "processes": 1,
+            "round": 0,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 37976,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 162988032,
+            "workingSet": 118087680,
+            "privateWorkingSet": 72544256,
+            "processes": 1,
+            "round": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 44904,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 164663296,
+            "workingSet": 118710272,
+            "privateWorkingSet": 73183232,
+            "processes": 1,
+            "round": 2,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 19564,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 163676160,
+            "workingSet": 118063104,
+            "privateWorkingSet": 72523776,
+            "processes": 1,
+            "round": 3,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 48860,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 163639296,
+            "workingSet": 117968896,
+            "privateWorkingSet": 72429568,
+            "processes": 1,
+            "round": 4,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 36616,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          }
+        ],
+        "median": {
+          "privateBytes": 163639296,
+          "workingSet": 118063104,
+          "privateWorkingSet": 72523776,
+          "processes": 1
+        }
+      },
+      "dashboard 10k rows": {
+        "samples": [
+          {
+            "privateBytes": 455598080,
+            "workingSet": 413249536,
+            "privateWorkingSet": 368824320,
+            "processes": 1,
+            "round": 0,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 61664,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 418734080,
+            "workingSet": 375627776,
+            "privateWorkingSet": 331407360,
+            "processes": 1,
+            "round": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 52812,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 460222464,
+            "workingSet": 417107968,
+            "privateWorkingSet": 372674560,
+            "processes": 1,
+            "round": 2,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 12376,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 422666240,
+            "workingSet": 379224064,
+            "privateWorkingSet": 334983168,
+            "processes": 1,
+            "round": 3,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 62468,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 459530240,
+            "workingSet": 416903168,
+            "privateWorkingSet": 372473856,
+            "processes": 1,
+            "round": 4,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 70,
+              "processes": [
+                {
+                  "pid": 16688,
+                  "name": "bench.exe",
+                  "modules": 70,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          }
+        ],
+        "median": {
+          "privateBytes": 455598080,
+          "workingSet": 413249536,
+          "privateWorkingSet": 368824320,
+          "processes": 1
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T15:43:02+0000",
+    "cpuPercent": 9.9,
+    "virtualBoxCpuPercentOfOneCore": 100.9,
+    "availableMemoryMiB": 5774,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

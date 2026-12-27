@@ -1,0 +1,29 @@
+name: bench
+description: "kui-bench Flutter implementation"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  # 只用来在 dart:ffi 里分配一个 Int64（QueryPerformanceCounter 的出参）；官方 dart.dev 包
+  ffi: ^2.1.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    # 与其他实现同一份字体（assets/fonts/BenchSans-*.ttf，SIL OFL 1.1）。字体文件不在 impl/flutter 里复制入库：
+    # harness（frameworks.py 的 _build_flutter）在构建目录里把仓库的 assets/fonts 拷到 assets/fonts/ 再构建。
+    - family: Bench Sans
+      fonts:
+        - asset: assets/fonts/BenchSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/BenchSans-SemiBold.ttf
+          weight: 600

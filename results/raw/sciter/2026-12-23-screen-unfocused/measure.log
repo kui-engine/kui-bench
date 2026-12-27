@@ -1,0 +1,4 @@
+
+===== 2026-12-23T13:00:38 measure sciter --rounds 5 --desktop-wait 120 --date 2026-12-23-screen-unfocused --metrics memory,memory-virtual --ime-mode unfocused
+[sciter] memory: null
+[sciter] memory-virtual: "没有手写窗口化对照组"

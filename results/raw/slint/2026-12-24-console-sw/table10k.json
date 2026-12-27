@@ -1,0 +1,32 @@
+{
+  "framework": {
+    "key": "slint",
+    "name": "Slint",
+    "version": "1.19.1"
+  },
+  "metric": "table10k",
+  "date": "2026-12-24-console-sw",
+  "environmentAfter": {
+    "time": "2026-12-24T03:43:07+0800",
+    "cpuPercent": 8.0,
+    "virtualBoxCpuPercentOfOneCore": 102.4,
+    "availableMemoryMiB": 5854,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ]
+  },
+  "result": {
+    "skipped": "桌面画面没有在合成（累计等了约 272 s 仍不稳定）或测量中途掉线，多次都不完整"
+  }
+}

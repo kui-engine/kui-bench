@@ -1,0 +1,17 @@
+
+===== 2026-12-24T03:01:24 measure avalonia --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup,update,scroll,fidelity --ime-mode natural
+[avalonia] startup: {"windowMs": 1076.8521, "firstFrameMs": 1325.2759, "readyLineMs": 1081.0631, "appMainToReadyMs": 1027.2625, "launchToMainMs": 52.5922, "appInitMs": 459.0479, "appWindowCreateMs": 159.7318, "appLoadPageMs": 0.0, "appBuildContentMs": 20.7212, "appReadyIpcMs": null}
+[avalonia] update: {"sendToVisibleMs": 16.82845, "sendToRecvMs": 0.059050000000000005, "recvToStartMs": 0.0869, "updateWorkMs": 0.24605, "doneToVisibleMs": 16.3492, "sendToDoneMs": 0.41075}
+[avalonia] scroll: {"changedFrames": 40, "samplePeriodMs": 16.667, "p50": 16.5819, "p95": 17.68364, "p99": 18.03076, "max": 18.1611, "over25ms": 0, "over50ms": 0, "activeMs": 649.7876}
+[avalonia] fidelity: null
+
+===== 2026-12-24T03:04:52 measure avalonia --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[avalonia] update-full: {"sendToVisibleMs": 49.25505, "sendToRecvMs": 0.063, "recvToStartMs": 0.08145, "updateWorkMs": 2.6971499999999997, "doneToVisibleMs": 43.227599999999995, "sendToDoneMs": 2.9204999999999997}
+[avalonia] table10k: null
+[avalonia] update-plain10k: {"sendToVisibleMs": 49.02615, "sendToRecvMs": 0.06265000000000001, "recvToStartMs": 0.0857, "updateWorkMs": 2.53525, "doneToVisibleMs": 40.518299999999996, "sendToDoneMs": 2.73505}
+[avalonia] scroll-plain10k: {"changedFrames": 40, "samplePeriodMs": 16.648, "p50": 16.672, "p95": 17.541339999999998, "p99": 17.785324, "max": 17.8498, "over25ms": 0, "over50ms": 0, "activeMs": 649.8809}
+[avalonia] fidelity-plain10k: null
+[avalonia] fidelity-skin: null
+[avalonia] update-virtual: "没有手写窗口化对照组"
+[avalonia] scroll-virtual: "没有手写窗口化对照组"
+[avalonia] update-eval: "没有更新路径对照组"

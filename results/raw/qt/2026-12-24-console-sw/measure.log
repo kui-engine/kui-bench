@@ -1,0 +1,10 @@
+
+===== 2026-12-24T11:07:03 measure qt --rounds 5 --desktop-wait 40 --date 2026-12-24-console-sw --metrics update,scroll --ime-mode natural
+[qt] update: {"sendToVisibleMs": 16.6452, "sendToRecvMs": 0.0445, "recvToStartMs": 0.0766, "updateWorkMs": 0.4082, "doneToVisibleMs": 16.156799999999997, "sendToDoneMs": 0.54925}
+[qt] scroll: {"changedFrames": 43, "samplePeriodMs": 16.651, "p50": 16.8944, "p95": 33.6766, "p99": 44.08328000000002, "max": 50.7228, "over25ms": 7, "over50ms": 1, "activeMs": 816.3152}
+
+===== 2026-12-24T11:09:18 measure qt --rounds 5 --desktop-wait 40 --date 2026-12-24-console-sw --metrics update-full,update-plain10k,scroll-plain10k,update-eval --ime-mode natural
+[qt] update-full: {"sendToVisibleMs": 49.0918, "sendToRecvMs": 0.0451, "recvToStartMs": 0.08335000000000001, "updateWorkMs": 9.072, "doneToVisibleMs": 39.4029, "sendToDoneMs": 9.20985}
+[qt] update-plain10k: {"sendToVisibleMs": 65.6467, "sendToRecvMs": 0.045, "recvToStartMs": 0.07355, "updateWorkMs": 9.4604, "doneToVisibleMs": 55.07465, "sendToDoneMs": 9.63365}
+[qt] scroll-plain10k: {"changedFrames": 10, "samplePeriodMs": 16.662, "p50": 100.2583, "p95": 138.39192999999997, "p99": 147.899666, "max": 149.9132, "over25ms": 9, "over50ms": 9, "activeMs": 999.3223}
+[qt] update-eval: {"sendToVisibleMs": 17.06765, "sendToRecvMs": 0.045200000000000004, "recvToStartMs": 0.07625, "updateWorkMs": 0.48105, "doneToVisibleMs": 16.263849999999998, "sendToDoneMs": 0.63575}

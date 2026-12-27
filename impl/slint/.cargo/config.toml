@@ -1,0 +1,5 @@
+[target.x86_64-pc-windows-msvc]
+# 官方模板（slint-rust-template）原样：Windows 上加大默认栈，避免 Debug 构建栈溢出
+rustflags = [
+    "-C", "link-arg=/STACK:8000000"
+]

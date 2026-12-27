@@ -1,0 +1,60 @@
+{
+  "framework": {
+    "key": "sciter",
+    "name": "Sciter.JS",
+    "version": "6.0.5.9",
+    "packages": []
+  },
+  "metric": "scroll-virtual",
+  "date": "2026-12-24-console-raster",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "e26101429c456039c45f474a2fe0b1707f87be8e",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-24T12:04:24+0800",
+    "cpuPercent": 7.0,
+    "virtualBoxCpuPercentOfOneCore": 105.6,
+    "availableMemoryMiB": 5893,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "没有手写窗口化对照组",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-24T12:04:25+0800",
+    "cpuPercent": 10.4,
+    "virtualBoxCpuPercentOfOneCore": 104.1,
+    "availableMemoryMiB": 5898,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ]
+  }
+}

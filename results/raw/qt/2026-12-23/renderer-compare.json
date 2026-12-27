@@ -1,0 +1,486 @@
+{
+ "method": "Qt Quick 渲染后端对照（附加，不进主测量）：同一个 bench.exe，环境变量选后端。\n默认（RHI + Direct3D 11）对 QSG_RHI_BACKEND=opengl（RHI + 系统 OpenGL）、QSG_RHI_BACKEND=d3d12、QT_QUICK_BACKEND=software（Qt Quick Software 适配，CPU 渲染），\n各 5 轮：启动 → 窗口出现、启动 → BENCH ready（首帧已 present）、空闲（settings）与 dashboard 1 万行的内存（就绪后等 5 s）。\n另用 QSG_INFO=1 记一次启动日志（渲染循环、RHI 后端、适配器），写进 JSON 的 info 字段。\n结果写 results/raw/qt/<日期>/renderer-compare.json。不依赖屏幕合成（窗口出现用 Win32 窗口枚举）。\n用法：python harness/qt_renderer_probe.py --date 2026-12-23",
+ "rounds": 5,
+ "cases": {
+  "default (RHI + Direct3D 11)": {
+   "startup": [
+    {
+     "windowMsFromWait": 278.2,
+     "readyMs": 465.1
+    },
+    {
+     "windowMsFromWait": 212.8,
+     "readyMs": 401.0
+    },
+    {
+     "windowMsFromWait": 227.7,
+     "readyMs": 405.6
+    },
+    {
+     "windowMsFromWait": 205.5,
+     "readyMs": 412.3
+    },
+    {
+     "windowMsFromWait": 205.2,
+     "readyMs": 380.6
+    }
+   ],
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 92827648,
+       "workingSet": 76652544,
+       "privateWorkingSet": 27549696,
+       "processes": 1
+      },
+      {
+       "privateBytes": 95703040,
+       "workingSet": 76427264,
+       "privateWorkingSet": 27537408,
+       "processes": 1
+      },
+      {
+       "privateBytes": 93233152,
+       "workingSet": 76558336,
+       "privateWorkingSet": 27627520,
+       "processes": 1
+      },
+      {
+       "privateBytes": 95002624,
+       "workingSet": 76574720,
+       "privateWorkingSet": 27652096,
+       "processes": 1
+      },
+      {
+       "privateBytes": 95584256,
+       "workingSet": 76845056,
+       "privateWorkingSet": 27951104,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 90.6,
+      "workingSet": 73.0,
+      "privateWorkingSet": 26.3
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 102785024,
+       "workingSet": 84639744,
+       "privateWorkingSet": 36237312,
+       "processes": 1
+      },
+      {
+       "privateBytes": 102027264,
+       "workingSet": 83632128,
+       "privateWorkingSet": 35246080,
+       "processes": 1
+      },
+      {
+       "privateBytes": 104968192,
+       "workingSet": 85032960,
+       "privateWorkingSet": 36626432,
+       "processes": 1
+      },
+      {
+       "privateBytes": 104779776,
+       "workingSet": 85360640,
+       "privateWorkingSet": 36950016,
+       "processes": 1
+      },
+      {
+       "privateBytes": 104464384,
+       "workingSet": 84844544,
+       "privateWorkingSet": 36442112,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 99.6,
+      "workingSet": 80.9,
+      "privateWorkingSet": 34.8
+     }
+    }
+   },
+   "info": {
+    "stdout": [
+     "BENCH style name=Windows scheme=light",
+     "BENCH backend api=d3d11"
+    ],
+    "stderr": [
+     "qt.scenegraph.general: threaded render loop",
+     "qt.scenegraph.general: Creating QRhi with backend D3D11 for window 0x1f631155930 (wflags 0x1)",
+     "  Prefer software device: 0",
+     "qt.rhi.general: Adapter 0: 'NVIDIA GeForce GTX 1650' (vendor 0x10DE device 0x1F82 flags 0x0)",
+     "qt.rhi.general:   using this adapter"
+    ]
+   },
+   "median": {
+    "windowMsFromWait": 212.8,
+    "readyMs": 405.6
+   }
+  },
+  "QSG_RHI_BACKEND=opengl (RHI + 系统 OpenGL)": {
+   "startup": [
+    {
+     "windowMsFromWait": 383.6,
+     "readyMs": 504.0
+    },
+    {
+     "windowMsFromWait": 409.9,
+     "readyMs": 519.5
+    },
+    {
+     "windowMsFromWait": 431.2,
+     "readyMs": 541.8
+    },
+    {
+     "windowMsFromWait": 375.2,
+     "readyMs": 492.4
+    },
+    {
+     "windowMsFromWait": 389.4,
+     "readyMs": 498.3
+    }
+   ],
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 161705984,
+       "workingSet": 118878208,
+       "privateWorkingSet": 70201344,
+       "processes": 1
+      },
+      {
+       "privateBytes": 161488896,
+       "workingSet": 118681600,
+       "privateWorkingSet": 70213632,
+       "processes": 1
+      },
+      {
+       "privateBytes": 161456128,
+       "workingSet": 118972416,
+       "privateWorkingSet": 70295552,
+       "processes": 1
+      },
+      {
+       "privateBytes": 161775616,
+       "workingSet": 118943744,
+       "privateWorkingSet": 70279168,
+       "processes": 1
+      },
+      {
+       "privateBytes": 161615872,
+       "workingSet": 118472704,
+       "privateWorkingSet": 69804032,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 154.1,
+      "workingSet": 113.4,
+      "privateWorkingSet": 67.0
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 172318720,
+       "workingSet": 126812160,
+       "privateWorkingSet": 78848000,
+       "processes": 1
+      },
+      {
+       "privateBytes": 166584320,
+       "workingSet": 122355712,
+       "privateWorkingSet": 74395648,
+       "processes": 1
+      },
+      {
+       "privateBytes": 167849984,
+       "workingSet": 123052032,
+       "privateWorkingSet": 75071488,
+       "processes": 1
+      },
+      {
+       "privateBytes": 171450368,
+       "workingSet": 126586880,
+       "privateWorkingSet": 78643200,
+       "processes": 1
+      },
+      {
+       "privateBytes": 168202240,
+       "workingSet": 122912768,
+       "privateWorkingSet": 74960896,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 160.4,
+      "workingSet": 117.4,
+      "privateWorkingSet": 71.6
+     }
+    }
+   },
+   "info": {
+    "stdout": [
+     "BENCH style name=Windows scheme=light",
+     "BENCH backend api=opengl"
+    ],
+    "stderr": [
+     "qt.scenegraph.general: threaded render loop",
+     "qt.scenegraph.general: Creating QRhi with backend OpenGL for window 0x25c63126e10 (wflags 0x1)",
+     "  Prefer software device: 0",
+     "qt.rhi.general: setPipelineCacheData: The data is for a different QRhi version or backend (33950721, 50727937)"
+    ]
+   },
+   "median": {
+    "windowMsFromWait": 389.4,
+    "readyMs": 504.0
+   }
+  },
+  "QSG_RHI_BACKEND=d3d12 (RHI + Direct3D 12)": {
+   "startup": [
+    {
+     "windowMsFromWait": 193.9,
+     "readyMs": 546.3
+    },
+    {
+     "windowMsFromWait": 235.5,
+     "readyMs": 685.3
+    },
+    {
+     "windowMsFromWait": 204.5,
+     "readyMs": 547.5
+    },
+    {
+     "windowMsFromWait": 203.8,
+     "readyMs": 539.3
+    },
+    {
+     "windowMsFromWait": 200.7,
+     "readyMs": 533.3
+    }
+   ],
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 138846208,
+       "workingSet": 121671680,
+       "privateWorkingSet": 66973696,
+       "processes": 1
+      },
+      {
+       "privateBytes": 139636736,
+       "workingSet": 121376768,
+       "privateWorkingSet": 66834432,
+       "processes": 1
+      },
+      {
+       "privateBytes": 138842112,
+       "workingSet": 121384960,
+       "privateWorkingSet": 66904064,
+       "processes": 1
+      },
+      {
+       "privateBytes": 138174464,
+       "workingSet": 122265600,
+       "privateWorkingSet": 67567616,
+       "processes": 1
+      },
+      {
+       "privateBytes": 138563584,
+       "workingSet": 121470976,
+       "privateWorkingSet": 66985984,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 132.4,
+      "workingSet": 115.8,
+      "privateWorkingSet": 63.9
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 149954560,
+       "workingSet": 129101824,
+       "privateWorkingSet": 75091968,
+       "processes": 1
+      },
+      {
+       "privateBytes": 147869696,
+       "workingSet": 128995328,
+       "privateWorkingSet": 74981376,
+       "processes": 1
+      },
+      {
+       "privateBytes": 148729856,
+       "workingSet": 130056192,
+       "privateWorkingSet": 76046336,
+       "processes": 1
+      },
+      {
+       "privateBytes": 148230144,
+       "workingSet": 128966656,
+       "privateWorkingSet": 74960896,
+       "processes": 1
+      },
+      {
+       "privateBytes": 148541440,
+       "workingSet": 129032192,
+       "privateWorkingSet": 75034624,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 141.7,
+      "workingSet": 123.1,
+      "privateWorkingSet": 71.6
+     }
+    }
+   },
+   "info": {
+    "stdout": [
+     "BENCH style name=Windows scheme=light",
+     "BENCH backend api=d3d12"
+    ],
+    "stderr": [
+     "qt.scenegraph.general: threaded render loop",
+     "qt.scenegraph.general: Creating QRhi with backend D3D12 for window 0x238c4851150 (wflags 0x1)",
+     "  Prefer software device: 0",
+     "qt.rhi.general: Adapter 0: 'NVIDIA GeForce GTX 1650' (vendor 0x10DE device 0x1F82 flags 0x0)",
+     "qt.rhi.general:   using this adapter",
+     "qt.rhi.general: setPipelineCacheData: The data is for a different QRhi version or backend (84282369, 33950721)"
+    ]
+   },
+   "median": {
+    "windowMsFromWait": 203.8,
+    "readyMs": 546.3
+   }
+  },
+  "QT_QUICK_BACKEND=software (CPU 渲染)": {
+   "startup": [
+    {
+     "windowMsFromWait": 184.9,
+     "readyMs": 215.8
+    },
+    {
+     "windowMsFromWait": 194.0,
+     "readyMs": 223.1
+    },
+    {
+     "windowMsFromWait": 191.9,
+     "readyMs": 213.6
+    },
+    {
+     "windowMsFromWait": 190.6,
+     "readyMs": 216.6
+    },
+    {
+     "windowMsFromWait": 190.5,
+     "readyMs": 222.5
+    }
+   ],
+   "memory": {
+    "idle (settings)": {
+     "samples": [
+      {
+       "privateBytes": 35344384,
+       "workingSet": 55926784,
+       "privateWorkingSet": 17895424,
+       "processes": 1
+      },
+      {
+       "privateBytes": 35704832,
+       "workingSet": 56520704,
+       "privateWorkingSet": 18276352,
+       "processes": 1
+      },
+      {
+       "privateBytes": 35266560,
+       "workingSet": 55967744,
+       "privateWorkingSet": 17936384,
+       "processes": 1
+      },
+      {
+       "privateBytes": 35581952,
+       "workingSet": 56233984,
+       "privateWorkingSet": 18198528,
+       "processes": 1
+      },
+      {
+       "privateBytes": 35618816,
+       "workingSet": 56508416,
+       "privateWorkingSet": 18272256,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 33.9,
+      "workingSet": 53.6,
+      "privateWorkingSet": 17.4
+     }
+    },
+    "dashboard 10k rows": {
+     "samples": [
+      {
+       "privateBytes": 37801984,
+       "workingSet": 58023936,
+       "privateWorkingSet": 20393984,
+       "processes": 1
+      },
+      {
+       "privateBytes": 37466112,
+       "workingSet": 57958400,
+       "privateWorkingSet": 20336640,
+       "processes": 1
+      },
+      {
+       "privateBytes": 37908480,
+       "workingSet": 57888768,
+       "privateWorkingSet": 20246528,
+       "processes": 1
+      },
+      {
+       "privateBytes": 37453824,
+       "workingSet": 58085376,
+       "privateWorkingSet": 20447232,
+       "processes": 1
+      },
+      {
+       "privateBytes": 37531648,
+       "workingSet": 58089472,
+       "privateWorkingSet": 20451328,
+       "processes": 1
+      }
+     ],
+     "medianMiB": {
+      "privateBytes": 35.8,
+      "workingSet": 55.3,
+      "privateWorkingSet": 19.4
+     }
+    }
+   },
+   "info": {
+    "stdout": [
+     "BENCH style name=Windows scheme=light",
+     "BENCH backend api=software"
+    ],
+    "stderr": [
+     "qt.scenegraph.general: Loading backend software"
+    ]
+   },
+   "median": {
+    "windowMsFromWait": 190.6,
+    "readyMs": 216.6
+   }
+  }
+ }
+}

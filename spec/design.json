@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "client": { "width": 1280, "height": 800, "dpr": 1 },
+  "font": { "family": "Bench Sans", "files": ["assets/fonts/BenchSans-Regular.ttf", "assets/fonts/BenchSans-SemiBold.ttf"] },
+  "markers": {
+    "ready": { "rect": [1244, 20, 16, 16], "color": "#00E676" },
+    "update": { "rect": [1220, 20, 16, 16], "even": "#2979FF", "odd": "#FF9100" },
+    "hidden": "#1E293B",
+    "hidden_dark": "#020617"
+  },
+  "colorTolerance": 2,
+  "searchMargin": 32,
+  "cases": {
+    "dashboard-light": {
+      "page": "reference/dashboard.html",
+      "args": ["--screen", "dashboard", "--theme", "light"],
+      "query": "theme=light",
+      "elements": [
+        { "key": "topbar", "selector": "#topbar", "color": "#1E293B", "block": [0, 0, 1280, 56] },
+        { "key": "sidebar", "selector": "#sidebar", "color": "#E9EDF3", "block": [0, 56, 220, 744] },
+        { "key": "nav-active", "selector": "#nav-dashboard", "color": "#C7D7FE", "block": [12, 72, 196, 40] },
+        { "key": "marker-ready", "selector": "#marker-ready", "color": "#00E676", "block": [1244, 20, 16, 16] },
+        { "key": "marker-update", "selector": "#marker-update", "color": "#2979FF", "block": [1220, 20, 16, 16] },
+        { "key": "main-bg", "selector": "#main", "color": "#F5F7FA", "block": [220, 56, 1060, 744] },
+        { "key": "card-1", "selector": "#card-1", "color": "#DBEAFE", "block": [244, 80, 241, 96] },
+        { "key": "card-2", "selector": "#card-2", "color": "#DCFCE7", "block": [501, 80, 241, 96] },
+        { "key": "card-3", "selector": "#card-3", "color": "#FEF3C7", "block": [758, 80, 241, 96] },
+        { "key": "card-4", "selector": "#card-4", "color": "#FCE7F3", "block": [1015, 80, 241, 96] },
+        { "key": "table-head", "selector": "#table-head", "color": "#DDE3EC", "block": [244, 200, 1012, 40] },
+        { "key": "table-body", "selector": "#table-body", "color": "#FFFFFF", "block": [244, 240, 1012, 536], "scrollbarRight": true, "scrollContainer": true },
+        { "key": "row-selected", "selector": "#row-selected", "color": "#FDE68A", "block": [244, 304, 1012, 32], "scrollbarRight": true }
+      ]
+    },
+    "settings-light": {
+      "page": "reference/settings.html",
+      "args": ["--screen", "settings", "--theme", "light"],
+      "query": "theme=light",
+      "elements": [
+        { "key": "topbar", "selector": "#topbar", "color": "#1E293B", "block": [0, 0, 1280, 56] },
+        { "key": "sidebar", "selector": "#sidebar", "color": "#E9EDF3", "block": [0, 56, 220, 744] },
+        { "key": "nav-active", "selector": "#nav-settings", "color": "#C7D7FE", "block": [12, 116, 196, 40] },
+        { "key": "marker-ready", "selector": "#marker-ready", "color": "#00E676", "block": [1244, 20, 16, 16] },
+        { "key": "panel", "selector": "#panel", "color": "#FFFFFF", "block": [244, 80, 640, 526] },
+        { "key": "input-name", "selector": "#name", "color": "#F1F5F9", "block": [269, 179, 590, 34], "inset": 1 },
+        { "key": "input-email", "selector": "#email", "color": "#FEF2F2", "block": [269, 261, 590, 34], "inset": 1 },
+        { "key": "email-hint", "selector": "#email-hint", "color": "#FEE2E2", "block": [268, 302, 592, 28] },
+        { "key": "select", "selector": "#lang", "color": "#EEF2FF", "block": [269, 377, 278, 34], "inset": 1 },
+        { "key": "switch", "selector": "#auto-update", "color": "#16A34A", "block": [816, 432, 44, 24], "round": true },
+        { "key": "knob", "selector": "#knob", "color": "#FAFAF9", "block": [840, 436, 16, 16], "round": true },
+        { "key": "slider-rest", "selector": "#slider-track", "color": "#E2E8F0", "block": [573, 514, 287, 6], "round": true, "partial": true, "note": "滑块右侧露出的轨道" },
+        { "key": "slider-fill", "selector": "#slider-fill", "color": "#7C3AED", "block": [268, 514, 287, 6], "round": true, "partial": true, "note": "滑块左侧露出的已填充部分" },
+        { "key": "slider-thumb", "selector": "#slider-thumb", "color": "#5B21B6", "block": [555, 508, 18, 18], "round": true },
+        { "key": "btn-primary", "selector": "#save", "color": "#2563EB", "block": [268, 546, 96, 36] },
+        { "key": "btn-secondary", "selector": "#cancel", "color": "#E5E7EB", "block": [376, 546, 96, 36] }
+      ]
+    },
+    "settings-dark": {
+      "page": "reference/settings.html",
+      "args": ["--screen", "settings", "--theme", "dark"],
+      "query": "theme=dark",
+      "elements": [
+        { "key": "topbar", "selector": "#topbar", "color": "#020617", "block": [0, 0, 1280, 56] },
+        { "key": "sidebar", "selector": "#sidebar", "color": "#111827", "block": [0, 56, 220, 744] },
+        { "key": "nav-active", "selector": "#nav-settings", "color": "#1E3A8A", "block": [12, 116, 196, 40] },
+        { "key": "marker-ready", "selector": "#marker-ready", "color": "#00E676", "block": [1244, 20, 16, 16] },
+        { "key": "panel", "selector": "#panel", "color": "#1E293B", "block": [244, 80, 640, 526] },
+        { "key": "input-name", "selector": "#name", "color": "#0F172A", "block": [269, 179, 590, 34], "inset": 1 },
+        { "key": "input-email", "selector": "#email", "color": "#2A1215", "block": [269, 261, 590, 34], "inset": 1 },
+        { "key": "email-hint", "selector": "#email-hint", "color": "#450A0A", "block": [268, 302, 592, 28] },
+        { "key": "select", "selector": "#lang", "color": "#1E1B4B", "block": [269, 377, 278, 34], "inset": 1 },
+        { "key": "switch", "selector": "#auto-update", "color": "#22C55E", "block": [816, 432, 44, 24], "round": true },
+        { "key": "knob", "selector": "#knob", "color": "#F8FAFC", "block": [840, 436, 16, 16], "round": true },
+        { "key": "slider-rest", "selector": "#slider-track", "color": "#334155", "block": [573, 514, 287, 6], "round": true, "partial": true, "note": "滑块右侧露出的轨道" },
+        { "key": "slider-fill", "selector": "#slider-fill", "color": "#A78BFA", "block": [268, 514, 287, 6], "round": true, "partial": true, "note": "滑块左侧露出的已填充部分" },
+        { "key": "slider-thumb", "selector": "#slider-thumb", "color": "#8B5CF6", "block": [555, 508, 18, 18], "round": true },
+        { "key": "btn-primary", "selector": "#save", "color": "#3B82F6", "block": [268, 546, 96, 36] },
+        { "key": "btn-secondary", "selector": "#cancel", "color": "#374151", "block": [376, 546, 96, 36] }
+      ]
+    },
+    "log-light": {
+      "page": "reference/log.html",
+      "args": ["--screen", "log", "--log-preload", "40", "--log-interval", "0"],
+      "query": "logPreload=40&logInterval=0",
+      "elements": [
+        { "key": "topbar", "selector": "#topbar", "color": "#1E293B", "block": [0, 0, 1280, 56] },
+        { "key": "sidebar", "selector": "#sidebar", "color": "#E9EDF3", "block": [0, 56, 220, 744] },
+        { "key": "nav-active", "selector": "#nav-log", "color": "#C7D7FE", "block": [12, 160, 196, 40] },
+        { "key": "marker-ready", "selector": "#marker-ready", "color": "#00E676", "block": [1244, 20, 16, 16] },
+        { "key": "log-head", "selector": "#log-head", "color": "#172033", "block": [244, 80, 1012, 36] },
+        { "key": "log-body", "selector": "#log-body", "color": "#0F172A", "block": [244, 116, 1012, 660], "scrollbarRight": true, "scrollContainer": true }
+      ]
+    }
+  }
+}

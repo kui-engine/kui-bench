@@ -1,0 +1,46 @@
+[
+  {
+    "time": "2026-12-23T14:34:06+0000",
+    "cpuPercent": 10.7,
+    "virtualBoxCpuPercentOfOneCore": 105.5,
+    "availableMemoryMiB": 5574,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "note": "slint unfocused memory,memory-virtual 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T14:35:13+0000",
+    "cpuPercent": 15.6,
+    "virtualBoxCpuPercentOfOneCore": 103.6,
+    "availableMemoryMiB": 5631,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "note": "slint unfocused memory,memory-virtual 开测前",
+    "strayBenchProcesses": []
+  }
+]

@@ -1,0 +1,12 @@
+
+===== 2026-12-24T01:58:34 measure kui --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup,update,scroll,fidelity --ime-mode natural
+[kui] startup: {"windowMs": 694.3518, "firstFrameMs": null, "readyLineMs": 870.7769, "appMainToReadyMs": 857.3764, "launchToMainMs": 13.3355, "appInitMs": 1.4262, "appWindowCreateMs": 805.6783, "appLoadPageMs": 45.6153, "appBuildContentMs": 6.2639, "appReadyIpcMs": null}
+[kui] startup: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[kui] startup: {"windowMs": 687.2019, "firstFrameMs": null, "readyLineMs": 859.2136, "appMainToReadyMs": 846.8771, "launchToMainMs": 12.6313, "appInitMs": 1.4388, "appWindowCreateMs": 783.2159, "appLoadPageMs": 54.1157, "appBuildContentMs": 6.2506, "appReadyIpcMs": null}
+[kui] startup: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[kui] startup: {"windowMs": 690.9513, "firstFrameMs": null, "readyLineMs": 845.4806, "appMainToReadyMs": 830.0002, "launchToMainMs": 15.004, "appInitMs": 1.408, "appWindowCreateMs": 777.8555, "appLoadPageMs": 49.1668, "appBuildContentMs": 6.1362, "appReadyIpcMs": null}
+[kui] startup: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[kui] startup: {"windowMs": 679.1904, "firstFrameMs": null, "readyLineMs": 848.557, "appMainToReadyMs": 835.8333, "launchToMainMs": 13.3433, "appInitMs": 1.4299, "appWindowCreateMs": 785.9341, "appLoadPageMs": 45.0858, "appBuildContentMs": 6.0592, "appReadyIpcMs": null}
+[kui] startup: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[kui] startup: {"windowMs": 679.9352, "firstFrameMs": null, "readyLineMs": 849.7347, "appMainToReadyMs": 836.7431, "launchToMainMs": 13.0462, "appInitMs": 1.4266, "appWindowCreateMs": 783.7899, "appLoadPageMs": 50.728, "appBuildContentMs": 5.9413, "appReadyIpcMs": null}
+[kui] startup: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测

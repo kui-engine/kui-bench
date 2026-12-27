@@ -1,0 +1,149 @@
+{
+  "framework": {
+    "key": "slint",
+    "name": "Slint",
+    "version": "1.19.1",
+    "packages": []
+  },
+  "metric": "startup",
+  "date": "2026-12-23",
+  "durationSeconds": 9.5,
+  "bench": {
+    "commit": "2e09eee4037dfd0ae5529a7ebb27c76c00e849bc",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T07:04:18+0800",
+    "cpuPercent": 20.1,
+    "availableMemoryMiB": 7256,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 2.1
+  },
+  "result": {
+    "method": "每轮新起进程（文件缓存是热的：没有管理员权限，清不掉系统缓存；第 1 轮单独看）。启动前记 QPC；外部每轮询一次找进程树里标题为 Bench 的可见窗口（windowMs），再截客户区里首帧标记的中心 4×4 像素，变成就绪色 #00E676 的时刻是 firstFrameMs。readyLineMs 是收到程序 stdout「BENCH ready」的时刻（只作参考，不代表上屏）。",
+    "desktopDisplayed": false,
+    "primary": "readyLineMs",
+    "rounds": 5,
+    "samples": [
+      {
+        "round": 0,
+        "windowMs": 834.3149,
+        "readyLineMs": 267.6131,
+        "appMainToReadyMs": 196.8337,
+        "launchToMainMs": 61.9947,
+        "appInitMs": 190.7799,
+        "appWindowCreateMs": 0.0276,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 6.0262,
+        "exitCode": 0
+      },
+      {
+        "round": 1,
+        "windowMs": 795.0823,
+        "readyLineMs": 236.0479,
+        "appMainToReadyMs": 177.8521,
+        "launchToMainMs": 58.1516,
+        "appInitMs": 171.4106,
+        "appWindowCreateMs": 0.038,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 6.4035,
+        "exitCode": 0
+      },
+      {
+        "round": 2,
+        "windowMs": 782.8725,
+        "readyLineMs": 230.7481,
+        "appMainToReadyMs": 171.1507,
+        "launchToMainMs": 59.5437,
+        "appInitMs": 165.0139,
+        "appWindowCreateMs": 0.0288,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 6.108,
+        "exitCode": 0
+      },
+      {
+        "round": 3,
+        "windowMs": 807.8937,
+        "readyLineMs": 235.64,
+        "appMainToReadyMs": 174.7624,
+        "launchToMainMs": 57.733,
+        "appInitMs": 165.8548,
+        "appWindowCreateMs": 0.0287,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 8.8789,
+        "exitCode": 0
+      },
+      {
+        "round": 4,
+        "windowMs": 802.3301,
+        "readyLineMs": 231.2831,
+        "appMainToReadyMs": 171.2411,
+        "launchToMainMs": 59.9709,
+        "appInitMs": 165.0605,
+        "appWindowCreateMs": 0.0329,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 6.1477,
+        "exitCode": 0
+      }
+    ],
+    "median": {
+      "windowMs": 802.3301,
+      "firstFrameMs": null,
+      "readyLineMs": 235.64,
+      "appMainToReadyMs": 174.7624,
+      "launchToMainMs": 59.5437,
+      "appInitMs": 165.8548,
+      "appWindowCreateMs": 0.0288,
+      "appLoadPageMs": 0.0,
+      "appBuildContentMs": 6.1477,
+      "appReadyIpcMs": null
+    },
+    "medianExcludingFirst": {
+      "windowMs": 798.7062000000001,
+      "firstFrameMs": null,
+      "readyLineMs": 233.46155
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T07:04:29+0800",
+    "cpuPercent": 17.9,
+    "availableMemoryMiB": 7249,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": "桌面画面不在合成，等待超时"
+    },
+    {
+      "note": "--no-desktop-ok：桌面不在合成，只有程序内各段"
+    }
+  ]
+}

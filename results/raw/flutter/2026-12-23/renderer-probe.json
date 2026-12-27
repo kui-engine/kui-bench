@@ -1,0 +1,98 @@
+{
+ "method": "Flutter 渲染路径与进程探测（附加，不进主测量）：同一个 bench.exe（主实现，Release）。\n记下 ① 进程树（有几个进程、各是什么）② 进程里实际加载的图形相关模块 ③ 启动时引擎写到 stderr 的渲染后端那一行\n（「Using the Impeller rendering backend (…)」）④ 线程数 ⑤ 尝试用引擎开关把 Impeller 关掉是否有效（FLUTTER_ENGINE_SWITCH_n 环境变量，\nRelease 构建会不会听）。\n结果写 results/raw/flutter/<日期>/renderer-probe.json。不依赖屏幕合成。\n用法：python harness/flutter_renderer_probe.py --date 2026-12-23",
+ "cases": {
+  "默认": {
+   "env": {},
+   "processes": [
+    {
+     "pid": 19796,
+     "name": "bench.exe"
+    }
+   ],
+   "modulesTotal": 90,
+   "graphicsModules": [
+    "d3d11.dll",
+    "d3dcompiler_47.dll",
+    "dcomp.dll",
+    "directmanipulation.dll",
+    "dwrite.dll",
+    "dxgi.dll",
+    "nvwgf2umx.dll",
+    "opengl32.dll",
+    "uiautomationcore.dll"
+   ],
+   "threads": 61,
+   "memory": {
+    "privateBytes": 156950528,
+    "workingSet": 97079296,
+    "privateWorkingSet": 59174912,
+    "processes": 1
+   },
+   "stderr": "[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_gl_impeller.cc(127)] Using the Impeller rendering backend (OpenGLESSDF)."
+  },
+  "FLUTTER_ENGINE_SWITCH_1=enable-impeller=false": {
+   "env": {
+    "FLUTTER_ENGINE_SWITCHES": "1",
+    "FLUTTER_ENGINE_SWITCH_1": "enable-impeller=false"
+   },
+   "processes": [
+    {
+     "pid": 16088,
+     "name": "bench.exe"
+    }
+   ],
+   "modulesTotal": 90,
+   "graphicsModules": [
+    "d3d11.dll",
+    "d3dcompiler_47.dll",
+    "dcomp.dll",
+    "directmanipulation.dll",
+    "dwrite.dll",
+    "dxgi.dll",
+    "nvwgf2umx.dll",
+    "opengl32.dll",
+    "uiautomationcore.dll"
+   ],
+   "threads": 61,
+   "memory": {
+    "privateBytes": 155426816,
+    "workingSet": 96149504,
+    "privateWorkingSet": 58253312,
+    "processes": 1
+   },
+   "stderr": "[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_gl_impeller.cc(127)] Using the Impeller rendering backend (OpenGLESSDF)."
+  },
+  "FLUTTER_ENGINE_SWITCH_1=enable-software-rendering=true": {
+   "env": {
+    "FLUTTER_ENGINE_SWITCHES": "1",
+    "FLUTTER_ENGINE_SWITCH_1": "enable-software-rendering=true"
+   },
+   "processes": [
+    {
+     "pid": 6224,
+     "name": "bench.exe"
+    }
+   ],
+   "modulesTotal": 90,
+   "graphicsModules": [
+    "d3d11.dll",
+    "d3dcompiler_47.dll",
+    "dcomp.dll",
+    "directmanipulation.dll",
+    "dwrite.dll",
+    "dxgi.dll",
+    "nvwgf2umx.dll",
+    "opengl32.dll",
+    "uiautomationcore.dll"
+   ],
+   "threads": 61,
+   "memory": {
+    "privateBytes": 153440256,
+    "workingSet": 95502336,
+    "privateWorkingSet": 57597952,
+    "processes": 1
+   },
+   "stderr": "[IMPORTANT:flutter/shell/platform/embedder/embedder_surface_gl_impeller.cc(127)] Using the Impeller rendering backend (OpenGLESSDF)."
+  }
+ }
+}

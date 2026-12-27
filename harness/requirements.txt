@@ -1,0 +1,9 @@
+# Python 3.11+（本轮在 3.13.3 上跑）。版本是本轮实测用的版本，新版一般也能用。
+psutil==7.2.2
+numpy==2.3.2
+scipy==1.17.1
+mss==10.2.0
+pillow==12.3.0
+playwright==1.58.0      # 只用它驱动本机已装的 Chrome，不需要 playwright install
+fonttools==4.63.0       # 只有重做字体子集（tools/build_fonts.py）时需要
+websocket-client==1.9.0 # 只有 KUI 的后备取图（harness/cdp.py）时需要

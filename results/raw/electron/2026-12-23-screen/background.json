@@ -1,0 +1,46 @@
+[
+  {
+    "time": "2026-12-23T13:38:02+0000",
+    "cpuPercent": 8.8,
+    "virtualBoxCpuPercentOfOneCore": 104.6,
+    "availableMemoryMiB": 7250,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "note": "electron natural startup,update,scroll,fidelity 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T13:46:08+0000",
+    "cpuPercent": 9.0,
+    "virtualBoxCpuPercentOfOneCore": 104.2,
+    "availableMemoryMiB": 7217,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "note": "electron focused memory,memory-virtual 开测前",
+    "strayBenchProcesses": []
+  }
+]

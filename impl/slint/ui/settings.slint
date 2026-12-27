@@ -1,0 +1,187 @@
+// ② 设置表单（spec/SPEC.md §3.3）。控件有两套皮肤，由 design-skin 选：
+//   false（主实现）：官方 std-widgets 的 LineEdit / ComboBox / Switch / Slider / Button，位置按设计稿，外观是 fluent 风格（深浅色整体跟随 Theme.dark），
+//                   std-widgets 不能逐项改色 / 改圆角，所以色块与设计稿不同（SPEC §7.5）；
+//   true（对照）：用 Rectangle / TextInput / TouchArea / PopupWindow 等基本元素按设计稿画控件（Slint 文档里「自定义控件」的写法）。
+import { LineEdit, ComboBox, Switch, Slider, Button } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+
+component Label inherits Text {
+    height: 20px;
+    font-family: Theme.font; font-size: 13px; font-weight: 600; color: Theme.label-fg;
+    vertical-alignment: center;
+}
+
+// ---- 设计皮肤的控件（只在 design-skin = true 时实例化） ----
+component DInput inherits Rectangle {
+    in-out property <string> text;
+    in property <bool> invalid: false;
+    callback edited(string);
+    height: 36px;
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: root.invalid ? Theme.invalid-border : Theme.input-border;
+    background: root.invalid ? Theme.invalid-bg : Theme.input-bg;
+    TextInput {
+        x: 12px; y: 0px; width: parent.width - 24px; height: parent.height;
+        text <=> root.text;
+        font-family: Theme.font; font-size: 14px; color: Theme.input-fg;
+        vertical-alignment: center;
+        edited => { root.edited(self.text); }
+    }
+}
+
+component DSelect inherits Rectangle {
+    in property <[string]> model;
+    in-out property <int> current-index: 0;
+    width: 280px; height: 36px;
+    border-radius: 8px; border-width: 1px;
+    border-color: Theme.select-border; background: Theme.select-bg;
+    Text {
+        x: 12px; y: 0px; height: parent.height; width: parent.width - 44px;
+        text: root.model[root.current-index];
+        font-family: Theme.font; font-size: 14px; color: Theme.select-fg;
+        vertical-alignment: center;
+    }
+    Text {
+        x: parent.width - 12px - self.width; y: 0px; height: parent.height;
+        text: "▼"; font-family: Theme.font; font-size: 12px; color: Theme.select-fg;
+        vertical-alignment: center;
+    }
+    TouchArea { clicked => { popup.show(); } }
+    popup := PopupWindow {
+        x: 0px; y: parent.height; width: root.width;
+        Rectangle {
+            background: Theme.select-bg; border-width: 1px; border-color: Theme.select-border; border-radius: 8px;
+            VerticalLayout {
+                for item[i] in root.model : Rectangle {
+                    height: 36px;
+                    background: ta.has-hover ? Theme.nav-active-bg : transparent;
+                    Text { x: 12px; text: item; font-family: Theme.font; font-size: 14px; color: Theme.select-fg; vertical-alignment: center; }
+                    ta := TouchArea { clicked => { root.current-index = i; } }
+                }
+            }
+        }
+    }
+}
+
+component DSwitch inherits Rectangle {
+    in-out property <bool> checked: true;
+    width: 44px; height: 24px; border-radius: 12px;
+    background: root.checked ? Theme.switch-on : Theme.switch-off;
+    Rectangle {
+        x: root.checked ? 24px : 4px; y: 4px; width: 16px; height: 16px; border-radius: 8px;
+        background: Theme.knob;
+    }
+    TouchArea { clicked => { root.checked = !root.checked; } }
+}
+
+component DSlider inherits Rectangle {
+    in-out property <float> value: 50;   // 0..100
+    width: 592px; height: 18px;
+    // 轨道 / 已填充 / 拇指：拇指位置 = round(592 × v / 100) − 9
+    Rectangle { x: 0px; y: 6px; width: parent.width; height: 6px; border-radius: 3px; background: Theme.slider-track; }
+    Rectangle { x: 0px; y: 6px; width: round(592 * root.value / 100) * 1px; height: 6px; border-radius: 3px; background: Theme.slider-fill; }
+    Rectangle { x: round(592 * root.value / 100) * 1px - 9px; y: 0px; width: 18px; height: 18px; border-radius: 9px; background: Theme.slider-thumb; }
+    TouchArea {
+        pointer-event(e) => {
+            if (e.kind == PointerEventKind.down) { root.value = max(0, min(100, round(self.mouse-x / 592px * 100))); }
+        }
+        moved => {
+            if (self.pressed) { root.value = max(0, min(100, round(self.mouse-x / 592px * 100))); }
+        }
+    }
+}
+
+component DButton inherits Rectangle {
+    in property <string> text;
+    in property <bool> primary: false;
+    callback clicked();
+    width: 96px; height: 36px; border-radius: 8px;
+    background: root.primary ? Theme.primary-bg : Theme.secondary-bg;
+    Text {
+        text: root.text; width: parent.width; height: parent.height;
+        font-family: Theme.font; font-size: 14px; font-weight: 600;
+        color: root.primary ? Theme.primary-fg : Theme.secondary-fg;
+        horizontal-alignment: center; vertical-alignment: center;
+    }
+    TouchArea { clicked => { root.clicked(); } }
+}
+
+export component Settings inherits Rectangle {
+    in property <bool> design-skin: false;
+    in-out property <string> name: "Ada Lovelace";
+    in-out property <string> email: "ada@example";
+    in-out property <bool> email-valid: false;
+    in-out property <int> lang-index: 0;
+    in-out property <bool> auto-update: true;
+    in-out property <float> interval: 50;
+    callback validate-email(string) -> bool;
+    callback save();
+    callback cancel();
+
+    // 面板 [244, 80, 640, 526]：内边距 24、圆角 12
+    Rectangle {
+        x: 244px; y: 80px; width: 640px; height: 526px;
+        border-radius: 12px;
+        background: Theme.panel-bg;
+    }
+    Text {
+        x: 268px; y: 104px; width: 592px; height: 28px;
+        text: "偏好设置";
+        font-family: Theme.font; font-size: 20px; font-weight: 600; color: Theme.title-fg;
+        vertical-alignment: center;
+    }
+    Label { x: 268px; y: 152px; width: 592px; text: "显示名称"; }
+    Label { x: 268px; y: 234px; width: 592px; text: "邮箱"; }
+    Label { x: 268px; y: 350px; width: 592px; text: "界面语言"; }
+    Text {
+        x: 268px; y: 432px; width: 400px; height: 24px;
+        text: "自动更新";
+        font-family: Theme.font; font-size: 14px; color: Theme.title-fg;
+        vertical-alignment: center;
+    }
+    Label { x: 268px; y: 476px; width: 300px; text: "刷新间隔"; }
+    Text {
+        x: 560px; y: 476px; width: 300px; height: 20px;
+        text: "\{round(root.interval)} 秒";
+        font-family: Theme.font; font-size: 13px; color: Theme.muted-fg;
+        horizontal-alignment: right; vertical-alignment: center;
+    }
+    // 邮箱不合格时的提示 [268, 302, 592, 28]
+    if !root.email-valid : Rectangle {
+        x: 268px; y: 302px; width: 592px; height: 28px; border-radius: 6px;
+        background: Theme.hint-bg;
+        Text {
+            x: 10px; y: 0px; width: parent.width - 20px; height: parent.height;
+            text: "请输入有效的邮箱地址";
+            font-family: Theme.font; font-size: 12px; color: Theme.hint-fg;
+            vertical-alignment: center;
+        }
+    }
+
+    if !root.design-skin : Rectangle {
+        // 官方 std-widgets（fluent）。位置与宽度按设计稿给；高度、圆角、颜色由样式决定，不强改（尺寸能设的设）
+        LineEdit { x: 268px; y: 178px; width: 592px; height: 36px; text <=> root.name; font-size: 14px; }
+        LineEdit {
+            x: 268px; y: 260px; width: 592px; height: 36px; text <=> root.email; font-size: 14px;
+            edited(t) => { root.email-valid = root.validate-email(t); }
+        }
+        ComboBox { x: 268px; y: 376px; width: 280px; height: 36px; model: ["简体中文", "English"]; current-index <=> root.lang-index; }
+        Switch { x: 860px - self.width; y: 432px; checked <=> root.auto-update; }
+        Slider { x: 268px; y: 508px; width: 592px; height: 18px; minimum: 0; maximum: 100; value <=> root.interval; }
+        Button { x: 268px; y: 546px; width: 96px; height: 36px; text: "保存"; primary: true; clicked => { root.save(); } }
+        Button { x: 376px; y: 546px; width: 96px; height: 36px; text: "取消"; clicked => { root.cancel(); } }
+    }
+    if root.design-skin : Rectangle {
+        DInput { x: 268px; y: 178px; width: 592px; text <=> root.name; }
+        DInput {
+            x: 268px; y: 260px; width: 592px; text <=> root.email; invalid: !root.email-valid;
+            edited(t) => { root.email-valid = root.validate-email(t); }
+        }
+        DSelect { x: 268px; y: 376px; model: ["简体中文", "English"]; current-index <=> root.lang-index; }
+        DSwitch { x: 816px; y: 432px; checked <=> root.auto-update; }
+        DSlider { x: 268px; y: 508px; value <=> root.interval; }
+        DButton { x: 268px; y: 546px; text: "保存"; primary: true; clicked => { root.save(); } }
+        DButton { x: 376px; y: 546px; text: "取消"; clicked => { root.cancel(); } }
+    }
+}

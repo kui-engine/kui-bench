@@ -1,0 +1,50 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- 全局：字体、侧栏导航项、表格 / 日志用的「去掉选中与悬停外观」的 ListBox 样式 -->
+    <Style Selector="Window">
+        <Setter Property="FontFamily" Value="{StaticResource BenchFont}" />
+    </Style>
+
+    <!-- 侧栏导航项 [12, 72 + 44k, 196, 40]：高 40、下间距 4、左内边距 16、圆角 8、14px -->
+    <Style Selector="Border.nav">
+        <Setter Property="Height" Value="40" />
+        <Setter Property="Margin" Value="0,0,0,4" />
+        <Setter Property="Padding" Value="16,0,0,0" />
+        <Setter Property="CornerRadius" Value="8" />
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
+    <Style Selector="Border.nav > TextBlock">
+        <Setter Property="FontSize" Value="14" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="Foreground" Value="{DynamicResource BenchNavFg}" />
+    </Style>
+    <Style Selector="Border.nav.active">
+        <Setter Property="Background" Value="{DynamicResource BenchNavActiveBg}" />
+    </Style>
+    <Style Selector="Border.nav.active > TextBlock">
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="Foreground" Value="{DynamicResource BenchNavActiveFg}" />
+    </Style>
+
+    <!-- ListBox：保留官方的虚拟化（VirtualizingStackPanel），但去掉选中 / 悬停 / 内边距外观——
+         把 ListBoxItem 的模板换成只剩一个 ContentPresenter，行的样子由行模板自己决定（官方允许的深度改模板） -->
+    <Style Selector="ListBox.plain">
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Background" Value="Transparent" />
+    </Style>
+    <Style Selector="ListBox.plain ListBoxItem">
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="MinHeight" Value="0" />
+        <Setter Property="Margin" Value="0" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <ContentPresenter Name="PART_ContentPresenter"
+                                  Content="{TemplateBinding Content}"
+                                  ContentTemplate="{TemplateBinding ContentTemplate}"
+                                  HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" />
+            </ControlTemplate>
+        </Setter>
+    </Style>
+</Styles>

@@ -1,0 +1,19 @@
+
+===== 2026-12-24T02:24:32 measure kui --rounds 5 --desktop-wait 40 --date 2026-12-24-console-cpu --metrics startup,update,scroll,fidelity --ime-mode natural
+[kui] startup: {"windowMs": 48.0527, "firstFrameMs": 234.1541, "readyLineMs": 203.5751, "appMainToReadyMs": 190.0188, "launchToMainMs": 13.4835, "appInitMs": 1.3722, "appWindowCreateMs": 138.2138, "appLoadPageMs": 45.9959, "appBuildContentMs": 4.7662, "appReadyIpcMs": null}
+
+===== 2026-12-24T11:32:06 measure kui --rounds 5 --desktop-wait 40 --date 2026-12-24-console-cpu --metrics update,scroll,fidelity --ime-mode natural
+[kui] update: {"sendToVisibleMs": 32.75515, "sendToRecvMs": 0.045200000000000004, "recvToStartMs": 0.0628, "updateWorkMs": 0.0907, "doneToVisibleMs": 32.3281, "sendToDoneMs": 0.20355}
+[kui] scroll: {"changedFrames": 34, "samplePeriodMs": 16.67, "p50": 16.7455, "p95": 33.80848, "p99": 34.353364, "max": 34.6595, "over25ms": 6, "over50ms": 0, "activeMs": 649.5795}
+[kui] fidelity: null
+
+===== 2026-12-24T11:38:46 measure kui --rounds 5 --desktop-wait 40 --date 2026-12-24-console-cpu --metrics update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[kui] update-full: {"sendToVisibleMs": 216.5772, "sendToRecvMs": 0.04335, "recvToStartMs": 0.0624, "updateWorkMs": 1.0928499999999999, "doneToVisibleMs": 215.36450000000002, "sendToDoneMs": 1.2028}
+[kui] table10k: null
+[kui] update-plain10k: {"sendToVisibleMs": 1299.93865, "sendToRecvMs": 0.0466, "recvToStartMs": 0.074, "updateWorkMs": 10.3665, "doneToVisibleMs": 1288.78475, "sendToDoneMs": 10.55115}
+[kui] scroll-plain10k: {"changedFrames": 9, "samplePeriodMs": 16.669, "p50": 124.75425000000001, "p95": 150.96760999999998, "p99": 151.468642, "max": 151.5939, "over25ms": 8, "over50ms": 8, "activeMs": 1034.1048}
+[kui] fidelity-plain10k: null
+[kui] fidelity-skin: "没有设置屏皮肤对照组"
+[kui] update-virtual: "没有手写窗口化对照组"
+[kui] scroll-virtual: "没有手写窗口化对照组"
+[kui] update-eval: "没有更新路径对照组"

@@ -1,0 +1,134 @@
+[
+  {
+    "time": "2026-12-23T11:25:04+0000",
+    "cpuPercent": 9.8,
+    "virtualBoxCpuPercentOfOneCore": 113.0,
+    "availableMemoryMiB": 6415,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      11,
+      1
+    ],
+    "note": "kui 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T12:37:33+0000",
+    "cpuPercent": 8.5,
+    "virtualBoxCpuPercentOfOneCore": 103.6,
+    "availableMemoryMiB": 7267,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "note": "kui 截屏类测完、内存开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T13:02:19+0000",
+    "cpuPercent": 9.2,
+    "virtualBoxCpuPercentOfOneCore": 103.0,
+    "availableMemoryMiB": 7223,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "note": "kui focused memory,memory-virtual 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T13:16:57+0000",
+    "cpuPercent": 8.4,
+    "virtualBoxCpuPercentOfOneCore": 102.4,
+    "availableMemoryMiB": 7153,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "note": "kui focused memory,memory-virtual 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T13:30:05+0000",
+    "cpuPercent": 8.5,
+    "virtualBoxCpuPercentOfOneCore": 105.8,
+    "availableMemoryMiB": 7156,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "note": "kui focused memory 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T13:36:00+0000",
+    "cpuPercent": 10.2,
+    "virtualBoxCpuPercentOfOneCore": 103.3,
+    "availableMemoryMiB": 7271,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ],
+    "note": "kui focused memory 开测前",
+    "strayBenchProcesses": []
+  }
+]

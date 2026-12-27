@@ -1,0 +1,24 @@
+[
+  {
+    "time": "2026-12-23T12:53:31+0000",
+    "cpuPercent": 10.0,
+    "virtualBoxCpuPercentOfOneCore": 102.7,
+    "availableMemoryMiB": 7365,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "note": "kui unfocused memory,memory-virtual 开测前",
+    "strayBenchProcesses": []
+  }
+]

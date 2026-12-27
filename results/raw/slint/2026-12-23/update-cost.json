@@ -1,0 +1,182 @@
+{
+  "framework": {
+    "key": "slint",
+    "name": "Slint",
+    "version": "1.19.1",
+    "packages": []
+  },
+  "metric": "update-cost",
+  "date": "2026-12-23",
+  "durationSeconds": 239.7,
+  "bench": {
+    "commit": "2e09eee4037dfd0ae5529a7ebb27c76c00e849bc",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T06:54:43+0800",
+    "cpuPercent": 19.8,
+    "availableMemoryMiB": 7251,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "就绪后等 6 s（让首帧与空闲稳定），记进程树 CPU 时间；发一次 update（改前 1000 行的数值格），等程序打出 done 行再等 8 s（让随后的样式 / 排版 / 绘制帧跑完），再记 CPU 时间，差值 = 这次更新的整帧 CPU 代价（秒，含改 DOM 与之后的帧；多线程时可能大于墙钟时间）。",
+    "rounds": 5,
+    "cases": {
+      "ListView 1 万行（主实现）": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "frameCpuSeconds": 0.0312,
+            "updateWorkMs": 0.2303
+          },
+          {
+            "round": 1,
+            "frameCpuSeconds": 0.0,
+            "updateWorkMs": 0.2854
+          },
+          {
+            "round": 2,
+            "frameCpuSeconds": 0.0,
+            "updateWorkMs": 0.2705
+          },
+          {
+            "round": 3,
+            "frameCpuSeconds": 0.0,
+            "updateWorkMs": 0.3694
+          },
+          {
+            "round": 4,
+            "frameCpuSeconds": 0.0,
+            "updateWorkMs": 0.3038
+          }
+        ],
+        "median": {
+          "frameCpuSeconds": 0.0,
+          "updateWorkMs": 0.2854
+        }
+      },
+      "整表 for 1000 行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "1000",
+          "--table-mode",
+          "full"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "frameCpuSeconds": 0.0312,
+            "updateWorkMs": 1.6706
+          },
+          {
+            "round": 1,
+            "frameCpuSeconds": 0.0156,
+            "updateWorkMs": 1.273
+          },
+          {
+            "round": 2,
+            "frameCpuSeconds": 0.0312,
+            "updateWorkMs": 1.5381
+          },
+          {
+            "round": 3,
+            "frameCpuSeconds": 0.0469,
+            "updateWorkMs": 2.3834
+          },
+          {
+            "round": 4,
+            "frameCpuSeconds": 0.0312,
+            "updateWorkMs": 1.2831
+          }
+        ],
+        "median": {
+          "frameCpuSeconds": 0.0312,
+          "updateWorkMs": 1.5381
+        }
+      },
+      "整表 for 1 万行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000",
+          "--table-mode",
+          "full"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "frameCpuSeconds": 0.0469,
+            "updateWorkMs": 1.4182
+          },
+          {
+            "round": 1,
+            "frameCpuSeconds": 0.0469,
+            "updateWorkMs": 1.3059
+          },
+          {
+            "round": 2,
+            "frameCpuSeconds": 0.0469,
+            "updateWorkMs": 1.3942
+          },
+          {
+            "round": 3,
+            "frameCpuSeconds": 0.0312,
+            "updateWorkMs": 1.2164
+          },
+          {
+            "round": 4,
+            "frameCpuSeconds": 0.0469,
+            "updateWorkMs": 1.5616
+          }
+        ],
+        "median": {
+          "frameCpuSeconds": 0.0469,
+          "updateWorkMs": 1.3942
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T06:58:44+0800",
+    "cpuPercent": 13.1,
+    "availableMemoryMiB": 7277,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

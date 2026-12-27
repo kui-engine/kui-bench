@@ -1,0 +1,24 @@
+[
+  {
+    "time": "2026-12-23T14:38:16+0000",
+    "cpuPercent": 8.1,
+    "virtualBoxCpuPercentOfOneCore": 103.0,
+    "availableMemoryMiB": 5584,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "note": "flutter unfocused memory,memory-virtual 开测前",
+    "strayBenchProcesses": []
+  }
+]

@@ -1,0 +1,17 @@
+
+===== 2026-12-24T11:17:54 measure electron --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup,update,scroll,fidelity --ime-mode natural
+[electron] startup: {"windowMs": 306.5006, "firstFrameMs": 1119.164, "readyLineMs": 467.1755, "appMainToReadyMs": 376.5382, "launchToMainMs": 87.4026, "appInitMs": 158.1299, "appWindowCreateMs": 79.8111, "appLoadPageMs": 97.0073, "appBuildContentMs": 41.5611, "appReadyIpcMs": null}
+[electron] update: {"sendToVisibleMs": 200.1731, "sendToRecvMs": 0.0821, "recvToStartMs": 0.43095, "updateWorkMs": 0.9, "doneToVisibleMs": 198.7506, "sendToDoneMs": 1.42435}
+[electron] scroll: {"changedFrames": 45, "samplePeriodMs": 16.667, "p50": 16.5977, "p95": 17.731695000000002, "p99": 26.713947000000005, "max": 33.476, "over25ms": 1, "over50ms": 0, "activeMs": 749.3837}
+[electron] fidelity: null
+
+===== 2026-12-24T11:26:10 measure electron --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[electron] update-full: "这个框架的实现本身就是整表真实控件，主指标 update 已覆盖"
+[electron] table10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[electron] update-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[electron] scroll-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[electron] fidelity-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[electron] fidelity-skin: "没有设置屏皮肤对照组"
+[electron] update-virtual: {"sendToVisibleMs": 16.66905, "sendToRecvMs": 0.08335000000000001, "recvToStartMs": 0.4462, "updateWorkMs": 0.4, "doneToVisibleMs": 15.79425, "sendToDoneMs": 0.92945}
+[electron] scroll-virtual: {"changedFrames": 44, "samplePeriodMs": 16.66, "p50": 16.6105, "p95": 17.76634, "p99": 33.349070000000005, "max": 33.5293, "over25ms": 2, "over50ms": 0, "activeMs": 749.3072}
+[electron] update-eval: "没有更新路径对照组"

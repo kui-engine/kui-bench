@@ -1,0 +1,47 @@
+// 三个屏共用的顶栏与侧栏（spec/SPEC.md §3.1）。几何都是客户区内的逻辑像素。
+import { Theme } from "theme.slint";
+
+export component Chrome inherits Rectangle {
+    in property <int> active: 0;          // 当前屏对应的导航项：0 仪表盘 / 1 设置 / 2 日志
+    in property <bool> ready: false;
+    in property <bool> update-odd: false;
+    callback help-clicked();
+
+    // 顶栏 [0, 0, 1280, 56]
+    Rectangle {
+        x: 0px; y: 0px; width: 1280px; height: 56px;
+        background: Theme.topbar-bg;
+        Text {
+            x: 20px; y: 0px; height: 56px;
+            text: "Bench 控制台";
+            font-family: Theme.font; font-size: 18px; font-weight: 600;
+            color: Theme.topbar-fg;
+            vertical-alignment: center;
+        }
+        // 测量标记：内容就绪前与顶栏同色（看不见），就绪后 #00E676 / 偶数次 #2979FF、奇数次 #FF9100
+        Rectangle { x: 1220px; y: 20px; width: 16px; height: 16px;
+            background: !root.ready ? Theme.topbar-bg : (root.update-odd ? Theme.marker-odd : Theme.marker-even); }
+        Rectangle { x: 1244px; y: 20px; width: 16px; height: 16px;
+            background: root.ready ? Theme.marker-ready : Theme.topbar-bg; }
+    }
+
+    // 侧栏 [0, 56, 220, 744]：5 个导航项，第 k 项 [12, 72 + 44k, 196, 40]
+    Rectangle {
+        x: 0px; y: 56px; width: 220px; height: 744px;
+        background: Theme.sidebar-bg;
+        for label[k] in ["仪表盘", "设置", "日志", "报表", "帮助"] : Rectangle {
+            x: 12px; y: 16px + 44px * k; width: 196px; height: 40px;
+            border-radius: 8px;
+            background: k == root.active ? Theme.nav-active-bg : transparent;
+            Text {
+                x: 16px; y: 0px; height: 40px;
+                text: label;
+                font-family: Theme.font; font-size: 14px;
+                font-weight: k == root.active ? 600 : 400;
+                color: k == root.active ? Theme.nav-active-fg : Theme.nav-fg;
+                vertical-alignment: center;
+            }
+            if k == 4 : TouchArea { clicked => { root.help-clicked(); } }
+        }
+    }
+}

@@ -1,0 +1,25 @@
+[package]
+name = "bench"
+version = "0.1.0"
+description = "kui-bench 的 Tauri 实现"
+authors = ["kui-bench"]
+edition = "2024"
+
+[lib]
+# 官方模板：库名带 _lib 后缀，避免 Windows 上与 bin 同名冲突（rust-lang/cargo#8519）
+name = "bench_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+# 官方模板的发布配置（https://tauri.app/concept/size/#cargo-configuration），原样保留
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

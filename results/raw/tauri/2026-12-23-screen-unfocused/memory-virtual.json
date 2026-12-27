@@ -1,0 +1,455 @@
+{
+  "framework": {
+    "key": "tauri",
+    "name": "Tauri",
+    "version": "2.13.1",
+    "packages": []
+  },
+  "metric": "memory-virtual",
+  "date": "2026-12-23-screen-unfocused",
+  "durationSeconds": 33.1,
+  "bench": {
+    "commit": "424d32ebf6628df615b11739303f8e66fe9fd294",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T13:15:56+0000",
+    "cpuPercent": 7.7,
+    "virtualBoxCpuPercentOfOneCore": 108.6,
+    "availableMemoryMiB": 7124,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "imeMode": "unfocused",
+    "method": "就绪（BENCH ready 且窗口出现）后再等 5 s，按进程树（psutil 递归子进程）求和：privateBytes = 私有提交（PROCESS_MEMORY_COUNTERS_EX.PrivateUsage），workingSet = 工作集，privateWorkingSet = 只属于本进程的工作集页（psutil uss）。",
+    "rounds": 5,
+    "cases": {
+      "dashboard 10k rows (virtual window)": {
+        "samples": [
+          {
+            "privateBytes": 208424960,
+            "workingSet": 381923328,
+            "privateWorkingSet": 102727680,
+            "processes": 7,
+            "round": 0,
+            "ime": {
+              "sogouLoaded": true,
+              "msImeLoaded": true,
+              "totalModules": 350,
+              "processes": [
+                {
+                  "pid": 1776,
+                  "name": "msedgewebview2.exe",
+                  "modules": 27,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 2520,
+                  "name": "msedgewebview2.exe",
+                  "modules": 120,
+                  "sogouModules": 2,
+                  "sogouMappedFiles": 23,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 9760,
+                  "name": "msedgewebview2.exe",
+                  "modules": 44,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 16988,
+                  "name": "msedgewebview2.exe",
+                  "modules": 21,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 20284,
+                  "name": "bench.exe",
+                  "modules": 52,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 1
+                },
+                {
+                  "pid": 52616,
+                  "name": "msedgewebview2.exe",
+                  "modules": 22,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 56128,
+                  "name": "msedgewebview2.exe",
+                  "modules": 64,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "System Idle Process",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 210321408,
+            "workingSet": 383762432,
+            "privateWorkingSet": 103718912,
+            "processes": 7,
+            "round": 1,
+            "ime": {
+              "sogouLoaded": true,
+              "msImeLoaded": true,
+              "totalModules": 350,
+              "processes": [
+                {
+                  "pid": 17848,
+                  "name": "msedgewebview2.exe",
+                  "modules": 120,
+                  "sogouModules": 2,
+                  "sogouMappedFiles": 23,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 18064,
+                  "name": "msedgewebview2.exe",
+                  "modules": 22,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 28372,
+                  "name": "msedgewebview2.exe",
+                  "modules": 44,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 30016,
+                  "name": "msedgewebview2.exe",
+                  "modules": 21,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 39836,
+                  "name": "msedgewebview2.exe",
+                  "modules": 27,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 50608,
+                  "name": "msedgewebview2.exe",
+                  "modules": 64,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 52804,
+                  "name": "bench.exe",
+                  "modules": 52,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 1
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 208605184,
+            "workingSet": 382959616,
+            "privateWorkingSet": 103329792,
+            "processes": 7,
+            "round": 2,
+            "ime": {
+              "sogouLoaded": true,
+              "msImeLoaded": true,
+              "totalModules": 350,
+              "processes": [
+                {
+                  "pid": 13820,
+                  "name": "msedgewebview2.exe",
+                  "modules": 27,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 47972,
+                  "name": "bench.exe",
+                  "modules": 52,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 1
+                },
+                {
+                  "pid": 48776,
+                  "name": "msedgewebview2.exe",
+                  "modules": 120,
+                  "sogouModules": 2,
+                  "sogouMappedFiles": 23,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 49680,
+                  "name": "msedgewebview2.exe",
+                  "modules": 21,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 56896,
+                  "name": "msedgewebview2.exe",
+                  "modules": 44,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 57024,
+                  "name": "msedgewebview2.exe",
+                  "modules": 64,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 58264,
+                  "name": "msedgewebview2.exe",
+                  "modules": 22,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 209522688,
+            "workingSet": 381861888,
+            "privateWorkingSet": 102780928,
+            "processes": 7,
+            "round": 3,
+            "ime": {
+              "sogouLoaded": true,
+              "msImeLoaded": true,
+              "totalModules": 350,
+              "processes": [
+                {
+                  "pid": 6292,
+                  "name": "msedgewebview2.exe",
+                  "modules": 21,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 26048,
+                  "name": "bench.exe",
+                  "modules": 52,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 1
+                },
+                {
+                  "pid": 37404,
+                  "name": "msedgewebview2.exe",
+                  "modules": 27,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 37628,
+                  "name": "msedgewebview2.exe",
+                  "modules": 22,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 38836,
+                  "name": "msedgewebview2.exe",
+                  "modules": 64,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 44868,
+                  "name": "msedgewebview2.exe",
+                  "modules": 120,
+                  "sogouModules": 2,
+                  "sogouMappedFiles": 23,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 55728,
+                  "name": "msedgewebview2.exe",
+                  "modules": 44,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          },
+          {
+            "privateBytes": 202399744,
+            "workingSet": 378605568,
+            "privateWorkingSet": 102490112,
+            "processes": 7,
+            "round": 4,
+            "ime": {
+              "sogouLoaded": true,
+              "msImeLoaded": true,
+              "totalModules": 350,
+              "processes": [
+                {
+                  "pid": 20852,
+                  "name": "msedgewebview2.exe",
+                  "modules": 44,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 36760,
+                  "name": "bench.exe",
+                  "modules": 52,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 1
+                },
+                {
+                  "pid": 53800,
+                  "name": "msedgewebview2.exe",
+                  "modules": 22,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 55460,
+                  "name": "msedgewebview2.exe",
+                  "modules": 64,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 59272,
+                  "name": "msedgewebview2.exe",
+                  "modules": 120,
+                  "sogouModules": 2,
+                  "sogouMappedFiles": 23,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 60728,
+                  "name": "msedgewebview2.exe",
+                  "modules": 27,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                },
+                {
+                  "pid": 63404,
+                  "name": "msedgewebview2.exe",
+                  "modules": 21,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "unfocused",
+              "foreground": {
+                "process": "WindowsTerminal.exe",
+                "isBench": false
+              }
+            }
+          }
+        ],
+        "median": {
+          "privateBytes": 208605184,
+          "workingSet": 381923328,
+          "privateWorkingSet": 102780928,
+          "processes": 7
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T13:16:30+0000",
+    "cpuPercent": 8.5,
+    "virtualBoxCpuPercentOfOneCore": 104.1,
+    "availableMemoryMiB": 7110,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      147,
+      344
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

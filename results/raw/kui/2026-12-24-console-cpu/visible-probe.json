@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-24T11:31:59",
+  "extraEnv": {
+    "KUI_FORCE_CPU": "1"
+  },
+  "markerSeen": true,
+  "clientMean": 228.7,
+  "clientMax": 255,
+  "clientMin": 0
+}

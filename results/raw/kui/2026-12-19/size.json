@@ -1,0 +1,85 @@
+{
+  "framework": {
+    "key": "kui",
+    "name": "KUI",
+    "version": "3.62.0",
+    "packages": [
+      {
+        "name": "kui-cpp-wrapper-sdk-3.62.0-windows-x64.zip",
+        "sha256": "dffa4ce595083c4e3566691c25f590ad23d49c1bd03e5cc76ded826b9d08f5f5"
+      }
+    ]
+  },
+  "metric": "size",
+  "date": "2026-12-19",
+  "durationSeconds": 19.4,
+  "bench": {
+    "commit": "1fb2e133c47b3429e61e0d989001afccac6e24d5",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-19T09:44:12+0000",
+    "cpuPercent": 2.7,
+    "availableMemoryMiB": 13188,
+    "virtualBox": [],
+    "foreground": {
+      "title": "",
+      "process": "System Idle Process"
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.9
+  },
+  "result": {
+    "method": "程序目录逐个文件大小求和；精简目录只放应用必需的文件（required 列表）并实际启动三个屏确认能跑；安装包用 zip（deflate 9）压缩目录代替（KUI 没有官方安装器）。不含系统自带的 VC++ 运行库。",
+    "fullDir": {
+      "bytes": 176857252,
+      "files": 25,
+      "zipBytes": 73226192,
+      "note": "kui_c_copy_runtime_dlls() 默认部署的全部运行库（含 FFmpeg、PDF、3D、编辑器等可选插件）"
+    },
+    "minimalDir": {
+      "bytes": 33668152,
+      "files": 10,
+      "zipBytes": 14160328,
+      "contents": [
+        "kui_bench.exe",
+        "kui.dll",
+        "kui_c.dll",
+        "web"
+      ],
+      "runs": {
+        "dashboard-light": "ready",
+        "settings-light": "ready",
+        "log-light": "ready"
+      }
+    },
+    "median": {
+      "fullDirMiB": 168.66,
+      "minimalDirMiB": 32.11,
+      "fullZipMiB": 69.83,
+      "minimalZipMiB": 13.5
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-19T09:44:33+0000",
+    "cpuPercent": 4.3,
+    "availableMemoryMiB": 13120,
+    "virtualBox": [],
+    "foreground": {
+      "title": "",
+      "process": "System Idle Process"
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

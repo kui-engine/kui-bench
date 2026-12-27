@@ -1,0 +1,16 @@
+[package]
+name = "bench"
+version = "0.1.0"
+edition = "2024"
+description = "kui-bench 的 Slint 实现"
+
+[dependencies]
+slint = "=1.19.1"
+
+[build-dependencies]
+slint-build = "=1.19.1"
+
+# 官方模板（slint-rust-template）的发布配置，原样保留
+[profile.release]
+codegen-units = 1
+lto = true

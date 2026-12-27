@@ -1,0 +1,90 @@
+[
+  {
+    "time": "2026-12-24T03:13:16+0800",
+    "cpuPercent": 7.3,
+    "virtualBoxCpuPercentOfOneCore": 103.3,
+    "availableMemoryMiB": 5834,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "avalonia-aot startup 开测前（2 avalonia-aot 的 startup）",
+    "idleSeconds": 5299.6,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 5294.6,
+    "task": 4,
+    "extraEnv": {}
+  },
+  {
+    "time": "2026-12-24T03:13:55+0800",
+    "cpuPercent": 8.8,
+    "virtualBoxCpuPercentOfOneCore": 102.7,
+    "availableMemoryMiB": 5804,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "avalonia-aot 测完",
+    "idleSeconds": 5337.8,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "taskSeconds": 33.0,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 5294.6,
+    "exitCode": 0,
+    "task": 4
+  }
+]

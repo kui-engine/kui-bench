@@ -1,0 +1,280 @@
+{
+  "framework": {
+    "key": "qt",
+    "name": "Qt",
+    "version": "6.12.1",
+    "packages": []
+  },
+  "metric": "table10k",
+  "date": "2026-12-23",
+  "durationSeconds": 113.5,
+  "bench": {
+    "commit": "5dc6492c2609e17825865d669b134996b7a57df0",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T08:11:23+0000",
+    "cpuPercent": 8.5,
+    "availableMemoryMiB": 6891,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      230,
+      1215
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "每个场景每轮新起进程（仪表盘，1 万行）：程序在 ready 行之后于 UI 线程读一次表体 scrollHeight（同步排一次版），QPC 前后差 = 首次整页布局耗时（firstLayoutMs；不含解析与建 DOM，那部分是 appBuildContentMs）；scrollHeight 应为 10000 × 32 = 320000，否则内容不完整（VirtualList 池模式下是它的总高度）。就绪后再等 5 s 记进程树私有提交 / 工作集 / 私有工作集；读 stderr 里有没有 [KUI-LAYOUT-GUARD]（布局护栏）。桌面在合成时另记启动 → 首帧标记上屏（firstFrameMs）。",
+    "desktopDisplayed": true,
+    "rounds": 5,
+    "cases": {
+      "ListView 1 万行（主实现）": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000",
+          "--probe-layout",
+          "1"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "firstFrameMs": 469.6956,
+            "appMainToReadyMs": 428.94,
+            "appLoadPageMs": 69.6263,
+            "appBuildContentMs": 314.9036,
+            "firstLayoutMs": 400.7595,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 101335040,
+            "workingSet": 85430272,
+            "privateWorkingSet": 34656256,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 1,
+            "firstFrameMs": 449.2522,
+            "appMainToReadyMs": 415.5973,
+            "appLoadPageMs": 70.1927,
+            "appBuildContentMs": 299.1288,
+            "firstLayoutMs": 386.7356,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 102936576,
+            "workingSet": 84660224,
+            "privateWorkingSet": 33886208,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 2,
+            "firstFrameMs": 448.1443,
+            "appMainToReadyMs": 414.3604,
+            "appLoadPageMs": 69.7606,
+            "appBuildContentMs": 299.186,
+            "firstLayoutMs": 384.9662,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 101351424,
+            "workingSet": 84860928,
+            "privateWorkingSet": 34119680,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 3,
+            "firstFrameMs": 448.985,
+            "appMainToReadyMs": 407.0937,
+            "appLoadPageMs": 68.6024,
+            "appBuildContentMs": 293.4804,
+            "firstLayoutMs": 378.3105,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 101457920,
+            "workingSet": 85430272,
+            "privateWorkingSet": 34676736,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 4,
+            "firstFrameMs": 448.914,
+            "appMainToReadyMs": 407.1929,
+            "appLoadPageMs": 68.4051,
+            "appBuildContentMs": 293.3252,
+            "firstLayoutMs": 377.641,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 100524032,
+            "workingSet": 85311488,
+            "privateWorkingSet": 34557952,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          }
+        ],
+        "median": {
+          "appMainToReadyMs": 414.3604,
+          "appLoadPageMs": 69.6263,
+          "appBuildContentMs": 299.1288,
+          "firstLayoutMs": 384.9662,
+          "firstFrameMs": 448.985,
+          "privateBytes": 101351424,
+          "workingSet": 85311488,
+          "privateWorkingSet": 34557952,
+          "scrollHeight": 320000,
+          "clientHeight": 536
+        },
+        "guardHits": 0
+      },
+      "整表 Column + Repeater 1 万行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000",
+          "--table-mode",
+          "full",
+          "--probe-layout",
+          "1"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "firstFrameMs": 8993.3728,
+            "appMainToReadyMs": 8963.5272,
+            "appLoadPageMs": 1458.4826,
+            "appBuildContentMs": 694.653,
+            "firstLayoutMs": 8933.3739,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 2721980416,
+            "workingSet": 2545709056,
+            "privateWorkingSet": 2495127552,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 1,
+            "firstFrameMs": 8841.1897,
+            "appMainToReadyMs": 8791.7122,
+            "appLoadPageMs": 1354.0255,
+            "appBuildContentMs": 712.7705,
+            "firstLayoutMs": 8763.5012,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 2723651584,
+            "workingSet": 2547113984,
+            "privateWorkingSet": 2496528384,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 2,
+            "firstFrameMs": 8781.4457,
+            "appMainToReadyMs": 8732.4632,
+            "appLoadPageMs": 1410.0043,
+            "appBuildContentMs": 661.1047,
+            "firstLayoutMs": 8703.5821,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 2729050112,
+            "workingSet": 2550763520,
+            "privateWorkingSet": 2500177920,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 3,
+            "firstFrameMs": 9205.9994,
+            "appMainToReadyMs": 9161.1818,
+            "appLoadPageMs": 1442.0179,
+            "appBuildContentMs": 763.2763,
+            "firstLayoutMs": 9134.1148,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 2725154816,
+            "workingSet": 2548842496,
+            "privateWorkingSet": 2498260992,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 4,
+            "firstFrameMs": 8923.6175,
+            "appMainToReadyMs": 8869.0988,
+            "appLoadPageMs": 1529.5423,
+            "appBuildContentMs": 654.2426,
+            "firstLayoutMs": 8841.3831,
+            "scrollHeight": 320000,
+            "clientHeight": 536,
+            "privateBytes": 2724110336,
+            "workingSet": 2548342784,
+            "privateWorkingSet": 2497744896,
+            "processes": 1,
+            "exitCode": 0,
+            "layoutGuardHit": false
+          }
+        ],
+        "median": {
+          "appMainToReadyMs": 8869.0988,
+          "appLoadPageMs": 1442.0179,
+          "appBuildContentMs": 694.653,
+          "firstLayoutMs": 8841.3831,
+          "firstFrameMs": 8923.6175,
+          "privateBytes": 2724110336,
+          "workingSet": 2548342784,
+          "privateWorkingSet": 2497744896,
+          "scrollHeight": 320000,
+          "clientHeight": 536
+        },
+        "guardHits": 0
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T08:13:18+0000",
+    "cpuPercent": 10.9,
+    "availableMemoryMiB": 6931,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      230,
+      1215
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

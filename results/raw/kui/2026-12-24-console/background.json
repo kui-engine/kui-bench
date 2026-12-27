@@ -1,0 +1,44 @@
+[
+  {
+    "time": "2026-12-24T01:58:34+0800",
+    "cpuPercent": 14.3,
+    "virtualBoxCpuPercentOfOneCore": 103.9,
+    "availableMemoryMiB": 5502,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "kui startup,update,scroll,fidelity 开测前（1 KUI 主指标（同一夜锚点））",
+    "idleSeconds": 817.5,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 811.6,
+    "task": 0
+  }
+]

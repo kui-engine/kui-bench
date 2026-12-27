@@ -1,0 +1,5 @@
+
+===== 2026-12-23T14:36:45 measure avalonia --rounds 5 --desktop-wait 120 --date 2026-12-23-screen-unfocused --metrics memory,memory-virtual --ime-mode unfocused
+[avalonia] memory: null
+[avalonia] memory: 第 1 次条件不成立（2/10 个样本的前台状态与 unfocused 不符），重测
+[avalonia] memory-virtual: "没有手写窗口化对照组"

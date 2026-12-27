@@ -1,0 +1,14 @@
+
+===== 2026-12-24T03:14:23 measure flutter --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup,update,scroll,fidelity --ime-mode natural
+[flutter] startup: {"windowMs": 802.6182, "firstFrameMs": null, "readyLineMs": 264.3836, "appMainToReadyMs": 241.9144, "launchToMainMs": 13.0262, "appInitMs": 2.3321, "appWindowCreateMs": 3.5573, "appLoadPageMs": 209.9872, "appBuildContentMs": 24.576, "appReadyIpcMs": null}
+[flutter] startup: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[flutter] startup: {"windowMs": 911.1914, "firstFrameMs": null, "readyLineMs": 265.1924, "appMainToReadyMs": 247.4065, "launchToMainMs": 13.2666, "appInitMs": 2.5334, "appWindowCreateMs": 3.8541, "appLoadPageMs": 215.6925, "appBuildContentMs": 27.4628, "appReadyIpcMs": null}
+[flutter] startup: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[flutter] startup: {"windowMs": 778.4519, "firstFrameMs": null, "readyLineMs": 260.4191, "appMainToReadyMs": 244.6204, "launchToMainMs": 12.7149, "appInitMs": 2.5579, "appWindowCreateMs": 3.6937, "appLoadPageMs": 211.1858, "appBuildContentMs": 24.9683, "appReadyIpcMs": null}
+[flutter] startup: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[flutter] startup: {"windowMs": 871.5502, "firstFrameMs": null, "readyLineMs": 251.8803, "appMainToReadyMs": 235.7766, "launchToMainMs": 12.4812, "appInitMs": 2.5358, "appWindowCreateMs": 3.8793, "appLoadPageMs": 204.2134, "appBuildContentMs": 25.4423, "appReadyIpcMs": null}
+[flutter] startup: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[flutter] startup: {"windowMs": 788.9103, "firstFrameMs": null, "readyLineMs": 254.0326, "appMainToReadyMs": 234.098, "launchToMainMs": 12.868, "appInitMs": 2.334, "appWindowCreateMs": 3.625, "appLoadPageMs": 203.1352, "appBuildContentMs": 24.9557, "appReadyIpcMs": null}
+[flutter] startup: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[flutter] startup: {"windowMs": 840.6644, "firstFrameMs": null, "readyLineMs": 255.5714, "appMainToReadyMs": 240.3237, "launchToMainMs": 12.5495, "appInitMs": 2.2889, "appWindowCreateMs": 4.0058, "appLoadPageMs": 210.4047, "appBuildContentMs": 24.8886, "appReadyIpcMs": null}
+[flutter] startup: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测

@@ -1,0 +1,17 @@
+
+===== 2026-12-24T11:48:35 measure sciter --rounds 5 --desktop-wait 40 --date 2026-12-24-console-raster --metrics startup,update,scroll,fidelity --ime-mode natural
+[sciter] startup: {"windowMs": 164.0032, "firstFrameMs": 417.3091, "readyLineMs": 286.0775, "appMainToReadyMs": 278.6579, "launchToMainMs": 8.0646, "appInitMs": 28.1932, "appWindowCreateMs": 10.523, "appLoadPageMs": 101.4496, "appBuildContentMs": 144.1211, "appReadyIpcMs": null}
+[sciter] update: {"sendToVisibleMs": 99.1967, "sendToRecvMs": 0.04195, "recvToStartMs": 3.22385, "updateWorkMs": 13.4342, "doneToVisibleMs": 81.1931, "sendToDoneMs": 15.44135}
+[sciter] scroll: {"changedFrames": 61, "samplePeriodMs": 16.663, "p50": 16.776850000000003, "p95": 33.29528, "p99": 35.459613, "max": 35.6472, "over25ms": 9, "over50ms": 0, "activeMs": 1150.6035}
+[sciter] fidelity: null
+
+===== 2026-12-24T11:52:41 measure sciter --rounds 5 --desktop-wait 40 --date 2026-12-24-console-raster --metrics update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[sciter] update-full: {"sendToVisibleMs": 382.96065, "sendToRecvMs": 0.0427, "recvToStartMs": 2.9688499999999998, "updateWorkMs": 19.9508, "doneToVisibleMs": 358.3547, "sendToDoneMs": 23.3097}
+[sciter] table10k: null
+[sciter] update-plain10k: {"sendToVisibleMs": 1349.8206, "sendToRecvMs": 0.044050000000000006, "recvToStartMs": 2.5387500000000003, "updateWorkMs": 33.9521, "doneToVisibleMs": 1312.7933, "sendToDoneMs": 36.8739}
+[sciter] scroll-plain10k: {"changedFrames": 60, "samplePeriodMs": 16.668, "p50": 16.9899, "p95": 33.47443, "p99": 34.119148, "max": 34.4146, "over25ms": 10, "over50ms": 0, "activeMs": 1165.4439}
+[sciter] fidelity-plain10k: null
+[sciter] fidelity-skin: "没有设置屏皮肤对照组"
+[sciter] update-virtual: "没有手写窗口化对照组"
+[sciter] scroll-virtual: "没有手写窗口化对照组"
+[sciter] update-eval: "没有更新路径对照组"

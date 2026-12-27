@@ -1,0 +1,17 @@
+
+===== 2026-12-24T08:39:34 measure ultralight --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup,update,scroll,fidelity --ime-mode natural
+[ultralight] startup: {"windowMs": 930.4087, "firstFrameMs": 2617.0931, "readyLineMs": 733.652, "appMainToReadyMs": 719.9388, "launchToMainMs": 13.9612, "appInitMs": 163.285, "appWindowCreateMs": 24.7581, "appLoadPageMs": 0.3418, "appBuildContentMs": 100.9765, "appReadyIpcMs": null}
+[ultralight] update: {"sendToVisibleMs": 50.87095, "sendToRecvMs": 0.05055, "recvToStartMs": 0.050600000000000006, "updateWorkMs": 5.2675, "doneToVisibleMs": 45.3078, "sendToDoneMs": 5.48415}
+[ultralight] scroll: {"changedFrames": 44, "samplePeriodMs": 16.665, "p50": 32.11005, "p95": 34.1796, "p99": 43.095164000000004, "max": 49.8054, "over25ms": 22, "over50ms": 0, "activeMs": 1116.561}
+[ultralight] fidelity: null
+
+===== 2026-12-24T08:43:25 measure ultralight --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[ultralight] update-full: "这个框架的实现本身就是整表真实控件，主指标 update 已覆盖"
+[ultralight] table10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[ultralight] update-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[ultralight] scroll-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[ultralight] fidelity-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[ultralight] fidelity-skin: "没有设置屏皮肤对照组"
+[ultralight] update-virtual: {"sendToVisibleMs": 16.620649999999998, "sendToRecvMs": 0.0499, "recvToStartMs": 0.13690000000000002, "updateWorkMs": 0.7948999999999999, "doneToVisibleMs": 15.6328, "sendToDoneMs": 0.97675}
+[ultralight] scroll-virtual: {"changedFrames": 50, "samplePeriodMs": 16.668, "p50": 16.7417, "p95": 33.72854, "p99": 34.498247, "max": 34.6059, "over25ms": 13, "over50ms": 0, "activeMs": 1067.7506}
+[ultralight] update-eval: {"sendToVisibleMs": 50.78915, "sendToRecvMs": 0.05135, "recvToStartMs": 0.15284999999999999, "updateWorkMs": 5.8179, "doneToVisibleMs": 45.02745, "sendToDoneMs": 6.05865}

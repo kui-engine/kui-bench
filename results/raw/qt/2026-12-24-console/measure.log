@@ -1,0 +1,161 @@
+
+===== 2026-12-24T03:49:12 measure qt --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup,update,scroll,fidelity --ime-mode natural
+[qt] startup: {"windowMs": 204.3235, "firstFrameMs": 478.484, "readyLineMs": 470.4697, "appMainToReadyMs": 444.7606, "launchToMainMs": 25.6584, "appInitMs": 24.171, "appWindowCreateMs": 4.3268, "appLoadPageMs": 67.2553, "appBuildContentMs": 335.2532, "appReadyIpcMs": null}
+[qt] update: {"sendToVisibleMs": 16.5242, "sendToRecvMs": 0.0435, "recvToStartMs": 0.0719, "updateWorkMs": 0.3466, "doneToVisibleMs": 15.9481, "sendToDoneMs": 0.5143}
+[qt] update: 第 1 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.4163, "sendToRecvMs": 0.04385, "recvToStartMs": 0.07185, "updateWorkMs": 0.34555, "doneToVisibleMs": 15.7889, "sendToDoneMs": 0.47065}
+[qt] update: 第 2 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.5958, "sendToRecvMs": 0.05105, "recvToStartMs": 0.07245, "updateWorkMs": 0.35115, "doneToVisibleMs": 16.1236, "sendToDoneMs": 0.48250000000000004}
+[qt] update: 第 3 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.4779, "sendToRecvMs": 0.05155, "recvToStartMs": 0.07085, "updateWorkMs": 0.34204999999999997, "doneToVisibleMs": 16.0029, "sendToDoneMs": 0.47395}
+[qt] update: 第 4 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.5042, "sendToRecvMs": 0.04535, "recvToStartMs": 0.0721, "updateWorkMs": 0.33340000000000003, "doneToVisibleMs": 16.0302, "sendToDoneMs": 0.4819}
+[qt] update: 第 5 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.4936, "sendToRecvMs": 0.04385, "recvToStartMs": 0.0723, "updateWorkMs": 0.34335000000000004, "doneToVisibleMs": 15.9967, "sendToDoneMs": 0.46915}
+[qt] update: 第 6 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.659, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.66, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.659, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.665, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.664, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.667, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] fidelity: null
+[qt] update: {"sendToVisibleMs": 16.463, "sendToRecvMs": 0.05085, "recvToStartMs": 0.0741, "updateWorkMs": 0.34650000000000003, "doneToVisibleMs": 15.9039, "sendToDoneMs": 0.48485}
+[qt] update: 第 1 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.4678, "sendToRecvMs": 0.04375, "recvToStartMs": 0.0721, "updateWorkMs": 0.35735, "doneToVisibleMs": 15.9762, "sendToDoneMs": 0.5164500000000001}
+[qt] update: 第 2 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.4641, "sendToRecvMs": 0.0503, "recvToStartMs": 0.07275, "updateWorkMs": 0.3438, "doneToVisibleMs": 15.9511, "sendToDoneMs": 0.4961}
+[qt] update: 第 3 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.4711, "sendToRecvMs": 0.044700000000000004, "recvToStartMs": 0.07295, "updateWorkMs": 0.33005, "doneToVisibleMs": 16.0381, "sendToDoneMs": 0.4655}
+[qt] update: 第 4 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.4958, "sendToRecvMs": 0.043300000000000005, "recvToStartMs": 0.0705, "updateWorkMs": 0.3403, "doneToVisibleMs": 16.0169, "sendToDoneMs": 0.461}
+[qt] update: 第 5 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: {"sendToVisibleMs": 16.4644, "sendToRecvMs": 0.04315, "recvToStartMs": 0.07175000000000001, "updateWorkMs": 0.337, "doneToVisibleMs": 15.9758, "sendToDoneMs": 0.46995}
+[qt] update: 第 6 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update: 跳过——桌面画面没有在合成（累计等了约 303 s 仍不稳定）或测量中途掉线，多次都不完整
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.665, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.662, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.666, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.66, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.669, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: {"changedFrames": 0, "samplePeriodMs": 16.665, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll: 跳过——桌面画面没有在合成（累计等了约 393 s 仍不稳定）或测量中途掉线，多次都不完整
+
+===== 2026-12-24T04:59:01 measure qt --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[qt] update-full: {"sendToVisibleMs": 16.5396, "sendToRecvMs": 0.049049999999999996, "recvToStartMs": 0.07605, "updateWorkMs": 8.919250000000002, "doneToVisibleMs": 7.3156, "sendToDoneMs": 9.166350000000001}
+[qt] update-full: 第 1 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.5207, "sendToRecvMs": 0.044399999999999995, "recvToStartMs": 0.07415, "updateWorkMs": 8.85755, "doneToVisibleMs": 7.4123, "sendToDoneMs": 9.0271}
+[qt] update-full: 第 2 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.5746, "sendToRecvMs": 0.0439, "recvToStartMs": 0.0732, "updateWorkMs": 8.7908, "doneToVisibleMs": 7.6642, "sendToDoneMs": 8.975249999999999}
+[qt] update-full: 第 3 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.4359, "sendToRecvMs": 0.04285, "recvToStartMs": 0.07325000000000001, "updateWorkMs": 8.7502, "doneToVisibleMs": 7.5325, "sendToDoneMs": 8.94885}
+[qt] update-full: 第 4 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.6095, "sendToRecvMs": 0.04675, "recvToStartMs": 0.07385, "updateWorkMs": 8.7746, "doneToVisibleMs": 7.6708, "sendToDoneMs": 9.012}
+[qt] update-full: 第 5 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.5108, "sendToRecvMs": 0.047200000000000006, "recvToStartMs": 0.07250000000000001, "updateWorkMs": 8.85205, "doneToVisibleMs": 7.4201, "sendToDoneMs": 9.06775}
+[qt] update-full: 第 6 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] table10k: null
+[qt] update-plain10k: {"sendToVisibleMs": 16.5698, "sendToRecvMs": 0.042899999999999994, "recvToStartMs": 0.07575, "updateWorkMs": 8.99545, "doneToVisibleMs": 7.501, "sendToDoneMs": 9.13635}
+[qt] update-plain10k: 第 1 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.5619, "sendToRecvMs": 0.0499, "recvToStartMs": 0.07965, "updateWorkMs": 8.917349999999999, "doneToVisibleMs": 7.6427, "sendToDoneMs": 9.1243}
+[qt] update-plain10k: 第 2 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.5954, "sendToRecvMs": 0.0435, "recvToStartMs": 0.0721, "updateWorkMs": 8.957699999999999, "doneToVisibleMs": 7.6328, "sendToDoneMs": 9.108}
+[qt] update-plain10k: 第 3 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.564, "sendToRecvMs": 0.04285, "recvToStartMs": 0.07200000000000001, "updateWorkMs": 8.911999999999999, "doneToVisibleMs": 7.2368, "sendToDoneMs": 9.0928}
+[qt] update-plain10k: 第 4 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.4953, "sendToRecvMs": 0.04235, "recvToStartMs": 0.07525000000000001, "updateWorkMs": 8.9333, "doneToVisibleMs": 7.5249, "sendToDoneMs": 9.1167}
+[qt] update-plain10k: 第 5 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.5635, "sendToRecvMs": 0.04315, "recvToStartMs": 0.0735, "updateWorkMs": 8.88065, "doneToVisibleMs": 7.7296, "sendToDoneMs": 9.033249999999999}
+[qt] update-plain10k: 第 6 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.663, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.662, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.661, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.663, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.662, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.657, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] fidelity-plain10k: null
+[qt] fidelity-skin: null
+[qt] update-virtual: "没有手写窗口化对照组"
+[qt] scroll-virtual: "没有手写窗口化对照组"
+[qt] update-eval: {"sendToVisibleMs": 16.4704, "sendToRecvMs": 0.04285, "recvToStartMs": 0.07214999999999999, "updateWorkMs": 0.44435, "doneToVisibleMs": 15.9018, "sendToDoneMs": 0.5841000000000001}
+[qt] update-eval: 第 1 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.4626, "sendToRecvMs": 0.04585, "recvToStartMs": 0.07289999999999999, "updateWorkMs": 0.44499999999999995, "doneToVisibleMs": 15.8403, "sendToDoneMs": 0.6013}
+[qt] update-eval: 第 2 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.4691, "sendToRecvMs": 0.042499999999999996, "recvToStartMs": 0.07155, "updateWorkMs": 0.4573, "doneToVisibleMs": 15.9641, "sendToDoneMs": 0.5834}
+[qt] update-eval: 第 3 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.4752, "sendToRecvMs": 0.0437, "recvToStartMs": 0.07175000000000001, "updateWorkMs": 0.43035, "doneToVisibleMs": 15.8554, "sendToDoneMs": 0.58335}
+[qt] update-eval: 第 4 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.4951, "sendToRecvMs": 0.05015, "recvToStartMs": 0.07095, "updateWorkMs": 0.4454, "doneToVisibleMs": 15.9049, "sendToDoneMs": 0.5869}
+[qt] update-eval: 第 5 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.4935, "sendToRecvMs": 0.0441, "recvToStartMs": 0.07205, "updateWorkMs": 0.48895, "doneToVisibleMs": 15.8297, "sendToDoneMs": 0.6858500000000001}
+[qt] update-eval: 第 6 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.6145, "sendToRecvMs": 0.0437, "recvToStartMs": 0.07305, "updateWorkMs": 8.7376, "doneToVisibleMs": 7.9785, "sendToDoneMs": 8.94105}
+[qt] update-full: 第 1 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.4937, "sendToRecvMs": 0.043649999999999994, "recvToStartMs": 0.07245, "updateWorkMs": 8.73735, "doneToVisibleMs": 7.6901, "sendToDoneMs": 8.94875}
+[qt] update-full: 第 2 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.6079, "sendToRecvMs": 0.044050000000000006, "recvToStartMs": 0.0743, "updateWorkMs": 8.792850000000001, "doneToVisibleMs": 7.7275, "sendToDoneMs": 8.9516}
+[qt] update-full: 第 3 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.5988, "sendToRecvMs": 0.04345, "recvToStartMs": 0.0716, "updateWorkMs": 8.69805, "doneToVisibleMs": 7.7209, "sendToDoneMs": 8.944849999999999}
+[qt] update-full: 第 4 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.5582, "sendToRecvMs": 0.04335, "recvToStartMs": 0.07189999999999999, "updateWorkMs": 8.7473, "doneToVisibleMs": 7.5619, "sendToDoneMs": 9.078700000000001}
+[qt] update-full: 第 5 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: {"sendToVisibleMs": 16.5868, "sendToRecvMs": 0.04825, "recvToStartMs": 0.0728, "updateWorkMs": 8.752099999999999, "doneToVisibleMs": 7.7541, "sendToDoneMs": 8.9957}
+[qt] update-full: 第 6 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-full: 跳过——桌面画面没有在合成（累计等了约 499 s 仍不稳定）或测量中途掉线，多次都不完整
+[qt] update-plain10k: {"sendToVisibleMs": 16.5868, "sendToRecvMs": 0.04375, "recvToStartMs": 0.0716, "updateWorkMs": 8.851600000000001, "doneToVisibleMs": 7.6114, "sendToDoneMs": 9.034600000000001}
+[qt] update-plain10k: 第 1 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.4685, "sendToRecvMs": 0.04415, "recvToStartMs": 0.0737, "updateWorkMs": 8.747150000000001, "doneToVisibleMs": 7.692, "sendToDoneMs": 8.987300000000001}
+[qt] update-plain10k: 第 2 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.5492, "sendToRecvMs": 0.04295, "recvToStartMs": 0.0721, "updateWorkMs": 8.84045, "doneToVisibleMs": 7.8005, "sendToDoneMs": 9.00845}
+[qt] update-plain10k: 第 3 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.5377, "sendToRecvMs": 0.0424, "recvToStartMs": 0.07285, "updateWorkMs": 8.847850000000001, "doneToVisibleMs": 7.5508, "sendToDoneMs": 9.0546}
+[qt] update-plain10k: 第 4 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.6272, "sendToRecvMs": 0.04305, "recvToStartMs": 0.0716, "updateWorkMs": 8.78965, "doneToVisibleMs": 7.4441, "sendToDoneMs": 9.027899999999999}
+[qt] update-plain10k: 第 5 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: {"sendToVisibleMs": 16.4673, "sendToRecvMs": 0.0465, "recvToStartMs": 0.07345, "updateWorkMs": 8.890450000000001, "doneToVisibleMs": 7.2659, "sendToDoneMs": 9.1704}
+[qt] update-plain10k: 第 6 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-plain10k: 跳过——桌面画面没有在合成（累计等了约 590 s 仍不稳定）或测量中途掉线，多次都不完整
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.655, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 1 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.661, "p50": 248.2553, "p95": 248.2553, "p99": 248.2553, "max": 248.2553, "over25ms": 1, "over50ms": 1, "activeMs": 248.2553}
+[qt] scroll-plain10k: 第 2 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.662, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 3 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.673, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 4 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.664, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 5 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: {"changedFrames": 0, "samplePeriodMs": 16.659, "p50": null, "p95": null, "p99": null, "max": null, "over25ms": null, "over50ms": null, "activeMs": null}
+[qt] scroll-plain10k: 第 6 次不完整（5/5 个样本缺屏幕上的观测），重测
+[qt] scroll-plain10k: 跳过——桌面画面没有在合成（累计等了约 681 s 仍不稳定）或测量中途掉线，多次都不完整
+[qt] update-eval: {"sendToVisibleMs": 16.5139, "sendToRecvMs": 0.04415, "recvToStartMs": 0.0737, "updateWorkMs": 0.44935, "doneToVisibleMs": 15.8777, "sendToDoneMs": 0.5802499999999999}
+[qt] update-eval: 第 1 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.4855, "sendToRecvMs": 0.043300000000000005, "recvToStartMs": 0.07355, "updateWorkMs": 0.4645, "doneToVisibleMs": 15.8824, "sendToDoneMs": 0.60765}
+[qt] update-eval: 第 2 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.565, "sendToRecvMs": 0.044399999999999995, "recvToStartMs": 0.0717, "updateWorkMs": 0.45765, "doneToVisibleMs": 15.8819, "sendToDoneMs": 0.6042}
+[qt] update-eval: 第 3 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.4863, "sendToRecvMs": 0.0438, "recvToStartMs": 0.0711, "updateWorkMs": 0.44275, "doneToVisibleMs": 15.9256, "sendToDoneMs": 0.6033999999999999}
+[qt] update-eval: 第 4 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.5269, "sendToRecvMs": 0.0435, "recvToStartMs": 0.0717, "updateWorkMs": 0.4536, "doneToVisibleMs": 15.8069, "sendToDoneMs": 0.6002000000000001}
+[qt] update-eval: 第 5 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: {"sendToVisibleMs": 16.4913, "sendToRecvMs": 0.043399999999999994, "recvToStartMs": 0.07039999999999999, "updateWorkMs": 0.45875, "doneToVisibleMs": 15.8655, "sendToDoneMs": 0.5845499999999999}
+[qt] update-eval: 第 6 次不完整（25/50 个样本缺屏幕上的观测），重测
+[qt] update-eval: 跳过——桌面画面没有在合成（累计等了约 772 s 仍不稳定）或测量中途掉线，多次都不完整

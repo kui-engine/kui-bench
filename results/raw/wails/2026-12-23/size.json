@@ -1,0 +1,89 @@
+{
+  "framework": {
+    "key": "wails",
+    "name": "Wails",
+    "version": "3.1.0",
+    "packages": []
+  },
+  "metric": "size",
+  "date": "2026-12-23",
+  "durationSeconds": 4.2,
+  "bench": {
+    "commit": "06dddd32af2c4ac270f232990ed2002ddc64a69c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T12:54:29+0800",
+    "cpuPercent": 7.3,
+    "availableMemoryMiB": 6725,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.9
+  },
+  "result": {
+    "method": "程序目录逐个文件大小求和；精简目录只放应用必需的文件（required 列表）并实际启动三个屏确认能跑；安装包：框架有官方安装器 / 打包器的另列其产物（installers），都用 zip（deflate 9）压缩目录作为统一口径（KUI 没有官方安装器）。不含系统自带的 VC++ 运行库。",
+    "fullDir": {
+      "bytes": 10290176,
+      "files": 1,
+      "zipBytes": 4131066,
+      "note": "kui_c_copy_runtime_dlls() 默认部署的全部运行库（含 FFmpeg、PDF、3D、编辑器等可选插件）"
+    },
+    "minimalDir": {
+      "bytes": 10290176,
+      "files": 1,
+      "zipBytes": 4131066,
+      "contents": [
+        "bench.exe"
+      ],
+      "runs": {
+        "dashboard-light": "ready",
+        "settings-light": "ready",
+        "log-light": "ready"
+      }
+    },
+    "installers": [
+      {
+        "file": "bench/bin/bench-amd64-installer.exe",
+        "bytes": 5924630
+      }
+    ],
+    "median": {
+      "fullDirMiB": 9.81,
+      "minimalDirMiB": 9.81,
+      "fullZipMiB": 3.94,
+      "minimalZipMiB": 3.94
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T12:54:34+0800",
+    "cpuPercent": 11.3,
+    "availableMemoryMiB": 6622,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

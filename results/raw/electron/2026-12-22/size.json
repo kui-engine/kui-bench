@@ -1,0 +1,94 @@
+{
+  "framework": {
+    "key": "electron",
+    "name": "Electron",
+    "version": "45.8.2",
+    "packages": [
+      {
+        "name": "electron-v45.8.2-win32-x64.zip",
+        "sha256": "995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3"
+      }
+    ]
+  },
+  "metric": "size",
+  "date": "2026-12-22",
+  "durationSeconds": 106.8,
+  "bench": {
+    "commit": "8fa35bd0ba4670919eb5edaa74b31d0fb4bd5fe0",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-22T23:24:20+0800",
+    "cpuPercent": 8.6,
+    "availableMemoryMiB": 6169,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 2.1
+  },
+  "result": {
+    "method": "程序目录逐个文件大小求和；精简目录只放应用必需的文件（required 列表）并实际启动三个屏确认能跑；安装包：框架有官方安装器 / 打包器的另列其产物（installers），都用 zip（deflate 9）压缩目录作为统一口径（KUI 没有官方安装器）。不含系统自带的 VC++ 运行库。",
+    "fullDir": {
+      "bytes": 375430116,
+      "files": 73,
+      "zipBytes": 157996014,
+      "note": "kui_c_copy_runtime_dlls() 默认部署的全部运行库（含 FFmpeg、PDF、3D、编辑器等可选插件）"
+    },
+    "minimalDir": {
+      "bytes": 319109674,
+      "files": 17,
+      "zipBytes": 144934195,
+      "contents": [
+        "整个目录，去掉 locales/*.pak, LICENSE, LICENSES.chromium.html（保留 locales/en-US.pak）"
+      ],
+      "runs": {
+        "dashboard-light": "ready",
+        "settings-light": "ready",
+        "log-light": "ready"
+      }
+    },
+    "installers": [
+      {
+        "file": "out/make/zip/win32/x64/bench-win32-x64-1.0.0.zip",
+        "bytes": 158702165
+      }
+    ],
+    "median": {
+      "fullDirMiB": 358.04,
+      "minimalDirMiB": 304.33,
+      "fullZipMiB": 150.68,
+      "minimalZipMiB": 138.22
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-22T23:26:08+0800",
+    "cpuPercent": 7.0,
+    "availableMemoryMiB": 6106,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

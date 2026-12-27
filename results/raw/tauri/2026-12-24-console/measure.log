@@ -1,0 +1,17 @@
+
+===== 2026-12-24T08:47:08 measure tauri --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics startup,update,scroll,fidelity --ime-mode natural
+[tauri] startup: {"windowMs": 60.3851, "firstFrameMs": 1197.2369, "readyLineMs": 1032.8113, "appMainToReadyMs": 481.0638, "launchToMainMs": 23.6089, "appInitMs": 9.6896, "appWindowCreateMs": 410.5537, "appLoadPageMs": 10.5564, "appBuildContentMs": 50.4288, "appReadyIpcMs": 534.3546}
+[tauri] update: {"sendToVisibleMs": 199.82785, "sendToRecvMs": 0.04355, "recvToStartMs": 0.5488500000000001, "updateWorkMs": 0.9, "doneToVisibleMs": 198.15735, "sendToDoneMs": 1.49095}
+[tauri] scroll: {"changedFrames": 43, "samplePeriodMs": 16.663, "p50": 16.6439, "p95": 31.63926499999994, "p99": 33.08276, "max": 33.2648, "over25ms": 3, "over50ms": 0, "activeMs": 749.7816}
+[tauri] fidelity: null
+
+===== 2026-12-24T11:13:56 measure tauri --rounds 5 --desktop-wait 40 --date 2026-12-24-console --metrics update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval --ime-mode natural
+[tauri] update-full: "这个框架的实现本身就是整表真实控件，主指标 update 已覆盖"
+[tauri] table10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[tauri] update-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[tauri] scroll-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[tauri] fidelity-plain10k: "没有单独的 1 万行普通 DOM 对照组（主实现就是整表，或这个框架没登记）"
+[tauri] fidelity-skin: "没有设置屏皮肤对照组"
+[tauri] update-virtual: {"sendToVisibleMs": 16.6942, "sendToRecvMs": 0.044, "recvToStartMs": 0.57965, "updateWorkMs": 0.4, "doneToVisibleMs": 15.6832, "sendToDoneMs": 1.0385}
+[tauri] scroll-virtual: {"changedFrames": 43, "samplePeriodMs": 16.665, "p50": 16.5974, "p95": 17.881865, "p99": 33.654667999999994, "max": 34.116, "over25ms": 2, "over50ms": 0, "activeMs": 749.5508}
+[tauri] update-eval: {"sendToVisibleMs": 200.14530000000002, "sendToRecvMs": 0.04345, "recvToStartMs": 0.52965, "updateWorkMs": 0.9, "doneToVisibleMs": 198.6877, "sendToDoneMs": 1.52455}

@@ -1,0 +1,227 @@
+[
+  {
+    "time": "2026-12-24T02:24:32+0800",
+    "cpuPercent": 7.9,
+    "virtualBoxCpuPercentOfOneCore": 103.6,
+    "availableMemoryMiB": 5545,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "kui startup,update,scroll,fidelity 开测前（1 KUI（CPU 光栅变体）主指标）",
+    "idleSeconds": 2375.6,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 2369.7,
+    "task": 0,
+    "extraEnv": {
+      "KUI_FORCE_CPU": "1"
+    }
+  },
+  {
+    "time": "2026-12-24T11:32:06+0800",
+    "cpuPercent": 7.3,
+    "virtualBoxCpuPercentOfOneCore": 104.2,
+    "availableMemoryMiB": 6209,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "kui update,scroll,fidelity 开测前（4 KUI（CPU 光栅变体）主指标）",
+    "idleSeconds": 1734.1,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 112.71,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 1726.7,
+    "task": 7,
+    "extraEnv": {
+      "KUI_FORCE_CPU": "1"
+    }
+  },
+  {
+    "time": "2026-12-24T11:38:18+0800",
+    "cpuPercent": 8.5,
+    "virtualBoxCpuPercentOfOneCore": 104.9,
+    "availableMemoryMiB": 6291,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "kui 测完",
+    "idleSeconds": 2105.5,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 112.7,
+      "nonBlack": true
+    },
+    "taskSeconds": 366.4,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 1726.7,
+    "exitCode": 0,
+    "task": 7
+  },
+  {
+    "time": "2026-12-24T11:38:46+0800",
+    "cpuPercent": 8.1,
+    "virtualBoxCpuPercentOfOneCore": 104.8,
+    "availableMemoryMiB": 6290,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "kui update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval 开测前（4 KUI（CPU 光栅变体）对照组）",
+    "idleSeconds": 2134.0,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 112.7,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 2129.0,
+    "task": 8,
+    "extraEnv": {
+      "KUI_FORCE_CPU": "1"
+    }
+  },
+  {
+    "time": "2026-12-24T11:46:46+0800",
+    "cpuPercent": 7.6,
+    "virtualBoxCpuPercentOfOneCore": 103.6,
+    "availableMemoryMiB": 6234,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "kui 测完",
+    "idleSeconds": 2613.4,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 112.71,
+      "nonBlack": true
+    },
+    "taskSeconds": 474.3,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 2129.0,
+    "exitCode": 0,
+    "task": 8
+  }
+]

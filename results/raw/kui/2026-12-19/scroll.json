@@ -1,0 +1,57 @@
+{
+  "framework": {
+    "key": "kui",
+    "name": "KUI",
+    "version": "3.62.0",
+    "packages": [
+      {
+        "name": "kui-cpp-wrapper-sdk-3.62.0-windows-x64.zip",
+        "sha256": "dffa4ce595083c4e3566691c25f590ad23d49c1bd03e5cc76ded826b9d08f5f5"
+      }
+    ]
+  },
+  "metric": "scroll",
+  "date": "2026-12-19",
+  "durationSeconds": 0.0,
+  "bench": {
+    "commit": "1fb2e133c47b3429e61e0d989001afccac6e24d5",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-19T09:33:30+0000",
+    "cpuPercent": 2.5,
+    "availableMemoryMiB": 13252,
+    "virtualBox": [],
+    "foreground": {
+      "title": "",
+      "process": "System Idle Process"
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "skipped": "桌面画面没有在合成（远程桌面客户端最小化或锁屏），截屏测不了滚动帧",
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-19T09:33:31+0000",
+    "cpuPercent": 2.4,
+    "availableMemoryMiB": 13255,
+    "virtualBox": [],
+    "foreground": {
+      "title": "",
+      "process": "System Idle Process"
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "framework": {
+    "key": "electron",
+    "name": "Electron",
+    "version": "45.8.2"
+  },
+  "metric": "scroll",
+  "date": "2026-12-22",
+  "environmentAfter": {
+    "time": "2026-12-22T23:54:07+0800",
+    "cpuPercent": 8.7,
+    "availableMemoryMiB": 6386,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  },
+  "result": {
+    "skipped": "桌面画面没有在合成（累计等了约 75 s 仍不稳定）或测量中途掉线，多次都不完整"
+  }
+}

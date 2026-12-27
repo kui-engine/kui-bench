@@ -1,0 +1,76 @@
+// kui-bench 的 Slint 实现：三个屏共用一个窗口组件，由 screen 选当前屏（spec/SPEC.md §5.1 的 --screen）。
+// 字体：同一份 assets/fonts（Bench Sans 400 / 600），import 之后按家族名 "Bench Sans" 使用。
+import "../../../assets/fonts/BenchSans-Regular.ttf";
+import "../../../assets/fonts/BenchSans-SemiBold.ttf";
+
+import { Palette, AboutSlint, Button } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+import { Chrome } from "chrome.slint";
+import { Dashboard, RowData } from "dashboard.slint";
+import { Settings } from "settings.slint";
+import { Log, LogRow } from "log.slint";
+
+export { Theme, RowData, LogRow }
+
+export component AppWindow inherits Window {
+    title: "Bench";
+    // 固定 1280 × 800：最小 = 最大 = 该尺寸，窗口不可改大小（Window 上不能同时写 width 与 min-width）
+    min-width: 1280px; max-width: 1280px; min-height: 800px; max-height: 800px;   // 不可改大小
+    background: Theme.main-bg;
+    default-font-family: Theme.font;
+    default-font-size: 14px;
+
+    in property <string> screen: "dashboard";   // dashboard | settings | log
+    in property <bool> ready: false;
+    in property <bool> update-odd: false;
+    in property <bool> design-skin: false;
+    in property <[RowData]> rows;
+    in property <[RowData]> full-rows;
+    in property <[string]> cards;
+    in property <[LogRow]> log-rows;
+    in property <string> log-count-text: "0 行";
+    in-out property <bool> about-open: false;
+
+    callback validate-email(string) -> bool;
+    callback save();
+    callback cancel();
+
+    // 深浅色：std-widgets 的 Palette 只能整体切换（Theme.dark 由 Rust 在启动时设置之后调用本函数）
+    public function apply-theme() {
+        Palette.color-scheme = Theme.dark ? ColorScheme.dark : ColorScheme.light;
+    }
+    public function scroll-log-to-end() { log.scroll-to-end(); }
+    public function body-content-height() -> length { return dash.body-content-height; }
+
+    Chrome {
+        x: 0px; y: 0px; width: 1280px; height: 800px;
+        active: root.screen == "dashboard" ? 0 : (root.screen == "settings" ? 1 : 2);
+        ready: root.ready;
+        update-odd: root.update-odd;
+        help-clicked => { root.about-open = true; }
+    }
+    dash := Dashboard { x: 0px; y: 0px; width: 1280px; height: 800px; visible: root.screen == "dashboard"; rows: root.rows; full-rows: root.full-rows; cards: root.cards; }
+    if root.screen == "settings" : Settings {
+        x: 0px; y: 0px; width: 1280px; height: 800px;
+        design-skin: root.design-skin;
+        validate-email(t) => { return root.validate-email(t); }
+        save => { root.save(); }
+        cancel => { root.cancel(); }
+    }
+    log := Log { x: 0px; y: 0px; width: 1280px; height: 800px; visible: root.screen == "log"; rows: root.log-rows; count-text: root.log-count-text; }
+
+    // 许可证署名（Slint Royalty-free License 2.0 第 2 条 (a)）：「帮助」里的关于对话框显示官方 AboutSlint 控件。
+    // 默认不实例化（if），不影响三个屏的几何与测量。
+    if root.about-open : Rectangle {
+        x: 0px; y: 0px; width: 1280px; height: 800px;
+        background: #00000080;
+        TouchArea { clicked => { root.about-open = false; } }
+        Rectangle {
+            x: (parent.width - 360px) / 2; y: (parent.height - 300px) / 2; width: 360px; height: 300px;
+            border-radius: 12px; background: Theme.panel-bg;
+            Text { x: 24px; y: 16px; text: "关于"; font-family: Theme.font; font-size: 18px; font-weight: 600; color: Theme.title-fg; }
+            AboutSlint { x: 24px; y: 56px; width: parent.width - 48px; height: 180px; }
+            Button { x: parent.width - 96px - 24px; y: parent.height - 36px - 16px; width: 96px; height: 36px; text: "关闭"; clicked => { root.about-open = false; } }
+        }
+    }
+}

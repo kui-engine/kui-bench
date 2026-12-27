@@ -1,0 +1,253 @@
+{
+  "framework": {
+    "key": "sciter",
+    "name": "Sciter.JS",
+    "version": "6.0.5.9",
+    "packages": []
+  },
+  "metric": "startup",
+  "date": "2026-12-23-screen",
+  "durationSeconds": 8.5,
+  "bench": {
+    "commit": "424d32ebf6628df615b11739303f8e66fe9fd294",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T15:15:26+0000",
+    "cpuPercent": 8.4,
+    "virtualBoxCpuPercentOfOneCore": 107.1,
+    "availableMemoryMiB": 5955,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "chrome.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      9,
+      1048
+    ],
+    "waitedSeconds": 2.0
+  },
+  "result": {
+    "method": "每轮新起进程（文件缓存是热的：没有管理员权限，清不掉系统缓存；第 1 轮单独看）。启动前记 QPC；外部每轮询一次找进程树里标题为 Bench 的可见窗口（windowMs），再截客户区里首帧标记的中心 4×4 像素，变成就绪色 #00E676 的时刻是 firstFrameMs。readyLineMs 是收到程序 stdout「BENCH ready」的时刻（只作参考，不代表上屏）。",
+    "desktopDisplayed": true,
+    "primary": "firstFrameMs",
+    "rounds": 5,
+    "samples": [
+      {
+        "round": 0,
+        "windowMs": 321.6182,
+        "firstFrameMs": 528.7591,
+        "readyLineMs": 373.1822,
+        "appMainToReadyMs": 365.1747,
+        "launchToMainMs": 7.9326,
+        "appInitMs": 28.1627,
+        "appWindowCreateMs": 190.4436,
+        "appLoadPageMs": 88.5722,
+        "appBuildContentMs": 57.9962,
+        "ime": {
+          "sogouLoaded": false,
+          "msImeLoaded": false,
+          "totalModules": 84,
+          "processes": [
+            {
+              "pid": 29424,
+              "name": "sciter_bench.exe",
+              "modules": 84,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "chrome.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 1,
+        "windowMs": 317.5655,
+        "firstFrameMs": 516.8208,
+        "readyLineMs": 366.8958,
+        "appMainToReadyMs": 359.2893,
+        "launchToMainMs": 7.5608,
+        "appInitMs": 31.4228,
+        "appWindowCreateMs": 165.7977,
+        "appLoadPageMs": 88.6169,
+        "appBuildContentMs": 73.4519,
+        "ime": {
+          "sogouLoaded": false,
+          "msImeLoaded": false,
+          "totalModules": 84,
+          "processes": [
+            {
+              "pid": 62372,
+              "name": "sciter_bench.exe",
+              "modules": 84,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "chrome.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 2,
+        "windowMs": 315.0447,
+        "firstFrameMs": 505.0633,
+        "readyLineMs": 351.0283,
+        "appMainToReadyMs": 341.7095,
+        "launchToMainMs": 9.2562,
+        "appInitMs": 31.0214,
+        "appWindowCreateMs": 165.6202,
+        "appLoadPageMs": 93.0958,
+        "appBuildContentMs": 51.9721,
+        "ime": {
+          "sogouLoaded": false,
+          "msImeLoaded": false,
+          "totalModules": 84,
+          "processes": [
+            {
+              "pid": 21628,
+              "name": "sciter_bench.exe",
+              "modules": 84,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "chrome.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 3,
+        "windowMs": 337.6826,
+        "firstFrameMs": 539.166,
+        "readyLineMs": 372.3038,
+        "appMainToReadyMs": 362.3829,
+        "launchToMainMs": 9.8487,
+        "appInitMs": 29.374,
+        "appWindowCreateMs": 166.4073,
+        "appLoadPageMs": 112.2761,
+        "appBuildContentMs": 54.3255,
+        "ime": {
+          "sogouLoaded": false,
+          "msImeLoaded": false,
+          "totalModules": 84,
+          "processes": [
+            {
+              "pid": 51544,
+              "name": "sciter_bench.exe",
+              "modules": 84,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "chrome.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      },
+      {
+        "round": 4,
+        "windowMs": 302.3488,
+        "firstFrameMs": 506.4413,
+        "readyLineMs": 347.7047,
+        "appMainToReadyMs": 338.5138,
+        "launchToMainMs": 9.1299,
+        "appInitMs": 31.2658,
+        "appWindowCreateMs": 166.3822,
+        "appLoadPageMs": 89.2941,
+        "appBuildContentMs": 51.5717,
+        "ime": {
+          "sogouLoaded": false,
+          "msImeLoaded": false,
+          "totalModules": 84,
+          "processes": [
+            {
+              "pid": 60812,
+              "name": "sciter_bench.exe",
+              "modules": 84,
+              "sogouModules": 0,
+              "sogouMappedFiles": 0,
+              "msImeModules": 0
+            }
+          ],
+          "mode": "natural",
+          "foreground": {
+            "process": "chrome.exe",
+            "isBench": false
+          }
+        },
+        "exitCode": 0
+      }
+    ],
+    "median": {
+      "windowMs": 317.5655,
+      "firstFrameMs": 516.8208,
+      "readyLineMs": 366.8958,
+      "appMainToReadyMs": 359.2893,
+      "launchToMainMs": 9.1299,
+      "appInitMs": 31.0214,
+      "appWindowCreateMs": 166.3822,
+      "appLoadPageMs": 89.2941,
+      "appBuildContentMs": 54.3255,
+      "appReadyIpcMs": null
+    },
+    "medianExcludingFirst": {
+      "windowMs": 316.3051,
+      "firstFrameMs": 511.63104999999996,
+      "readyLineMs": 358.96205
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T15:15:35+0000",
+    "cpuPercent": 8.8,
+    "virtualBoxCpuPercentOfOneCore": 100.9,
+    "availableMemoryMiB": 5947,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "chrome.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      9,
+      1048
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "framework": {
+    "key": "avalonia-aot",
+    "name": "Avalonia（NativeAOT）",
+    "version": "12.2.2",
+    "packages": []
+  },
+  "metric": "startup",
+  "date": "2026-12-23",
+  "durationSeconds": 6.9,
+  "bench": {
+    "commit": "d56b79f38e73392be62d7418466bd66ab9cb555c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T09:26:32+0800",
+    "cpuPercent": 14.6,
+    "availableMemoryMiB": 6607,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "每轮新起进程（文件缓存是热的：没有管理员权限，清不掉系统缓存；第 1 轮单独看）。启动前记 QPC；外部每轮询一次找进程树里标题为 Bench 的可见窗口（windowMs），再截客户区里首帧标记的中心 4×4 像素，变成就绪色 #00E676 的时刻是 firstFrameMs。readyLineMs 是收到程序 stdout「BENCH ready」的时刻（只作参考，不代表上屏）。",
+    "desktopDisplayed": false,
+    "primary": "readyLineMs",
+    "rounds": 5,
+    "samples": [
+      {
+        "round": 0,
+        "windowMs": 256.4158,
+        "readyLineMs": 261.0471,
+        "appMainToReadyMs": 234.1535,
+        "launchToMainMs": 26.8011,
+        "appInitMs": 182.9612,
+        "appWindowCreateMs": 14.4564,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 2.4698,
+        "exitCode": 0
+      },
+      {
+        "round": 1,
+        "windowMs": 259.7801,
+        "readyLineMs": 261.3661,
+        "appMainToReadyMs": 238.6571,
+        "launchToMainMs": 22.6613,
+        "appInitMs": 194.5371,
+        "appWindowCreateMs": 12.9061,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 2.4094,
+        "exitCode": 0
+      },
+      {
+        "round": 2,
+        "windowMs": 346.4641,
+        "readyLineMs": 345.1899,
+        "appMainToReadyMs": 315.1498,
+        "launchToMainMs": 22.9511,
+        "appInitMs": 241.7602,
+        "appWindowCreateMs": 30.0703,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 4.2971,
+        "exitCode": 0
+      },
+      {
+        "round": 3,
+        "windowMs": 280.8834,
+        "readyLineMs": 280.2324,
+        "appMainToReadyMs": 256.7698,
+        "launchToMainMs": 22.493,
+        "appInitMs": 211.2735,
+        "appWindowCreateMs": 13.3487,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 2.4089,
+        "exitCode": 0
+      },
+      {
+        "round": 4,
+        "windowMs": 282.3682,
+        "readyLineMs": 281.2882,
+        "appMainToReadyMs": 256.7852,
+        "launchToMainMs": 21.48,
+        "appInitMs": 210.8945,
+        "appWindowCreateMs": 12.8835,
+        "appLoadPageMs": 0.0,
+        "appBuildContentMs": 2.5373,
+        "exitCode": 0
+      }
+    ],
+    "median": {
+      "windowMs": 280.8834,
+      "firstFrameMs": null,
+      "readyLineMs": 280.2324,
+      "appMainToReadyMs": 256.7698,
+      "launchToMainMs": 22.6613,
+      "appInitMs": 210.8945,
+      "appWindowCreateMs": 13.3487,
+      "appLoadPageMs": 0.0,
+      "appBuildContentMs": 2.4698,
+      "appReadyIpcMs": null
+    },
+    "medianExcludingFirst": {
+      "windowMs": 281.6258,
+      "firstFrameMs": null,
+      "readyLineMs": 280.76030000000003
+    },
+    "outliers": [
+      {
+        "round": 2,
+        "seq": null,
+        "key": "appWindowCreateMs",
+        "value": 30.0703,
+        "median": 13.3487
+      },
+      {
+        "round": 2,
+        "seq": null,
+        "key": "appBuildContentMs",
+        "value": 4.2971,
+        "median": 2.4698
+      }
+    ]
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T09:26:40+0800",
+    "cpuPercent": 13.6,
+    "availableMemoryMiB": 6617,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": "桌面画面不在合成，等待超时"
+    },
+    {
+      "note": "--no-desktop-ok：桌面不在合成，只有程序内各段"
+    }
+  ]
+}

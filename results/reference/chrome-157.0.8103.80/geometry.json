@@ -1,0 +1,1861 @@
+{
+  "chrome": "157.0.8103.80",
+  "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "date": "2026-12-19",
+  "viewport": [
+    1280,
+    800
+  ],
+  "dpr": 1,
+  "launch": "Playwright headless, --force-color-profile=srgb, no --hide-scrollbars",
+  "cases": {
+    "dashboard-light": {
+      "png": "dashboard-light.png",
+      "scrollbarWidth": 15,
+      "fonts": [
+        "Bench Sans 400 loaded",
+        "Bench Sans 600 loaded"
+      ],
+      "data": {
+        "initialMatches": true,
+        "afterUpdate1Matches": true
+      },
+      "dom": {
+        "topbar": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "sidebar": [
+          0,
+          56,
+          220,
+          744
+        ],
+        "nav-active": [
+          12,
+          72,
+          196,
+          40
+        ],
+        "marker-ready": [
+          1244,
+          20,
+          16,
+          16
+        ],
+        "marker-update": [
+          1220,
+          20,
+          16,
+          16
+        ],
+        "main-bg": [
+          220,
+          56,
+          1060,
+          744
+        ],
+        "card-1": [
+          244,
+          80,
+          241,
+          96
+        ],
+        "card-2": [
+          501,
+          80,
+          241,
+          96
+        ],
+        "card-3": [
+          758,
+          80,
+          241,
+          96
+        ],
+        "card-4": [
+          1015,
+          80,
+          241,
+          96
+        ],
+        "table-head": [
+          244,
+          200,
+          1012,
+          40
+        ],
+        "table-body": [
+          244,
+          240,
+          1012,
+          536
+        ],
+        "row-selected": [
+          244,
+          304,
+          997,
+          32
+        ]
+      },
+      "segmented": {
+        "topbar": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "sidebar": [
+          0,
+          56,
+          220,
+          744
+        ],
+        "nav-active": [
+          12,
+          72,
+          196,
+          40
+        ],
+        "marker-ready": [
+          1244,
+          20,
+          16,
+          16
+        ],
+        "marker-update": [
+          1220,
+          20,
+          16,
+          16
+        ],
+        "main-bg": [
+          220,
+          56,
+          1060,
+          744
+        ],
+        "card-1": [
+          244,
+          80,
+          241,
+          96
+        ],
+        "card-2": [
+          501,
+          80,
+          241,
+          96
+        ],
+        "card-3": [
+          758,
+          80,
+          241,
+          96
+        ],
+        "card-4": [
+          1015,
+          80,
+          241,
+          96
+        ],
+        "table-head": [
+          244,
+          200,
+          1012,
+          40
+        ],
+        "table-body": [
+          244,
+          240,
+          997,
+          536
+        ],
+        "row-selected": [
+          244,
+          304,
+          997,
+          32
+        ]
+      },
+      "checks": [
+        {
+          "key": "topbar",
+          "expected": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "segmented": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "domBlock": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "sidebar",
+          "expected": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "segmented": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "domBlock": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "nav-active",
+          "expected": [
+            12,
+            72,
+            196,
+            40
+          ],
+          "segmented": [
+            12,
+            72,
+            196,
+            40
+          ],
+          "domBlock": [
+            12,
+            72,
+            196,
+            40
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "marker-ready",
+          "expected": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "segmented": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "domBlock": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "marker-update",
+          "expected": [
+            1220,
+            20,
+            16,
+            16
+          ],
+          "segmented": [
+            1220,
+            20,
+            16,
+            16
+          ],
+          "domBlock": [
+            1220,
+            20,
+            16,
+            16
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "main-bg",
+          "expected": [
+            220,
+            56,
+            1060,
+            744
+          ],
+          "segmented": [
+            220,
+            56,
+            1060,
+            744
+          ],
+          "domBlock": [
+            220,
+            56,
+            1060,
+            744
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "card-1",
+          "expected": [
+            244,
+            80,
+            241,
+            96
+          ],
+          "segmented": [
+            244,
+            80,
+            241,
+            96
+          ],
+          "domBlock": [
+            244,
+            80,
+            241,
+            96
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "card-2",
+          "expected": [
+            501,
+            80,
+            241,
+            96
+          ],
+          "segmented": [
+            501,
+            80,
+            241,
+            96
+          ],
+          "domBlock": [
+            501,
+            80,
+            241,
+            96
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "card-3",
+          "expected": [
+            758,
+            80,
+            241,
+            96
+          ],
+          "segmented": [
+            758,
+            80,
+            241,
+            96
+          ],
+          "domBlock": [
+            758,
+            80,
+            241,
+            96
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "card-4",
+          "expected": [
+            1015,
+            80,
+            241,
+            96
+          ],
+          "segmented": [
+            1015,
+            80,
+            241,
+            96
+          ],
+          "domBlock": [
+            1015,
+            80,
+            241,
+            96
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "table-head",
+          "expected": [
+            244,
+            200,
+            1012,
+            40
+          ],
+          "segmented": [
+            244,
+            200,
+            1012,
+            40
+          ],
+          "domBlock": [
+            244,
+            200,
+            1012,
+            40
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "table-body",
+          "expected": [
+            244,
+            240,
+            997,
+            536
+          ],
+          "segmented": [
+            244,
+            240,
+            997,
+            536
+          ],
+          "domBlock": [
+            244,
+            240,
+            997,
+            536
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "row-selected",
+          "expected": [
+            244,
+            304,
+            997,
+            32
+          ],
+          "segmented": [
+            244,
+            304,
+            997,
+            32
+          ],
+          "domBlock": [
+            244,
+            304,
+            997,
+            32
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        }
+      ]
+    },
+    "settings-light": {
+      "png": "settings-light.png",
+      "scrollbarWidth": 0,
+      "fonts": [
+        "Bench Sans 400 loaded",
+        "Bench Sans 600 loaded"
+      ],
+      "data": null,
+      "dom": {
+        "topbar": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "sidebar": [
+          0,
+          56,
+          220,
+          744
+        ],
+        "nav-active": [
+          12,
+          116,
+          196,
+          40
+        ],
+        "marker-ready": [
+          1244,
+          20,
+          16,
+          16
+        ],
+        "panel": [
+          244,
+          80,
+          640,
+          526
+        ],
+        "input-name": [
+          268,
+          178,
+          592,
+          36
+        ],
+        "input-email": [
+          268,
+          260,
+          592,
+          36
+        ],
+        "email-hint": [
+          268,
+          302,
+          592,
+          28
+        ],
+        "select": [
+          268,
+          376,
+          280,
+          36
+        ],
+        "switch": [
+          816,
+          432,
+          44,
+          24
+        ],
+        "knob": [
+          840,
+          436,
+          16,
+          16
+        ],
+        "slider-rest": [
+          268,
+          514,
+          592,
+          6
+        ],
+        "slider-fill": [
+          268,
+          514,
+          296,
+          6
+        ],
+        "slider-thumb": [
+          555,
+          508,
+          18,
+          18
+        ],
+        "btn-primary": [
+          268,
+          546,
+          96,
+          36
+        ],
+        "btn-secondary": [
+          376,
+          546,
+          96,
+          36
+        ]
+      },
+      "segmented": {
+        "topbar": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "sidebar": [
+          0,
+          56,
+          220,
+          744
+        ],
+        "nav-active": [
+          12,
+          116,
+          196,
+          40
+        ],
+        "marker-ready": [
+          1244,
+          20,
+          16,
+          16
+        ],
+        "panel": [
+          244,
+          80,
+          640,
+          526
+        ],
+        "input-name": [
+          269,
+          179,
+          590,
+          34
+        ],
+        "input-email": [
+          269,
+          261,
+          590,
+          34
+        ],
+        "email-hint": [
+          268,
+          302,
+          592,
+          28
+        ],
+        "select": [
+          269,
+          377,
+          278,
+          34
+        ],
+        "switch": [
+          817,
+          432,
+          42,
+          24
+        ],
+        "knob": [
+          841,
+          437,
+          14,
+          14
+        ],
+        "slider-rest": [
+          573,
+          514,
+          287,
+          6
+        ],
+        "slider-fill": [
+          269,
+          514,
+          286,
+          6
+        ],
+        "slider-thumb": [
+          555,
+          509,
+          17,
+          16
+        ],
+        "btn-primary": [
+          268,
+          546,
+          96,
+          36
+        ],
+        "btn-secondary": [
+          376,
+          546,
+          96,
+          36
+        ]
+      },
+      "checks": [
+        {
+          "key": "topbar",
+          "expected": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "segmented": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "domBlock": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "sidebar",
+          "expected": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "segmented": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "domBlock": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "nav-active",
+          "expected": [
+            12,
+            116,
+            196,
+            40
+          ],
+          "segmented": [
+            12,
+            116,
+            196,
+            40
+          ],
+          "domBlock": [
+            12,
+            116,
+            196,
+            40
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "marker-ready",
+          "expected": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "segmented": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "domBlock": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "panel",
+          "expected": [
+            244,
+            80,
+            640,
+            526
+          ],
+          "segmented": [
+            244,
+            80,
+            640,
+            526
+          ],
+          "domBlock": [
+            244,
+            80,
+            640,
+            526
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "input-name",
+          "expected": [
+            269,
+            179,
+            590,
+            34
+          ],
+          "segmented": [
+            269,
+            179,
+            590,
+            34
+          ],
+          "domBlock": [
+            269,
+            179,
+            590,
+            34
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "input-email",
+          "expected": [
+            269,
+            261,
+            590,
+            34
+          ],
+          "segmented": [
+            269,
+            261,
+            590,
+            34
+          ],
+          "domBlock": [
+            269,
+            261,
+            590,
+            34
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "email-hint",
+          "expected": [
+            268,
+            302,
+            592,
+            28
+          ],
+          "segmented": [
+            268,
+            302,
+            592,
+            28
+          ],
+          "domBlock": [
+            268,
+            302,
+            592,
+            28
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "select",
+          "expected": [
+            269,
+            377,
+            278,
+            34
+          ],
+          "segmented": [
+            269,
+            377,
+            278,
+            34
+          ],
+          "domBlock": [
+            269,
+            377,
+            278,
+            34
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "switch",
+          "expected": [
+            816,
+            432,
+            44,
+            24
+          ],
+          "segmented": [
+            817,
+            432,
+            42,
+            24
+          ],
+          "domBlock": [
+            816,
+            432,
+            44,
+            24
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "knob",
+          "expected": [
+            840,
+            436,
+            16,
+            16
+          ],
+          "segmented": [
+            841,
+            437,
+            14,
+            14
+          ],
+          "domBlock": [
+            840,
+            436,
+            16,
+            16
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "slider-rest",
+          "expected": [
+            573,
+            514,
+            287,
+            6
+          ],
+          "segmented": [
+            573,
+            514,
+            287,
+            6
+          ],
+          "domBlock": [
+            268,
+            514,
+            592,
+            6
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "slider-fill",
+          "expected": [
+            268,
+            514,
+            287,
+            6
+          ],
+          "segmented": [
+            269,
+            514,
+            286,
+            6
+          ],
+          "domBlock": [
+            268,
+            514,
+            296,
+            6
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "slider-thumb",
+          "expected": [
+            555,
+            508,
+            18,
+            18
+          ],
+          "segmented": [
+            555,
+            509,
+            17,
+            16
+          ],
+          "domBlock": [
+            555,
+            508,
+            18,
+            18
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "btn-primary",
+          "expected": [
+            268,
+            546,
+            96,
+            36
+          ],
+          "segmented": [
+            268,
+            546,
+            96,
+            36
+          ],
+          "domBlock": [
+            268,
+            546,
+            96,
+            36
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "btn-secondary",
+          "expected": [
+            376,
+            546,
+            96,
+            36
+          ],
+          "segmented": [
+            376,
+            546,
+            96,
+            36
+          ],
+          "domBlock": [
+            376,
+            546,
+            96,
+            36
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        }
+      ]
+    },
+    "settings-dark": {
+      "png": "settings-dark.png",
+      "scrollbarWidth": 0,
+      "fonts": [
+        "Bench Sans 400 loaded",
+        "Bench Sans 600 loaded"
+      ],
+      "data": null,
+      "dom": {
+        "topbar": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "sidebar": [
+          0,
+          56,
+          220,
+          744
+        ],
+        "nav-active": [
+          12,
+          116,
+          196,
+          40
+        ],
+        "marker-ready": [
+          1244,
+          20,
+          16,
+          16
+        ],
+        "panel": [
+          244,
+          80,
+          640,
+          526
+        ],
+        "input-name": [
+          268,
+          178,
+          592,
+          36
+        ],
+        "input-email": [
+          268,
+          260,
+          592,
+          36
+        ],
+        "email-hint": [
+          268,
+          302,
+          592,
+          28
+        ],
+        "select": [
+          268,
+          376,
+          280,
+          36
+        ],
+        "switch": [
+          816,
+          432,
+          44,
+          24
+        ],
+        "knob": [
+          840,
+          436,
+          16,
+          16
+        ],
+        "slider-rest": [
+          268,
+          514,
+          592,
+          6
+        ],
+        "slider-fill": [
+          268,
+          514,
+          296,
+          6
+        ],
+        "slider-thumb": [
+          555,
+          508,
+          18,
+          18
+        ],
+        "btn-primary": [
+          268,
+          546,
+          96,
+          36
+        ],
+        "btn-secondary": [
+          376,
+          546,
+          96,
+          36
+        ]
+      },
+      "segmented": {
+        "topbar": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "sidebar": [
+          0,
+          56,
+          220,
+          744
+        ],
+        "nav-active": [
+          12,
+          116,
+          196,
+          40
+        ],
+        "marker-ready": [
+          1244,
+          20,
+          16,
+          16
+        ],
+        "panel": [
+          244,
+          80,
+          640,
+          526
+        ],
+        "input-name": [
+          269,
+          179,
+          590,
+          34
+        ],
+        "input-email": [
+          269,
+          261,
+          590,
+          34
+        ],
+        "email-hint": [
+          268,
+          302,
+          592,
+          28
+        ],
+        "select": [
+          269,
+          377,
+          278,
+          34
+        ],
+        "switch": [
+          816,
+          432,
+          44,
+          24
+        ],
+        "knob": [
+          841,
+          437,
+          14,
+          14
+        ],
+        "slider-rest": [
+          573,
+          514,
+          287,
+          6
+        ],
+        "slider-fill": [
+          269,
+          514,
+          286,
+          6
+        ],
+        "slider-thumb": [
+          555,
+          509,
+          17,
+          16
+        ],
+        "btn-primary": [
+          268,
+          546,
+          96,
+          36
+        ],
+        "btn-secondary": [
+          376,
+          546,
+          96,
+          36
+        ]
+      },
+      "checks": [
+        {
+          "key": "topbar",
+          "expected": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "segmented": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "domBlock": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "sidebar",
+          "expected": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "segmented": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "domBlock": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "nav-active",
+          "expected": [
+            12,
+            116,
+            196,
+            40
+          ],
+          "segmented": [
+            12,
+            116,
+            196,
+            40
+          ],
+          "domBlock": [
+            12,
+            116,
+            196,
+            40
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "marker-ready",
+          "expected": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "segmented": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "domBlock": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "panel",
+          "expected": [
+            244,
+            80,
+            640,
+            526
+          ],
+          "segmented": [
+            244,
+            80,
+            640,
+            526
+          ],
+          "domBlock": [
+            244,
+            80,
+            640,
+            526
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "input-name",
+          "expected": [
+            269,
+            179,
+            590,
+            34
+          ],
+          "segmented": [
+            269,
+            179,
+            590,
+            34
+          ],
+          "domBlock": [
+            269,
+            179,
+            590,
+            34
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "input-email",
+          "expected": [
+            269,
+            261,
+            590,
+            34
+          ],
+          "segmented": [
+            269,
+            261,
+            590,
+            34
+          ],
+          "domBlock": [
+            269,
+            261,
+            590,
+            34
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "email-hint",
+          "expected": [
+            268,
+            302,
+            592,
+            28
+          ],
+          "segmented": [
+            268,
+            302,
+            592,
+            28
+          ],
+          "domBlock": [
+            268,
+            302,
+            592,
+            28
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "select",
+          "expected": [
+            269,
+            377,
+            278,
+            34
+          ],
+          "segmented": [
+            269,
+            377,
+            278,
+            34
+          ],
+          "domBlock": [
+            269,
+            377,
+            278,
+            34
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "switch",
+          "expected": [
+            816,
+            432,
+            44,
+            24
+          ],
+          "segmented": [
+            816,
+            432,
+            44,
+            24
+          ],
+          "domBlock": [
+            816,
+            432,
+            44,
+            24
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "knob",
+          "expected": [
+            840,
+            436,
+            16,
+            16
+          ],
+          "segmented": [
+            841,
+            437,
+            14,
+            14
+          ],
+          "domBlock": [
+            840,
+            436,
+            16,
+            16
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "slider-rest",
+          "expected": [
+            573,
+            514,
+            287,
+            6
+          ],
+          "segmented": [
+            573,
+            514,
+            287,
+            6
+          ],
+          "domBlock": [
+            268,
+            514,
+            592,
+            6
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "slider-fill",
+          "expected": [
+            268,
+            514,
+            287,
+            6
+          ],
+          "segmented": [
+            269,
+            514,
+            286,
+            6
+          ],
+          "domBlock": [
+            268,
+            514,
+            296,
+            6
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "slider-thumb",
+          "expected": [
+            555,
+            508,
+            18,
+            18
+          ],
+          "segmented": [
+            555,
+            509,
+            17,
+            16
+          ],
+          "domBlock": [
+            555,
+            508,
+            18,
+            18
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "btn-primary",
+          "expected": [
+            268,
+            546,
+            96,
+            36
+          ],
+          "segmented": [
+            268,
+            546,
+            96,
+            36
+          ],
+          "domBlock": [
+            268,
+            546,
+            96,
+            36
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "btn-secondary",
+          "expected": [
+            376,
+            546,
+            96,
+            36
+          ],
+          "segmented": [
+            376,
+            546,
+            96,
+            36
+          ],
+          "domBlock": [
+            376,
+            546,
+            96,
+            36
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        }
+      ]
+    },
+    "log-light": {
+      "png": "log-light.png",
+      "scrollbarWidth": 15,
+      "fonts": [
+        "Bench Sans 400 loaded",
+        "Bench Sans 600 loaded"
+      ],
+      "data": null,
+      "dom": {
+        "topbar": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "sidebar": [
+          0,
+          56,
+          220,
+          744
+        ],
+        "nav-active": [
+          12,
+          160,
+          196,
+          40
+        ],
+        "marker-ready": [
+          1244,
+          20,
+          16,
+          16
+        ],
+        "log-head": [
+          244,
+          80,
+          1012,
+          36
+        ],
+        "log-body": [
+          244,
+          116,
+          1012,
+          660
+        ]
+      },
+      "segmented": {
+        "topbar": [
+          0,
+          0,
+          1280,
+          56
+        ],
+        "sidebar": [
+          0,
+          56,
+          220,
+          744
+        ],
+        "nav-active": [
+          12,
+          160,
+          196,
+          40
+        ],
+        "marker-ready": [
+          1244,
+          20,
+          16,
+          16
+        ],
+        "log-head": [
+          244,
+          80,
+          1012,
+          36
+        ],
+        "log-body": [
+          244,
+          116,
+          997,
+          660
+        ]
+      },
+      "checks": [
+        {
+          "key": "topbar",
+          "expected": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "segmented": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "domBlock": [
+            0,
+            0,
+            1280,
+            56
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "sidebar",
+          "expected": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "segmented": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "domBlock": [
+            0,
+            56,
+            220,
+            744
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "nav-active",
+          "expected": [
+            12,
+            160,
+            196,
+            40
+          ],
+          "segmented": [
+            12,
+            160,
+            196,
+            40
+          ],
+          "domBlock": [
+            12,
+            160,
+            196,
+            40
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "marker-ready",
+          "expected": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "segmented": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "domBlock": [
+            1244,
+            20,
+            16,
+            16
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "log-head",
+          "expected": [
+            244,
+            80,
+            1012,
+            36
+          ],
+          "segmented": [
+            244,
+            80,
+            1012,
+            36
+          ],
+          "domBlock": [
+            244,
+            80,
+            1012,
+            36
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        },
+        {
+          "key": "log-body",
+          "expected": [
+            244,
+            116,
+            997,
+            660
+          ],
+          "segmented": [
+            244,
+            116,
+            997,
+            660
+          ],
+          "domBlock": [
+            244,
+            116,
+            997,
+            660
+          ],
+          "segmentedMatches": true,
+          "domMatches": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,138 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="bench.App"
+             RequestedThemeVariant="Light">
+    <!-- 设计稿的颜色（reference/bench.css 的 :root 与 :root[data-theme="dark"]；spec/SPEC.md §3.5）放在主题字典里，
+         浅 / 深两套由 RequestedThemeVariant（theme 命令行参数，见 App.axaml.cs）选择；Fluent 控件跟随同一个主题变体。 -->
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                <SolidColorBrush x:Key="BenchMainBg" Color="#F5F7FA"/>
+                <SolidColorBrush x:Key="BenchTopbarBg" Color="#1E293B"/>
+                <SolidColorBrush x:Key="BenchTopbarFg" Color="#F8FAFC"/>
+                <SolidColorBrush x:Key="BenchSidebarBg" Color="#E9EDF3"/>
+                <SolidColorBrush x:Key="BenchNavFg" Color="#334155"/>
+                <SolidColorBrush x:Key="BenchNavActiveBg" Color="#C7D7FE"/>
+                <SolidColorBrush x:Key="BenchNavActiveFg" Color="#1E3A8A"/>
+                <SolidColorBrush x:Key="BenchCard1" Color="#DBEAFE"/>
+                <SolidColorBrush x:Key="BenchCard2" Color="#DCFCE7"/>
+                <SolidColorBrush x:Key="BenchCard3" Color="#FEF3C7"/>
+                <SolidColorBrush x:Key="BenchCard4" Color="#FCE7F3"/>
+                <SolidColorBrush x:Key="BenchCardLabel" Color="#475569"/>
+                <SolidColorBrush x:Key="BenchCardValue" Color="#0F172A"/>
+                <SolidColorBrush x:Key="BenchTableBg" Color="#FFFFFF"/>
+                <SolidColorBrush x:Key="BenchTableHeadBg" Color="#DDE3EC"/>
+                <SolidColorBrush x:Key="BenchTableHeadFg" Color="#334155"/>
+                <SolidColorBrush x:Key="BenchRowFg" Color="#1E293B"/>
+                <SolidColorBrush x:Key="BenchRowLine" Color="#EEF1F5"/>
+                <SolidColorBrush x:Key="BenchRowSelected" Color="#FDE68A"/>
+                <SolidColorBrush x:Key="BenchPanelBg" Color="#FFFFFF"/>
+                <SolidColorBrush x:Key="BenchTitleFg" Color="#0F172A"/>
+                <SolidColorBrush x:Key="BenchLabelFg" Color="#334155"/>
+                <SolidColorBrush x:Key="BenchInputBg" Color="#F1F5F9"/>
+                <SolidColorBrush x:Key="BenchInputBorder" Color="#CBD5E1"/>
+                <SolidColorBrush x:Key="BenchInputFg" Color="#0F172A"/>
+                <SolidColorBrush x:Key="BenchInvalidBg" Color="#FEF2F2"/>
+                <SolidColorBrush x:Key="BenchInvalidBorder" Color="#DC2626"/>
+                <SolidColorBrush x:Key="BenchHintBg" Color="#FEE2E2"/>
+                <SolidColorBrush x:Key="BenchHintFg" Color="#B91C1C"/>
+                <SolidColorBrush x:Key="BenchSelectBg" Color="#EEF2FF"/>
+                <SolidColorBrush x:Key="BenchSelectBorder" Color="#C7D2FE"/>
+                <SolidColorBrush x:Key="BenchSelectFg" Color="#1E1B4B"/>
+                <SolidColorBrush x:Key="BenchSwitchOn" Color="#16A34A"/>
+                <SolidColorBrush x:Key="BenchSwitchOff" Color="#94A3B8"/>
+                <SolidColorBrush x:Key="BenchKnob" Color="#FAFAF9"/>
+                <SolidColorBrush x:Key="BenchSliderTrack" Color="#E2E8F0"/>
+                <SolidColorBrush x:Key="BenchSliderFill" Color="#7C3AED"/>
+                <SolidColorBrush x:Key="BenchSliderThumb" Color="#5B21B6"/>
+                <SolidColorBrush x:Key="BenchMutedFg" Color="#475569"/>
+                <SolidColorBrush x:Key="BenchPrimaryBg" Color="#2563EB"/>
+                <SolidColorBrush x:Key="BenchPrimaryFg" Color="#FFFFFF"/>
+                <SolidColorBrush x:Key="BenchSecondaryBg" Color="#E5E7EB"/>
+                <SolidColorBrush x:Key="BenchSecondaryFg" Color="#1F2937"/>
+                <SolidColorBrush x:Key="BenchLogBg" Color="#0F172A"/>
+                <SolidColorBrush x:Key="BenchLogHeadBg" Color="#172033"/>
+                <SolidColorBrush x:Key="BenchLogHeadFg" Color="#E2E8F0"/>
+                <SolidColorBrush x:Key="BenchLogCountFg" Color="#94A3B8"/>
+                <SolidColorBrush x:Key="BenchLogTime" Color="#64748B"/>
+                <SolidColorBrush x:Key="BenchLogMsg" Color="#CBD5E1"/>
+                <SolidColorBrush x:Key="BenchLvInfo" Color="#38BDF8"/>
+                <SolidColorBrush x:Key="BenchLvDebug" Color="#94A3B8"/>
+                <SolidColorBrush x:Key="BenchLvWarn" Color="#FBBF24"/>
+                <SolidColorBrush x:Key="BenchLvError" Color="#F87171"/>
+                <SolidColorBrush x:Key="BenchMarkerReady" Color="#00E676"/>
+                <SolidColorBrush x:Key="BenchMarkerEven" Color="#2979FF"/>
+                <SolidColorBrush x:Key="BenchMarkerOdd" Color="#FF9100"/>
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                <SolidColorBrush x:Key="BenchMainBg" Color="#0B1220"/>
+                <SolidColorBrush x:Key="BenchTopbarBg" Color="#020617"/>
+                <SolidColorBrush x:Key="BenchTopbarFg" Color="#E2E8F0"/>
+                <SolidColorBrush x:Key="BenchSidebarBg" Color="#111827"/>
+                <SolidColorBrush x:Key="BenchNavFg" Color="#CBD5E1"/>
+                <SolidColorBrush x:Key="BenchNavActiveBg" Color="#1E3A8A"/>
+                <SolidColorBrush x:Key="BenchNavActiveFg" Color="#DBEAFE"/>
+                <SolidColorBrush x:Key="BenchCard1" Color="#DBEAFE"/>
+                <SolidColorBrush x:Key="BenchCard2" Color="#DCFCE7"/>
+                <SolidColorBrush x:Key="BenchCard3" Color="#FEF3C7"/>
+                <SolidColorBrush x:Key="BenchCard4" Color="#FCE7F3"/>
+                <SolidColorBrush x:Key="BenchCardLabel" Color="#475569"/>
+                <SolidColorBrush x:Key="BenchCardValue" Color="#0F172A"/>
+                <SolidColorBrush x:Key="BenchTableBg" Color="#FFFFFF"/>
+                <SolidColorBrush x:Key="BenchTableHeadBg" Color="#DDE3EC"/>
+                <SolidColorBrush x:Key="BenchTableHeadFg" Color="#334155"/>
+                <SolidColorBrush x:Key="BenchRowFg" Color="#1E293B"/>
+                <SolidColorBrush x:Key="BenchRowLine" Color="#EEF1F5"/>
+                <SolidColorBrush x:Key="BenchRowSelected" Color="#FDE68A"/>
+                <SolidColorBrush x:Key="BenchPanelBg" Color="#1E293B"/>
+                <SolidColorBrush x:Key="BenchTitleFg" Color="#F1F5F9"/>
+                <SolidColorBrush x:Key="BenchLabelFg" Color="#CBD5E1"/>
+                <SolidColorBrush x:Key="BenchInputBg" Color="#0F172A"/>
+                <SolidColorBrush x:Key="BenchInputBorder" Color="#334155"/>
+                <SolidColorBrush x:Key="BenchInputFg" Color="#E2E8F0"/>
+                <SolidColorBrush x:Key="BenchInvalidBg" Color="#2A1215"/>
+                <SolidColorBrush x:Key="BenchInvalidBorder" Color="#F87171"/>
+                <SolidColorBrush x:Key="BenchHintBg" Color="#450A0A"/>
+                <SolidColorBrush x:Key="BenchHintFg" Color="#FCA5A5"/>
+                <SolidColorBrush x:Key="BenchSelectBg" Color="#1E1B4B"/>
+                <SolidColorBrush x:Key="BenchSelectBorder" Color="#3730A3"/>
+                <SolidColorBrush x:Key="BenchSelectFg" Color="#E0E7FF"/>
+                <SolidColorBrush x:Key="BenchSwitchOn" Color="#22C55E"/>
+                <SolidColorBrush x:Key="BenchSwitchOff" Color="#475569"/>
+                <SolidColorBrush x:Key="BenchKnob" Color="#F8FAFC"/>
+                <SolidColorBrush x:Key="BenchSliderTrack" Color="#334155"/>
+                <SolidColorBrush x:Key="BenchSliderFill" Color="#A78BFA"/>
+                <SolidColorBrush x:Key="BenchSliderThumb" Color="#8B5CF6"/>
+                <SolidColorBrush x:Key="BenchMutedFg" Color="#94A3B8"/>
+                <SolidColorBrush x:Key="BenchPrimaryBg" Color="#3B82F6"/>
+                <SolidColorBrush x:Key="BenchPrimaryFg" Color="#FFFFFF"/>
+                <SolidColorBrush x:Key="BenchSecondaryBg" Color="#374151"/>
+                <SolidColorBrush x:Key="BenchSecondaryFg" Color="#F3F4F6"/>
+                <SolidColorBrush x:Key="BenchLogBg" Color="#0F172A"/>
+                <SolidColorBrush x:Key="BenchLogHeadBg" Color="#172033"/>
+                <SolidColorBrush x:Key="BenchLogHeadFg" Color="#E2E8F0"/>
+                <SolidColorBrush x:Key="BenchLogCountFg" Color="#94A3B8"/>
+                <SolidColorBrush x:Key="BenchLogTime" Color="#64748B"/>
+                <SolidColorBrush x:Key="BenchLogMsg" Color="#CBD5E1"/>
+                <SolidColorBrush x:Key="BenchLvInfo" Color="#38BDF8"/>
+                <SolidColorBrush x:Key="BenchLvDebug" Color="#94A3B8"/>
+                <SolidColorBrush x:Key="BenchLvWarn" Color="#FBBF24"/>
+                <SolidColorBrush x:Key="BenchLvError" Color="#F87171"/>
+                <SolidColorBrush x:Key="BenchMarkerReady" Color="#00E676"/>
+                <SolidColorBrush x:Key="BenchMarkerEven" Color="#2979FF"/>
+                <SolidColorBrush x:Key="BenchMarkerOdd" Color="#FF9100"/>
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+            <!-- 字体：同一份 assets/fonts，作为 AvaloniaResource 嵌入（avares://），家族 Bench Sans（400 / 600） -->
+            <FontFamily x:Key="BenchFont">avares://bench/Assets/Fonts#Bench Sans</FontFamily>
+            <!-- Fluent 控件用的字体资源也指到同一个家族（弹出层、下拉项等不继承窗口字体时用） -->
+            <FontFamily x:Key="ContentControlThemeFontFamily">avares://bench/Assets/Fonts#Bench Sans</FontFamily>
+        </ResourceDictionary>
+    </Application.Resources>
+
+    <Application.Styles>
+        <Fluent2Theme />
+        <StyleInclude Source="avares://bench/Styles/Common.axaml" />
+    </Application.Styles>
+</Application>

@@ -1,0 +1,46 @@
+[
+  {
+    "time": "2026-12-23T15:16:02+0000",
+    "cpuPercent": 11.0,
+    "virtualBoxCpuPercentOfOneCore": 103.9,
+    "availableMemoryMiB": 5998,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      428,
+      0
+    ],
+    "note": "tauri natural startup,update,scroll,fidelity 开测前",
+    "strayBenchProcesses": []
+  },
+  {
+    "time": "2026-12-23T15:58:19+0000",
+    "cpuPercent": 8.3,
+    "virtualBoxCpuPercentOfOneCore": 103.6,
+    "availableMemoryMiB": 5960,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      1306,
+      0
+    ],
+    "note": "tauri natural update,scroll,fidelity 开测前",
+    "strayBenchProcesses": []
+  }
+]

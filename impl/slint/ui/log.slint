@@ -1,0 +1,51 @@
+// ③ 日志流（spec/SPEC.md §3.4）：标题条 + 官方 std-widgets 的 ListView（只实例化可见行）。
+import { ListView } from "std-widgets.slint";
+import { Theme } from "theme.slint";
+
+export struct LogRow {
+    time: string,
+    level: string,
+    message: string,
+}
+
+export component Log inherits Rectangle {
+    in property <[LogRow]> rows;
+    in property <string> count-text: "0 行";
+
+    // 滚到最后一行：ListView 自带的 ensure-row-visible（1.19 的文档里的函数）
+    public function scroll-to-end() {
+        list.ensure-row-visible(root.rows.length - 1, ScrollBehavior.instant);
+    }
+
+    // 日志面板 [244, 80, 1012, 696]：圆角 8、裁切
+    Rectangle {
+        x: 244px; y: 80px; width: 1012px; height: 696px;
+        border-radius: 8px; clip: true;
+        background: Theme.log-bg;
+        // 标题条 [244, 80, 1012, 36]
+        Rectangle {
+            x: 0px; y: 0px; width: parent.width; height: 36px;
+            background: Theme.log-head-bg;
+            Text { x: 12px; y: 0px; width: 400px; height: 36px; text: "实时日志";
+                font-family: Theme.font; font-size: 13px; font-weight: 600; color: Theme.log-head-fg; vertical-alignment: center; }
+            Text { x: parent.width - 12px - 300px; y: 0px; width: 300px; height: 36px; text: root.count-text;
+                font-family: Theme.font; font-size: 13px; color: Theme.log-count-fg;
+                horizontal-alignment: right; vertical-alignment: center; }
+        }
+        // 日志区 [244, 116, 1012, 660]：上下内边距 6、左右 12；每行高 20
+        list := ListView {
+            x: 0px; y: 42px; width: parent.width; height: 648px;
+            for r in root.rows : Rectangle {
+                height: 20px;
+                width: parent.width;
+                Text { x: 12px; width: 104px; height: 20px; text: r.time;
+                    font-family: Theme.font; font-size: 13px; color: Theme.log-time; vertical-alignment: center; }
+                Text { x: 116px; width: 56px; height: 20px; text: r.level;
+                    font-family: Theme.font; font-size: 13px; font-weight: 600; vertical-alignment: center;
+                    color: r.level == "INFO" ? Theme.lv-info : (r.level == "DEBUG" ? Theme.lv-debug : (r.level == "WARN" ? Theme.lv-warn : Theme.lv-error)); }
+                Text { x: 172px; width: max(parent.width - 172px - 12px, 0px); height: 20px; text: r.message;
+                    font-family: Theme.font; font-size: 13px; color: Theme.log-msg; vertical-alignment: center; }
+            }
+        }
+    }
+}

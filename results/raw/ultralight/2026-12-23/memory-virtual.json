@@ -1,0 +1,106 @@
+{
+  "framework": {
+    "key": "ultralight",
+    "name": "Ultralight",
+    "version": "2.0.0-beta.3",
+    "packages": []
+  },
+  "metric": "memory-virtual",
+  "date": "2026-12-23",
+  "durationSeconds": 33.6,
+  "bench": {
+    "commit": "c22b2f0de4bce04c069b04047705376f8e4ff9cd",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T14:00:44+0800",
+    "cpuPercent": 9.2,
+    "availableMemoryMiB": 6799,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "就绪（BENCH ready 且窗口出现）后再等 5 s，按进程树（psutil 递归子进程）求和：privateBytes = 私有提交（PROCESS_MEMORY_COUNTERS_EX.PrivateUsage），workingSet = 工作集，privateWorkingSet = 只属于本进程的工作集页（psutil uss）。",
+    "rounds": 5,
+    "cases": {
+      "dashboard 10k rows (virtual window)": {
+        "samples": [
+          {
+            "privateBytes": 179384320,
+            "workingSet": 137793536,
+            "privateWorkingSet": 92811264,
+            "processes": 1,
+            "round": 0
+          },
+          {
+            "privateBytes": 177864704,
+            "workingSet": 137183232,
+            "privateWorkingSet": 92217344,
+            "processes": 1,
+            "round": 1
+          },
+          {
+            "privateBytes": 178741248,
+            "workingSet": 137334784,
+            "privateWorkingSet": 92364800,
+            "processes": 1,
+            "round": 2
+          },
+          {
+            "privateBytes": 179855360,
+            "workingSet": 137060352,
+            "privateWorkingSet": 92090368,
+            "processes": 1,
+            "round": 3
+          },
+          {
+            "privateBytes": 178970624,
+            "workingSet": 138289152,
+            "privateWorkingSet": 93319168,
+            "processes": 1,
+            "round": 4
+          }
+        ],
+        "median": {
+          "privateBytes": 178970624,
+          "workingSet": 137334784,
+          "privateWorkingSet": 92364800,
+          "processes": 1
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T14:01:19+0800",
+    "cpuPercent": 7.2,
+    "availableMemoryMiB": 6795,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

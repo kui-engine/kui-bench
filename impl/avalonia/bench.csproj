@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- kui-bench 的 Avalonia 实现：官方模板 avalonia.mvvm（Avalonia.Templates 12.2.2，CommunityToolkit.Mvvm，net10.0）。
+       与模板的差别（spec/SPEC.md §7.6）：去掉 Avalonia.Fonts.Inter 与 ViewLocator（字体用共用的 Bench Sans，视图选择改用 XAML DataTemplate）；
+       字体作为 AvaloniaResource 嵌入；开编译绑定。其余（Fluent2 主题、DiagnosticsSupport 仅 Debug、app.manifest）原样。 -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <AssemblyName>bench</AssemblyName>
+    <RootNamespace>bench</RootNamespace>
+    <!-- 字体：同一份 assets/fonts（构建脚本把整个 impl/avalonia 与 assets/fonts 按仓库里的相对位置放好） -->
+    <BenchFontsDir Condition="'$(BenchFontsDir)' == ''">..\..\assets\fonts</BenchFontsDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+    <AvaloniaResource Include="$(BenchFontsDir)\*.ttf" Link="Assets\Fonts\%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Themes.Fluent2" Version="12.2.2" />
+    <PackageReference Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3">
+      <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
+      <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+  </ItemGroup>
+</Project>

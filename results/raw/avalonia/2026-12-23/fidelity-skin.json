@@ -1,0 +1,738 @@
+{
+  "framework": {
+    "key": "avalonia",
+    "name": "Avalonia",
+    "version": "12.2.2",
+    "packages": []
+  },
+  "metric": "fidelity-skin",
+  "date": "2026-12-23",
+  "durationSeconds": 5.9,
+  "bench": {
+    "commit": "d56b79f38e73392be62d7418466bd66ab9cb555c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T09:10:08+0800",
+    "cpuPercent": 6.8,
+    "availableMemoryMiB": 6626,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.9
+  },
+  "result": {
+    "method": "每个用例起一次程序，（屏幕截图口径下先等首帧标记上屏，）就绪后 1.5 s 截客户区 1280×800；按 spec/design.json 的颜色在 Chrome 参考色块外扩 32 px 的范围里分割色块，与 Chrome 截图同法分割的结果逐边比较（edgeError = 四条边的最大偏差，px）。pixelDiffRatio = 与 Chrome 截图任一通道差 > 32 的像素占比（含文字，文字差异另行描述，不进几何分）。",
+    "capture": "devtools",
+    "reference": "results/reference/chrome-157.0.8103.80",
+    "chrome": "157.0.8103.80",
+    "variant": "设置屏用基本元素按设计稿画控件（对照组）",
+    "extraArgs": [
+      "--skin",
+      "design"
+    ],
+    "cases": {
+      "settings-light": {
+        "png": "fidelity-settings-light.png",
+        "size": [
+          1280,
+          800
+        ],
+        "elements": [
+          {
+            "key": "topbar",
+            "reference": [
+              0,
+              0,
+              1280,
+              56
+            ],
+            "measured": [
+              0,
+              0,
+              1280,
+              56
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "sidebar",
+            "reference": [
+              0,
+              56,
+              220,
+              744
+            ],
+            "measured": [
+              0,
+              56,
+              220,
+              744
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "nav-active",
+            "reference": [
+              12,
+              116,
+              196,
+              40
+            ],
+            "measured": [
+              12,
+              116,
+              196,
+              40
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "marker-ready",
+            "reference": [
+              1244,
+              20,
+              16,
+              16
+            ],
+            "measured": [
+              1244,
+              20,
+              16,
+              16
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "panel",
+            "reference": [
+              244,
+              80,
+              640,
+              526
+            ],
+            "measured": [
+              244,
+              80,
+              640,
+              526
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "input-name",
+            "reference": [
+              269,
+              179,
+              590,
+              34
+            ],
+            "measured": [
+              269,
+              179,
+              590,
+              34
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "input-email",
+            "reference": [
+              269,
+              261,
+              590,
+              34
+            ],
+            "measured": [
+              269,
+              261,
+              590,
+              34
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "email-hint",
+            "reference": [
+              268,
+              302,
+              592,
+              28
+            ],
+            "measured": [
+              268,
+              302,
+              592,
+              28
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "select",
+            "reference": [
+              269,
+              377,
+              278,
+              34
+            ],
+            "measured": [
+              269,
+              377,
+              278,
+              34
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "switch",
+            "reference": [
+              817,
+              432,
+              42,
+              24
+            ],
+            "measured": [
+              816,
+              432,
+              44,
+              24
+            ],
+            "dx": -1,
+            "dy": 0,
+            "dw": 2,
+            "dh": 0,
+            "edgeError": 1
+          },
+          {
+            "key": "knob",
+            "reference": [
+              841,
+              437,
+              14,
+              14
+            ],
+            "measured": [
+              841,
+              437,
+              14,
+              14
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "slider-rest",
+            "reference": [
+              573,
+              514,
+              287,
+              6
+            ],
+            "measured": [
+              573,
+              515,
+              287,
+              6
+            ],
+            "dx": 0,
+            "dy": 1,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 1
+          },
+          {
+            "key": "slider-fill",
+            "reference": [
+              269,
+              514,
+              286,
+              6
+            ],
+            "measured": [
+              269,
+              515,
+              285,
+              6
+            ],
+            "dx": 0,
+            "dy": 1,
+            "dw": -1,
+            "dh": 0,
+            "edgeError": 1
+          },
+          {
+            "key": "slider-thumb",
+            "reference": [
+              555,
+              509,
+              17,
+              16
+            ],
+            "measured": [
+              556,
+              510,
+              16,
+              16
+            ],
+            "dx": 1,
+            "dy": 1,
+            "dw": -1,
+            "dh": 0,
+            "edgeError": 1
+          },
+          {
+            "key": "btn-primary",
+            "reference": [
+              268,
+              546,
+              96,
+              36
+            ],
+            "measured": [
+              268,
+              546,
+              96,
+              36
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "btn-secondary",
+            "reference": [
+              376,
+              546,
+              96,
+              36
+            ],
+            "measured": [
+              376,
+              546,
+              96,
+              36
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          }
+        ],
+        "found": 16,
+        "total": 16,
+        "maxEdgeError": 1,
+        "meanEdgeError": 0.25,
+        "within1px": 16,
+        "pixelDiffRatio": 0.00621
+      },
+      "settings-dark": {
+        "png": "fidelity-settings-dark.png",
+        "size": [
+          1280,
+          800
+        ],
+        "elements": [
+          {
+            "key": "topbar",
+            "reference": [
+              0,
+              0,
+              1280,
+              56
+            ],
+            "measured": [
+              0,
+              0,
+              1280,
+              56
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "sidebar",
+            "reference": [
+              0,
+              56,
+              220,
+              744
+            ],
+            "measured": [
+              0,
+              56,
+              220,
+              744
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "nav-active",
+            "reference": [
+              12,
+              116,
+              196,
+              40
+            ],
+            "measured": [
+              12,
+              116,
+              196,
+              40
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "marker-ready",
+            "reference": [
+              1244,
+              20,
+              16,
+              16
+            ],
+            "measured": [
+              1244,
+              20,
+              16,
+              16
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "panel",
+            "reference": [
+              244,
+              80,
+              640,
+              526
+            ],
+            "measured": [
+              244,
+              80,
+              640,
+              526
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "input-name",
+            "reference": [
+              269,
+              179,
+              590,
+              34
+            ],
+            "measured": [
+              269,
+              179,
+              590,
+              34
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "input-email",
+            "reference": [
+              269,
+              261,
+              590,
+              34
+            ],
+            "measured": [
+              269,
+              261,
+              590,
+              34
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "email-hint",
+            "reference": [
+              268,
+              302,
+              592,
+              28
+            ],
+            "measured": [
+              268,
+              302,
+              592,
+              28
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "select",
+            "reference": [
+              269,
+              377,
+              278,
+              34
+            ],
+            "measured": [
+              269,
+              377,
+              278,
+              34
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "switch",
+            "reference": [
+              816,
+              432,
+              44,
+              24
+            ],
+            "measured": [
+              816,
+              432,
+              44,
+              24
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "knob",
+            "reference": [
+              841,
+              437,
+              14,
+              14
+            ],
+            "measured": [
+              841,
+              437,
+              14,
+              14
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "slider-rest",
+            "reference": [
+              573,
+              514,
+              287,
+              6
+            ],
+            "measured": [
+              573,
+              515,
+              287,
+              6
+            ],
+            "dx": 0,
+            "dy": 1,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 1
+          },
+          {
+            "key": "slider-fill",
+            "reference": [
+              269,
+              514,
+              286,
+              6
+            ],
+            "measured": [
+              269,
+              515,
+              285,
+              6
+            ],
+            "dx": 0,
+            "dy": 1,
+            "dw": -1,
+            "dh": 0,
+            "edgeError": 1
+          },
+          {
+            "key": "slider-thumb",
+            "reference": [
+              555,
+              509,
+              17,
+              16
+            ],
+            "measured": [
+              556,
+              510,
+              16,
+              16
+            ],
+            "dx": 1,
+            "dy": 1,
+            "dw": -1,
+            "dh": 0,
+            "edgeError": 1
+          },
+          {
+            "key": "btn-primary",
+            "reference": [
+              268,
+              546,
+              96,
+              36
+            ],
+            "measured": [
+              268,
+              546,
+              96,
+              36
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          },
+          {
+            "key": "btn-secondary",
+            "reference": [
+              376,
+              546,
+              96,
+              36
+            ],
+            "measured": [
+              376,
+              546,
+              96,
+              36
+            ],
+            "dx": 0,
+            "dy": 0,
+            "dw": 0,
+            "dh": 0,
+            "edgeError": 0
+          }
+        ],
+        "found": 16,
+        "total": 16,
+        "maxEdgeError": 1,
+        "meanEdgeError": 0.188,
+        "within1px": 16,
+        "pixelDiffRatio": 0.00592
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T09:10:15+0800",
+    "cpuPercent": 8.0,
+    "availableMemoryMiB": 6676,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

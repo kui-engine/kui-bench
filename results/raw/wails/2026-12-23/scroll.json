@@ -1,0 +1,31 @@
+{
+  "framework": {
+    "key": "wails",
+    "name": "Wails",
+    "version": "3.1.0"
+  },
+  "metric": "scroll",
+  "date": "2026-12-23",
+  "environmentAfter": {
+    "time": "2026-12-23T13:12:32+0800",
+    "cpuPercent": 6.9,
+    "availableMemoryMiB": 6863,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  },
+  "result": {
+    "skipped": "桌面画面没有在合成（累计等了约 0 s 仍不稳定）或测量中途掉线，多次都不完整"
+  }
+}

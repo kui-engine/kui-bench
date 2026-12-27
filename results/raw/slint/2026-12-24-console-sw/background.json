@@ -1,0 +1,272 @@
+[
+  {
+    "time": "2026-12-24T02:42:22+0800",
+    "cpuPercent": 7.2,
+    "virtualBoxCpuPercentOfOneCore": 104.6,
+    "availableMemoryMiB": 5460,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "slint startup,update,scroll,fidelity 开测前（2 Slint（软件渲染变体）：主指标）",
+    "idleSeconds": 3445.2,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.36,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 3439.2,
+    "task": 0,
+    "extraEnv": {
+      "SLINT_BACKEND": "winit-software"
+    }
+  },
+  {
+    "time": "2026-12-24T02:45:03+0800",
+    "cpuPercent": 7.6,
+    "virtualBoxCpuPercentOfOneCore": 103.6,
+    "availableMemoryMiB": 5467,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "slint 测完",
+    "idleSeconds": 3606.3,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "taskSeconds": 156.1,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 3439.2,
+    "exitCode": 0,
+    "task": 0
+  },
+  {
+    "time": "2026-12-24T02:45:32+0800",
+    "cpuPercent": 8.6,
+    "virtualBoxCpuPercentOfOneCore": 103.9,
+    "availableMemoryMiB": 5484,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "slint update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval 开测前（2 Slint（软件渲染变体）：对照组）",
+    "idleSeconds": 3634.8,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 3629.8,
+    "task": 1,
+    "extraEnv": {
+      "SLINT_BACKEND": "winit-software"
+    }
+  },
+  {
+    "time": "2026-12-24T03:00:55+0800",
+    "cpuPercent": 7.8,
+    "virtualBoxCpuPercentOfOneCore": 104.2,
+    "availableMemoryMiB": 5564,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "slint 测完",
+    "idleSeconds": 4558.5,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "taskSeconds": 918.6,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 3629.8,
+    "exitCode": 0,
+    "task": 1
+  },
+  {
+    "time": "2026-12-24T03:35:08+0800",
+    "cpuPercent": 7.7,
+    "virtualBoxCpuPercentOfOneCore": 106.1,
+    "availableMemoryMiB": 5774,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "slint table10k,scroll-plain10k 开测前（2 Slint（软件渲染变体）：对照组）",
+    "idleSeconds": 6611.2,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 6602.7,
+    "task": 1,
+    "extraEnv": {
+      "SLINT_BACKEND": "winit-software"
+    }
+  },
+  {
+    "time": "2026-12-24T03:47:46+0800",
+    "cpuPercent": 7.9,
+    "virtualBoxCpuPercentOfOneCore": 103.6,
+    "availableMemoryMiB": 5871,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "slint 测完",
+    "idleSeconds": 7369.7,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "taskSeconds": 753.5,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 6602.7,
+    "exitCode": 0,
+    "task": 1
+  }
+]

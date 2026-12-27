@@ -1,0 +1,182 @@
+[
+  {
+    "time": "2026-12-24T11:48:35+0800",
+    "cpuPercent": 8.5,
+    "virtualBoxCpuPercentOfOneCore": 104.2,
+    "availableMemoryMiB": 6241,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "sciter startup,update,scroll,fidelity 开测前（3 Sciter（skia-raster 变体）：主指标）",
+    "idleSeconds": 2722.2,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 112.71,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 2713.3,
+    "task": 0,
+    "extraEnv": {
+      "BENCH_EXTRA_ARGS": "--sciter-gfx skia-raster"
+    }
+  },
+  {
+    "time": "2026-12-24T11:52:13+0800",
+    "cpuPercent": 7.2,
+    "virtualBoxCpuPercentOfOneCore": 103.0,
+    "availableMemoryMiB": 6051,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "sciter 测完",
+    "idleSeconds": 2940.5,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 112.72,
+      "nonBlack": true
+    },
+    "taskSeconds": 213.2,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 2713.3,
+    "exitCode": 0,
+    "task": 0
+  },
+  {
+    "time": "2026-12-24T11:52:41+0800",
+    "cpuPercent": 7.6,
+    "virtualBoxCpuPercentOfOneCore": 103.6,
+    "availableMemoryMiB": 6071,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "sciter update-full,table10k,update-plain10k,scroll-plain10k,fidelity-plain10k,fidelity-skin,update-virtual,scroll-virtual,update-eval 开测前（3 Sciter（skia-raster 变体）：对照组）",
+    "idleSeconds": 2969.0,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 112.72,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 2963.9,
+    "task": 1,
+    "extraEnv": {
+      "BENCH_EXTRA_ARGS": "--sciter-gfx skia-raster"
+    }
+  },
+  {
+    "time": "2026-12-24T12:04:35+0800",
+    "cpuPercent": 7.5,
+    "virtualBoxCpuPercentOfOneCore": 102.7,
+    "availableMemoryMiB": 5936,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "sciter 测完",
+    "idleSeconds": 3682.6,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 112.72,
+      "nonBlack": true
+    },
+    "taskSeconds": 708.5,
+    "userInputDuringTask": 0,
+    "minIdleSecondsDuringTask": 2963.9,
+    "exitCode": 0,
+    "task": 1
+  }
+]

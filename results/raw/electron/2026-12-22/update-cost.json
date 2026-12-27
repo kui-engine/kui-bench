@@ -1,0 +1,185 @@
+{
+  "framework": {
+    "key": "electron",
+    "name": "Electron",
+    "version": "45.8.2",
+    "packages": [
+      {
+        "name": "electron-v45.8.2-win32-x64.zip",
+        "sha256": "995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3"
+      }
+    ]
+  },
+  "metric": "update-cost",
+  "date": "2026-12-22",
+  "durationSeconds": 457.4,
+  "bench": {
+    "commit": "8fa35bd0ba4670919eb5edaa74b31d0fb4bd5fe0",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-22T23:43:57+0800",
+    "cpuPercent": 7.9,
+    "availableMemoryMiB": 6234,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "就绪后等 6 s（让首帧与空闲稳定），记进程树 CPU 时间；发一次 update（改前 1000 行的数值格），等程序打出 done 行再等 8 s（让随后的样式 / 排版 / 绘制帧跑完），再记 CPU 时间，差值 = 这次更新的整帧 CPU 代价（秒，含改 DOM 与之后的帧；多线程时可能大于墙钟时间）。",
+    "rounds": 5,
+    "cases": {
+      "普通 DOM 1 万行（主实现）": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "frameCpuSeconds": 0.2031,
+            "updateWorkMs": 1.2
+          },
+          {
+            "round": 1,
+            "frameCpuSeconds": 0.2188,
+            "updateWorkMs": 1.2
+          },
+          {
+            "round": 2,
+            "frameCpuSeconds": 0.2188,
+            "updateWorkMs": 1.2
+          },
+          {
+            "round": 3,
+            "frameCpuSeconds": 0.2031,
+            "updateWorkMs": 1.6
+          },
+          {
+            "round": 4,
+            "frameCpuSeconds": 0.2031,
+            "updateWorkMs": 1.6
+          }
+        ],
+        "median": {
+          "frameCpuSeconds": 0.2031,
+          "updateWorkMs": 1.2
+        }
+      },
+      "普通 DOM 1000 行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "1000"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "frameCpuSeconds": 0.0312,
+            "updateWorkMs": 1.8
+          },
+          {
+            "round": 1,
+            "frameCpuSeconds": 0.0469,
+            "updateWorkMs": 1.4
+          },
+          {
+            "round": 2,
+            "frameCpuSeconds": 0.0312,
+            "updateWorkMs": 1.4
+          },
+          {
+            "round": 3,
+            "frameCpuSeconds": 0.0469,
+            "updateWorkMs": 1.2
+          },
+          {
+            "round": 4,
+            "frameCpuSeconds": 0.0312,
+            "updateWorkMs": 1.2
+          }
+        ],
+        "median": {
+          "frameCpuSeconds": 0.0312,
+          "updateWorkMs": 1.4
+        }
+      },
+      "手写窗口化 1 万行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000",
+          "--table-mode",
+          "virtual"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "frameCpuSeconds": 0.0156,
+            "updateWorkMs": 0.6
+          },
+          {
+            "round": 1,
+            "frameCpuSeconds": 0.0156,
+            "updateWorkMs": 0.5
+          },
+          {
+            "round": 2,
+            "frameCpuSeconds": 0.0312,
+            "updateWorkMs": 0.6
+          },
+          {
+            "round": 3,
+            "frameCpuSeconds": 0.0,
+            "updateWorkMs": 0.5
+          },
+          {
+            "round": 4,
+            "frameCpuSeconds": 0.0156,
+            "updateWorkMs": 0.4
+          }
+        ],
+        "median": {
+          "frameCpuSeconds": 0.0156,
+          "updateWorkMs": 0.5
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-22T23:51:35+0800",
+    "cpuPercent": 11.0,
+    "availableMemoryMiB": 6374,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "WindowsTerminal.exe",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": true,
+    "cursor": [
+      445,
+      1003
+    ]
+  }
+}

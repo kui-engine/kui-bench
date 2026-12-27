@@ -1,0 +1,151 @@
+{
+  "framework": {
+    "key": "avalonia-trim",
+    "name": "Avalonia（self-contained 裁剪（PublishTrimmed））",
+    "version": "12.2.2",
+    "packages": []
+  },
+  "metric": "memory",
+  "date": "2026-12-23",
+  "durationSeconds": 75.8,
+  "bench": {
+    "commit": "d56b79f38e73392be62d7418466bd66ab9cb555c",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-23T09:30:07+0800",
+    "cpuPercent": 15.1,
+    "availableMemoryMiB": 6764,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "就绪（BENCH ready 且窗口出现）后再等 5 s，按进程树（psutil 递归子进程）求和：privateBytes = 私有提交（PROCESS_MEMORY_COUNTERS_EX.PrivateUsage），workingSet = 工作集，privateWorkingSet = 只属于本进程的工作集页（psutil uss）。",
+    "rounds": 5,
+    "cases": {
+      "idle (settings)": {
+        "samples": [
+          {
+            "privateBytes": 106770432,
+            "workingSet": 116617216,
+            "privateWorkingSet": 44761088,
+            "processes": 1,
+            "round": 0
+          },
+          {
+            "privateBytes": 106688512,
+            "workingSet": 116674560,
+            "privateWorkingSet": 44769280,
+            "processes": 1,
+            "round": 1
+          },
+          {
+            "privateBytes": 105451520,
+            "workingSet": 116621312,
+            "privateWorkingSet": 44769280,
+            "processes": 1,
+            "round": 2
+          },
+          {
+            "privateBytes": 106848256,
+            "workingSet": 116748288,
+            "privateWorkingSet": 44859392,
+            "processes": 1,
+            "round": 3
+          },
+          {
+            "privateBytes": 106176512,
+            "workingSet": 116494336,
+            "privateWorkingSet": 44625920,
+            "processes": 1,
+            "round": 4
+          }
+        ],
+        "median": {
+          "privateBytes": 106688512,
+          "workingSet": 116621312,
+          "privateWorkingSet": 44769280,
+          "processes": 1
+        }
+      },
+      "dashboard 10k rows": {
+        "samples": [
+          {
+            "privateBytes": 108535808,
+            "workingSet": 123101184,
+            "privateWorkingSet": 52862976,
+            "processes": 1,
+            "round": 0
+          },
+          {
+            "privateBytes": 109207552,
+            "workingSet": 122798080,
+            "privateWorkingSet": 52543488,
+            "processes": 1,
+            "round": 1
+          },
+          {
+            "privateBytes": 109203456,
+            "workingSet": 123256832,
+            "privateWorkingSet": 52977664,
+            "processes": 1,
+            "round": 2
+          },
+          {
+            "privateBytes": 110809088,
+            "workingSet": 123641856,
+            "privateWorkingSet": 53395456,
+            "processes": 1,
+            "round": 3
+          },
+          {
+            "privateBytes": 109551616,
+            "workingSet": 123260928,
+            "privateWorkingSet": 53014528,
+            "processes": 1,
+            "round": 4
+          }
+        ],
+        "median": {
+          "privateBytes": 109207552,
+          "workingSet": 123256832,
+          "privateWorkingSet": 52977664,
+          "processes": 1
+        }
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-23T09:31:24+0800",
+    "cpuPercent": 13.2,
+    "availableMemoryMiB": 6768,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "System Idle Process",
+      "isBench": false
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}

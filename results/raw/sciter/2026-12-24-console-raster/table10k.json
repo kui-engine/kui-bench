@@ -1,0 +1,482 @@
+{
+  "framework": {
+    "key": "sciter",
+    "name": "Sciter.JS",
+    "version": "6.0.5.9",
+    "packages": []
+  },
+  "metric": "table10k",
+  "date": "2026-12-24-console-raster",
+  "durationSeconds": 178.4,
+  "bench": {
+    "commit": "e26101429c456039c45f474a2fe0b1707f87be8e",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-24T11:54:21+0800",
+    "cpuPercent": 8.7,
+    "virtualBoxCpuPercentOfOneCore": 100.9,
+    "availableMemoryMiB": 6006,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "每个场景每轮新起进程（仪表盘，1 万行）：程序在 ready 行之后于 UI 线程读一次表体 scrollHeight（同步排一次版），QPC 前后差 = 首次整页布局耗时（firstLayoutMs；不含解析与建 DOM，那部分是 appBuildContentMs）；scrollHeight 应为 10000 × 32 = 320000，否则内容不完整（VirtualList 池模式下是它的总高度）。就绪后再等 5 s 记进程树私有提交 / 工作集 / 私有工作集；读 stderr 里有没有 [KUI-LAYOUT-GUARD]（布局护栏）。桌面在合成时另记启动 → 首帧标记上屏（firstFrameMs）。",
+    "desktopDisplayed": true,
+    "rounds": 5,
+    "cases": {
+      "VirtualList 池模式 1 万行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000",
+          "--probe-layout",
+          "1"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "firstFrameMs": 416.7732,
+            "appMainToReadyMs": 176.6273,
+            "appLoadPageMs": 107.6408,
+            "appBuildContentMs": 29.7307,
+            "firstLayoutMs": 88.4215,
+            "scrollHeight": 5120,
+            "clientHeight": 537,
+            "privateBytes": 35454976,
+            "workingSet": 49713152,
+            "privateWorkingSet": 28852224,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 24020,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 1,
+            "firstFrameMs": 395.4818,
+            "appMainToReadyMs": 167.5438,
+            "appLoadPageMs": 93.7555,
+            "appBuildContentMs": 35.696,
+            "firstLayoutMs": 89.8418,
+            "scrollHeight": 5120,
+            "clientHeight": 537,
+            "privateBytes": 35373056,
+            "workingSet": 49721344,
+            "privateWorkingSet": 28860416,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 53036,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 2,
+            "firstFrameMs": 436.1636,
+            "appMainToReadyMs": 189.325,
+            "appLoadPageMs": 122.473,
+            "appBuildContentMs": 28.4421,
+            "firstLayoutMs": 86.8207,
+            "scrollHeight": 5120,
+            "clientHeight": 537,
+            "privateBytes": 35401728,
+            "workingSet": 49721344,
+            "privateWorkingSet": 28864512,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 19308,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 3,
+            "firstFrameMs": 397.9369,
+            "appMainToReadyMs": 155.6476,
+            "appLoadPageMs": 86.0177,
+            "appBuildContentMs": 30.9374,
+            "firstLayoutMs": 86.0615,
+            "scrollHeight": 5120,
+            "clientHeight": 537,
+            "privateBytes": 35454976,
+            "workingSet": 49774592,
+            "privateWorkingSet": 28905472,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 54336,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 4,
+            "firstFrameMs": 461.7295,
+            "appMainToReadyMs": 202.5487,
+            "appLoadPageMs": 123.3724,
+            "appBuildContentMs": 29.2326,
+            "firstLayoutMs": 86.551,
+            "scrollHeight": 5120,
+            "clientHeight": 537,
+            "privateBytes": 35565568,
+            "workingSet": 49844224,
+            "privateWorkingSet": 28975104,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 56764,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          }
+        ],
+        "median": {
+          "appMainToReadyMs": 176.6273,
+          "appLoadPageMs": 107.6408,
+          "appBuildContentMs": 29.7307,
+          "firstLayoutMs": 86.8207,
+          "firstFrameMs": 416.7732,
+          "privateBytes": 35454976,
+          "workingSet": 49721344,
+          "privateWorkingSet": 28864512,
+          "scrollHeight": 5120,
+          "clientHeight": 537
+        },
+        "guardHits": 0
+      },
+      "普通 DOM 1 万行": {
+        "args": [
+          "--screen",
+          "dashboard",
+          "--rows",
+          "10000",
+          "--table-mode",
+          "full",
+          "--probe-layout",
+          "1"
+        ],
+        "samples": [
+          {
+            "round": 0,
+            "firstFrameMs": null,
+            "appMainToReadyMs": 220.3884,
+            "appLoadPageMs": 27.8899,
+            "appBuildContentMs": 151.5557,
+            "firstLayoutMs": 5268.5218,
+            "scrollHeight": 320000,
+            "clientHeight": 537,
+            "privateBytes": 995172352,
+            "workingSet": 890216448,
+            "privateWorkingSet": 869511168,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 57204,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 1,
+            "firstFrameMs": 5623.7776,
+            "appMainToReadyMs": 216.1335,
+            "appLoadPageMs": 26.6948,
+            "appBuildContentMs": 149.925,
+            "firstLayoutMs": 5367.6395,
+            "scrollHeight": 320000,
+            "clientHeight": 537,
+            "privateBytes": 993218560,
+            "workingSet": 889958400,
+            "privateWorkingSet": 869236736,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 38228,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 2,
+            "firstFrameMs": 5521.6681,
+            "appMainToReadyMs": 218.9282,
+            "appLoadPageMs": 27.1224,
+            "appBuildContentMs": 152.362,
+            "firstLayoutMs": 5265.6013,
+            "scrollHeight": 320000,
+            "clientHeight": 537,
+            "privateBytes": 991272960,
+            "workingSet": 889520128,
+            "privateWorkingSet": 868798464,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 6264,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 3,
+            "firstFrameMs": 5613.5558,
+            "appMainToReadyMs": 264.0681,
+            "appLoadPageMs": 30.208,
+            "appBuildContentMs": 174.1896,
+            "firstLayoutMs": 5313.7139,
+            "scrollHeight": 320000,
+            "clientHeight": 537,
+            "privateBytes": 992665600,
+            "workingSet": 889851904,
+            "privateWorkingSet": 869130240,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 35792,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          },
+          {
+            "round": 4,
+            "firstFrameMs": 5543.7177,
+            "appMainToReadyMs": 222.0952,
+            "appLoadPageMs": 27.3022,
+            "appBuildContentMs": 153.1791,
+            "firstLayoutMs": 5266.7606,
+            "scrollHeight": 320000,
+            "clientHeight": 537,
+            "privateBytes": 995225600,
+            "workingSet": 890421248,
+            "privateWorkingSet": 869699584,
+            "processes": 1,
+            "ime": {
+              "sogouLoaded": false,
+              "msImeLoaded": false,
+              "totalModules": 66,
+              "processes": [
+                {
+                  "pid": 62400,
+                  "name": "sciter_bench.exe",
+                  "modules": 66,
+                  "sogouModules": 0,
+                  "sogouMappedFiles": 0,
+                  "msImeModules": 0
+                }
+              ],
+              "mode": "natural",
+              "foreground": {
+                "process": "explorer.exe",
+                "isBench": false
+              }
+            },
+            "exitCode": 0,
+            "layoutGuardHit": false
+          }
+        ],
+        "median": {
+          "appMainToReadyMs": 220.3884,
+          "appLoadPageMs": 27.3022,
+          "appBuildContentMs": 152.362,
+          "firstLayoutMs": 5268.5218,
+          "firstFrameMs": 5578.63675,
+          "privateBytes": 993218560,
+          "workingSet": 889958400,
+          "privateWorkingSet": 869236736,
+          "scrollHeight": 320000,
+          "clientHeight": 537
+        },
+        "guardHits": 0
+      }
+    },
+    "outliers": []
+  },
+  "environmentAfter": {
+    "time": "2026-12-24T11:57:20+0800",
+    "cpuPercent": 8.8,
+    "virtualBoxCpuPercentOfOneCore": 104.1,
+    "availableMemoryMiB": 5967,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "problem": null
+    }
+  ]
+}

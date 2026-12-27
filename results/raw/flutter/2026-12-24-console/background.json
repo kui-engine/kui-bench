@@ -1,0 +1,45 @@
+[
+  {
+    "time": "2026-12-24T03:14:23+0800",
+    "cpuPercent": 7.7,
+    "virtualBoxCpuPercentOfOneCore": 104.9,
+    "availableMemoryMiB": 5810,
+    "virtualBox": [
+      "VBoxSVC.exe",
+      "VirtualBoxVM.exe"
+    ],
+    "foreground": {
+      "process": "explorer.exe",
+      "isBench": false
+    },
+    "remoteSession": false,
+    "desktopDisplayed": true,
+    "cursor": [
+      1280,
+      720
+    ],
+    "note": "flutter startup,update,scroll,fidelity 开测前（2 六个没测到的框架：主指标）",
+    "idleSeconds": 5366.2,
+    "strayBenchProcesses": [],
+    "display": {
+      "displays": [
+        {
+          "adapter": "NVIDIA GeForce GTX 1650",
+          "primary": true,
+          "width": 2560,
+          "height": 1440,
+          "refreshHz": 75,
+          "bitsPerPixel": 32,
+          "systemDpi": 96,
+          "scalePercent": 100
+        }
+      ],
+      "screenMax": 255,
+      "screenMean": 128.37,
+      "nonBlack": true
+    },
+    "startIdleSeconds": 5361.2,
+    "task": 5,
+    "extraEnv": {}
+  }
+]

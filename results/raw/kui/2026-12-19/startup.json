@@ -1,0 +1,160 @@
+{
+  "framework": {
+    "key": "kui",
+    "name": "KUI",
+    "version": "3.62.0",
+    "packages": [
+      {
+        "name": "kui-cpp-wrapper-sdk-3.62.0-windows-x64.zip",
+        "sha256": "dffa4ce595083c4e3566691c25f590ad23d49c1bd03e5cc76ded826b9d08f5f5"
+      }
+    ]
+  },
+  "metric": "startup",
+  "date": "2026-12-19",
+  "durationSeconds": 9.8,
+  "bench": {
+    "commit": "1fb2e133c47b3429e61e0d989001afccac6e24d5",
+    "dirty": true
+  },
+  "environmentBefore": {
+    "time": "2026-12-19T09:44:36+0000",
+    "cpuPercent": 2.1,
+    "availableMemoryMiB": 13171,
+    "virtualBox": [],
+    "foreground": {
+      "title": "",
+      "process": "System Idle Process"
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ],
+    "waitedSeconds": 1.0
+  },
+  "result": {
+    "method": "每轮新起进程（文件缓存是热的：没有管理员权限，清不掉系统缓存；第 1 轮单独看）。启动前记 QPC；外部每轮询一次找进程树里标题为 Bench 的可见窗口（windowMs），再截客户区里首帧标记的中心 4×4 像素，变成就绪色 #00E676 的时刻是 firstFrameMs。readyLineMs 是收到程序 stdout「BENCH ready」的时刻（只作参考，不代表上屏）。",
+    "desktopDisplayed": false,
+    "primary": "readyLineMs",
+    "rounds": 5,
+    "samples": [
+      {
+        "round": 0,
+        "windowMs": 638.1607,
+        "readyLineMs": 689.45,
+        "appMainToReadyMs": 675.9847,
+        "launchToMainMs": 13.3965,
+        "appInitMs": 2.2626,
+        "appWindowCreateMs": 623.6346,
+        "appLoadPageMs": 45.3278,
+        "appBuildContentMs": 4.7595,
+        "exitCode": 0
+      },
+      {
+        "round": 1,
+        "windowMs": 664.2312,
+        "readyLineMs": 744.1013,
+        "appMainToReadyMs": 729.1573,
+        "launchToMainMs": 14.8774,
+        "appInitMs": 1.2193,
+        "appWindowCreateMs": 643.3953,
+        "appLoadPageMs": 79.3718,
+        "appBuildContentMs": 5.1707,
+        "exitCode": 0
+      },
+      {
+        "round": 2,
+        "windowMs": 655.6638,
+        "readyLineMs": 710.8106,
+        "appMainToReadyMs": 695.3493,
+        "launchToMainMs": 15.3687,
+        "appInitMs": 1.4001,
+        "appWindowCreateMs": 647.6567,
+        "appLoadPageMs": 40.8235,
+        "appBuildContentMs": 5.4687,
+        "exitCode": 0
+      },
+      {
+        "round": 3,
+        "windowMs": 642.8859,
+        "readyLineMs": 697.9088,
+        "appMainToReadyMs": 682.1445,
+        "launchToMainMs": 15.7002,
+        "appInitMs": 1.2623,
+        "appWindowCreateMs": 630.8694,
+        "appLoadPageMs": 45.3477,
+        "appBuildContentMs": 4.6649,
+        "exitCode": 0
+      },
+      {
+        "round": 4,
+        "windowMs": 687.1785,
+        "readyLineMs": 746.1431,
+        "appMainToReadyMs": 730.2826,
+        "launchToMainMs": 15.7832,
+        "appInitMs": 2.3074,
+        "appWindowCreateMs": 677.3121,
+        "appLoadPageMs": 45.088,
+        "appBuildContentMs": 5.5749,
+        "exitCode": 0
+      }
+    ],
+    "median": {
+      "windowMs": 655.6638,
+      "firstFrameMs": null,
+      "readyLineMs": 710.8106,
+      "appMainToReadyMs": 695.3493,
+      "launchToMainMs": 15.3687,
+      "appInitMs": 1.4001,
+      "appWindowCreateMs": 643.3953,
+      "appLoadPageMs": 45.3278,
+      "appBuildContentMs": 5.1707
+    },
+    "medianExcludingFirst": {
+      "windowMs": 659.9475,
+      "firstFrameMs": null,
+      "readyLineMs": 727.45595
+    },
+    "outliers": [
+      {
+        "round": 0,
+        "seq": null,
+        "key": "appInitMs",
+        "value": 2.2626,
+        "median": 1.4001
+      },
+      {
+        "round": 1,
+        "seq": null,
+        "key": "appLoadPageMs",
+        "value": 79.3718,
+        "median": 45.3278
+      },
+      {
+        "round": 4,
+        "seq": null,
+        "key": "appInitMs",
+        "value": 2.3074,
+        "median": 1.4001
+      }
+    ]
+  },
+  "environmentAfter": {
+    "time": "2026-12-19T09:44:46+0000",
+    "cpuPercent": 5.0,
+    "availableMemoryMiB": 13194,
+    "virtualBox": [],
+    "foreground": {
+      "title": "",
+      "process": "System Idle Process"
+    },
+    "remoteSession": true,
+    "desktopDisplayed": false,
+    "cursor": [
+      0,
+      0
+    ]
+  }
+}
